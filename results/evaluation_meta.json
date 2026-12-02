@@ -1,0 +1,82 @@
+{
+  "chosen": {
+    "keyword_baseline": 2,
+    "tfidf": 0.74
+  },
+  "rules": {
+    "keyword_baseline": "max overall accuracy with false acceptance <= 10%",
+    "tfidf": "max overall accuracy with false acceptance <= 10%"
+  },
+  "paired_final": {
+    "both_correct": 32,
+    "tfidf_only": 4,
+    "baseline_only": 7,
+    "both_wrong": 36,
+    "exact_mcnemar_p": 0.548828125
+  },
+  "n_tuning": 83,
+  "n_final": 79,
+  "n_albanian": 6,
+  "tuning_at_chosen": {
+    "keyword_baseline": {
+      "n": 83,
+      "n_in_scope": 63,
+      "n_out_of_scope": 20,
+      "threshold": 2,
+      "overall_accuracy": 0.6265060240963856,
+      "in_scope_answer_accuracy": 0.5238095238095238,
+      "top3_accuracy": 0.7777777777777778,
+      "top1_ranking_accuracy": 0.6190476190476191,
+      "precision": 0.75,
+      "recall": 0.5238095238095238,
+      "f1": 0.6168224299065421,
+      "fallback_rate": 0.46987951807228917,
+      "false_acceptance_rate": 0.05,
+      "false_rejection_rate": 0.31746031746031744,
+      "wrong_answer_rate": 0.13253012048192772,
+      "correct_overall": 52
+    },
+    "tfidf": {
+      "n": 83,
+      "n_in_scope": 63,
+      "n_out_of_scope": 20,
+      "threshold": 0.74,
+      "overall_accuracy": 0.5180722891566265,
+      "in_scope_answer_accuracy": 0.38095238095238093,
+      "top3_accuracy": 0.7619047619047619,
+      "top1_ranking_accuracy": 0.6190476190476191,
+      "precision": 0.8,
+      "recall": 0.38095238095238093,
+      "f1": 0.5161290322580645,
+      "fallback_rate": 0.6385542168674698,
+      "false_acceptance_rate": 0.05,
+      "false_rejection_rate": 0.5396825396825397,
+      "wrong_answer_rate": 0.07228915662650602,
+      "correct_overall": 43
+    }
+  },
+  "e2e_ms": {
+    "median": 0.997551999944335,
+    "p95": 1.0790745000235802
+  },
+  "error_categories_final": {
+    "keyword_baseline": {
+      "false rejection: right entry ranked first, score below threshold": 7,
+      "false rejection: no word shared with the right entry (vocabulary mismatch)": 8,
+      "wrong FAQ returned (right entry not in top 3)": 5,
+      "false rejection: another entry ranked first": 10,
+      "false rejection: no word matches any FAQ (vocabulary mismatch)": 2,
+      "wrong FAQ returned (right entry in top 3)": 5,
+      "false acceptance (near-miss)": 3
+    },
+    "tfidf": {
+      "false rejection: right entry ranked first, score below threshold": 10,
+      "false rejection: no word shared with the right entry (vocabulary mismatch)": 8,
+      "false rejection: another entry ranked first": 17,
+      "false rejection: no word matches any FAQ (vocabulary mismatch)": 3,
+      "wrong FAQ returned (right entry not in top 3)": 2,
+      "wrong FAQ returned (right entry in top 3)": 1,
+      "false acceptance (near-miss)": 2
+    }
+  }
+}

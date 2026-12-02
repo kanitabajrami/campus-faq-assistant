@@ -1,0 +1,9 @@
+﻿method,query_type,correct,total
+keyword_baseline,in_scope_direct,20,27
+keyword_baseline,in_scope_paraphrase,4,34
+keyword_baseline,out_of_scope_near_miss,5,8
+keyword_baseline,out_of_scope_unrelated,10,10
+tfidf,in_scope_direct,18,27
+tfidf,in_scope_paraphrase,2,34
+tfidf,out_of_scope_near_miss,6,8
+tfidf,out_of_scope_unrelated,10,10
