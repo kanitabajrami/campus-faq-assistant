@@ -18,7 +18,5 @@
       "out_of_scope_near_miss": 25,
       "out_of_scope_unrelated": 22
     }
-  },
-  "questions_sha256": "922ddd43b96f9d6a7355b0433e82c00adf1e8cf90944206870306366a9cfe9c9",
-  "faq_sha256": "1b7594be81fe8cb178d6aedf3a7eff3600af423a370323a08918b96982b62565"
+  }
 }
