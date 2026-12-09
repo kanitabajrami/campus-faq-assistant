@@ -1,0 +1,751 @@
+﻿query_id,query_text,query_type,expected,method,threshold,predicted,score,correct,top3_hit,error_category
+W5-001,I need to plan my semester. Where can I check the important university dates?,in_scope_paraphrase,FAQ001,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",in_scope_paraphrase,FAQ003,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,in_scope_paraphrase,FAQ004|FAQ020,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,in_scope_paraphrase,FAQ005,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,in_scope_paraphrase,FAQ010,keyword_baseline,3,FAQ010,3.0,1,1,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,in_scope_paraphrase,FAQ095,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-011,What does an IN grade mean?,in_scope_direct,FAQ064,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,in_scope_paraphrase,FAQ079,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-019,Where's the MA thesis handbook?,in_scope_paraphrase,FAQ121,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,in_scope_paraphrase,FAQ084,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-025,when are tuition installments due?,in_scope_direct,FAQ112,keyword_baseline,3,FAQ112,3.0,1,1,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,in_scope_paraphrase,FAQ099,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-029,student clubs list,in_scope_paraphrase,FAQ102,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,in_scope_paraphrase,FAQ106,keyword_baseline,3,FAQ106,3.0,1,1,
+W5-031,where's the Skopje campus?,in_scope_paraphrase,FAQ109,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",in_scope_paraphrase,FAQ110,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,in_scope_paraphrase,FAQ116,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,in_scope_paraphrase,FAQ118,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-037,admissions office hours?,in_scope_paraphrase,FAQ124,keyword_baseline,3,FAQ124,3.0,1,1,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,in_scope_paraphrase,FAQ130,keyword_baseline,3,FAQ130,3.0,1,1,
+W5-040,Do I need an English certificate to study in an English-taught programme?,in_scope_paraphrase,FAQ134,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: another entry ranked first
+W5-044,Can I pay my tuition by credit card at the university cashier?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,FAQ026,3.0,0,0,false acceptance (near-miss)
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-048,Can students borrow a laptop from the university for a few days?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-050,How can I train for my first 5-kilometre run?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-053,What ingredients do I need to make banana bread?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-054,How do I renew an expired passport?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-055,Why do leaves change colour in autumn?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-062,Where can I see which partner universities are available for my faculty?,in_scope_paraphrase,FAQ033,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-063,Erasmus study exchange documents needed?,in_scope_paraphrase,FAQ034,keyword_baseline,3,FAQ034,5.0,1,1,
+W5-064,Is the Erasmus grant the same amount for every destination?,in_scope_paraphrase,FAQ035,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-065,Can I work part-time while I'm on Erasmus abroad?,in_scope_paraphrase,FAQ036,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,in_scope_paraphrase,FAQ037,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,in_scope_paraphrase,FAQ038,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-068,Who contacts me after I've been selected for an exchange?,in_scope_paraphrase,FAQ039,keyword_baseline,3,FAQ039,3.0,1,1,
+W5-069,Where do I look for Erasmus internship vacancies?,in_scope_paraphrase,FAQ040,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-070,Do internship applicants need an invitation from the host company?,in_scope_paraphrase,FAQ043|FAQ042,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-073,career fair at seeu every year?,in_scope_paraphrase,FAQ059,keyword_baseline,3,FAQ059,3.0,1,1,
+W5-077,Where is the online thesis repository?,in_scope_paraphrase,FAQ056,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-078,What facilities and resources are available to students in the library?,in_scope_paraphrase,FAQ055,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,in_scope_paraphrase,FAQ047,keyword_baseline,3,FAQ047,3.0,1,1,
+W5-083,Do I get a discount if I pay the full year at once?,in_scope_paraphrase,FAQ111,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-088,What percentage is needed for each grade at SEEU?,in_scope_paraphrase,FAQ061,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-091,Can I drop a course during the first month without a penalty?,in_scope_paraphrase,FAQ065,keyword_baseline,3,FAQ065,3.0,1,1,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,in_scope_paraphrase,FAQ068,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-095,In what situations can I ask the university to change a grade?,in_scope_paraphrase,FAQ069,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-098,What does the Registrar's Office handle?,in_scope_paraphrase,FAQ029,keyword_baseline,3,FAQ029,3.0,1,1,
+W5-100,Which office handles the preparation of diplomas?,in_scope_paraphrase,FAQ052,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-101,Where can I read the official student conduct rules?,in_scope_paraphrase,FAQ122,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,in_scope_paraphrase,FAQ085,keyword_baseline,3,FAQ085,4.0,1,1,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,in_scope_paraphrase,FAQ086,keyword_baseline,3,FAQ086,4.0,1,1,
+W5-104,How do students register for make-up exams?,in_scope_direct,FAQ014,keyword_baseline,3,FAQ014,3.0,1,1,
+W5-105,Where will I get official news from the university?,in_scope_direct,FAQ018,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-108,Is there a grant for an Erasmus internship?,in_scope_direct,FAQ044,keyword_baseline,3,FAQ044,3.0,1,1,
+W5-109,Where can students get a certificate confirming graduation?,in_scope_direct,FAQ049,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-112,When are make-up exam dates announced?,in_scope_direct,FAQ074,keyword_baseline,3,FAQ014,3.0,0,1,wrong FAQ returned (right entry in top 3)
+W5-117,Can students reserve a library study room for a group project?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-118,Are there lockers on campus that students can rent?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-120,Can student clubs book university classrooms for their meetings?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-123,Is there a university service that helps students find off-campus apartments?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-128,How do I calculate the area of a circle?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-129,What documents are needed to renew a driving licence?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-131,How can I learn the basics of the Italian language?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-132,Can I look at my marked exam paper to see where I lost points?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-133,How many days do professors have to publish exam results after an exam?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,FAQ027,3.0,0,0,false acceptance (near-miss)
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-142,Is there a student health insurance plan arranged by the university?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-145,Can I postpone my exam because I have a medical appointment?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-147,Is there a late fee if I pay my tuition after the deadline?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-149,Can students borrow laboratory equipment to use at home?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-152,Does SEEU provide financial support for students attending academic conferences?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,FAQ020,3.0,0,0,false acceptance (near-miss)
+W5-154,Can I take a gap year and come back to my studies later?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-156,Can I get a replacement diploma if the original is lost?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-160,Can international students get help finding a part-time job outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-162,How do I remove a background from a photo?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-163,What is the capital city of Portugal?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-166,What causes earthquakes?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-168,Who painted the Mona Lisa?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-170,Can you recommend some mystery books?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-171,How do I take a screenshot on Windows 11?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-173,What is the difference between a virus and a bacterium?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,2.0,1,0,
+W5-175,Which countries use the euro as their currency?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-178,How do I check the timetable for the classes I registered for?,in_scope_paraphrase,FAQ012,keyword_baseline,3,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-181,Which login details should I use for MySEEU and the other student platforms?,in_scope_paraphrase,FAQ016,keyword_baseline,3,FAQ016,3.0,1,1,
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,in_scope_paraphrase,FAQ021,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-186,What is the shortest and longest period for an Erasmus internship?,in_scope_paraphrase,FAQ041,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-187,What information can I find on the Bursary Office page?,in_scope_paraphrase,FAQ045|FAQ047,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,in_scope_paraphrase,FAQ006,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-194,Is there a specific registration period assigned to each student?,in_scope_paraphrase,FAQ011|FAQ003,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-195,Do I create my own class timetable by choosing the courses I register for?,in_scope_paraphrase,FAQ012,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-197,Does every newly enrolled student automatically get a university account?,in_scope_paraphrase,FAQ015,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",in_scope_paraphrase,FAQ021,keyword_baseline,3,FAQ021,3.0,1,1,
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,in_scope_paraphrase,FAQ022,keyword_baseline,3,FAQ093,3.0,0,0,wrong FAQ returned (right entry not in top 3)
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,in_scope_paraphrase,FAQ081,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-205,language level certificate request,in_scope_paraphrase,FAQ081,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: another entry ranked first
+W5-206,How does SEEU decide who gets the merit and need scholarship?,in_scope_paraphrase,FAQ088,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: another entry ranked first
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,in_scope_paraphrase,FAQ097,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-210,do the dorms have wifi,in_scope_paraphrase,FAQ097,keyword_baseline,3,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-211,Who do I talk to if I want to join a sports activity?,in_scope_paraphrase,FAQ100,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-215,How do I contact the debate club or other student groups?,in_scope_paraphrase,FAQ103,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-216,email address for student clubs,in_scope_paraphrase,FAQ103,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-218,Who represents students at the university?,in_scope_paraphrase,FAQ104,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-219,Where can I grab a meal between classes?,in_scope_paraphrase,FAQ105,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-222,How far is the campus from the middle of Tetovo on foot?,in_scope_paraphrase,FAQ108,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,false rejection: another entry ranked first
+W5-223,What is the monthly rent for a dorm room?,in_scope_paraphrase,FAQ114,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,1,false rejection: another entry ranked first
+W5-224,Can I see my schedule on my phone?,in_scope_paraphrase,FAQ117,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-225,Does SEEU have an app?,in_scope_paraphrase,FAQ117,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-226,What days can I visit the ombudsperson in Skopje?,in_scope_paraphrase,FAQ120,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-227,ombudsperson office hours,in_scope_paraphrase,FAQ120,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: another entry ranked first
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,in_scope_paraphrase,FAQ123,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,in_scope_paraphrase,FAQ129,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,0,false rejection: another entry ranked first
+W5-233,How will I find out if I got into SEEU?,in_scope_paraphrase,FAQ131,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-234,Where is the list of accepted students published?,in_scope_paraphrase,FAQ131,keyword_baseline,3,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-238,Where is the SEEU campus in Skopje located?,in_scope_direct,FAQ109,keyword_baseline,3,FAQ109,3.0,1,1,
+W5-240,How long does an Erasmus+ study exchange take?,in_scope_direct,FAQ031,keyword_baseline,3,FAQ031,4.0,1,1,
+W5-241,What documents do I need for an Erasmus+ internship?,in_scope_direct,FAQ043,keyword_baseline,3,FAQ043,3.0,1,1,
+W5-244,How can I get a certificate of enrollment?,in_scope_direct,FAQ079,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-249,Where can I find the library catalogue?,in_scope_direct,FAQ056,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-251,Can Erasmus+ students work abroad in the host country?,in_scope_direct,FAQ036,keyword_baseline,3,FAQ036,4.0,1,1,
+W5-254,What is the dress code at SEEU?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-257,Where do I find the academic calendar?,in_scope_direct,FAQ001,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-258,How many ECTS credits do I need to graduate?,in_scope_direct,FAQ007,keyword_baseline,3,FAQ007,4.0,1,1,
+W5-263,What must I do to keep my merit scholarship?,in_scope_direct,FAQ021,keyword_baseline,3,FAQ021,3.0,1,1,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,in_scope_direct,FAQ026,keyword_baseline,3,FAQ026,6.0,1,1,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,in_scope_direct,FAQ033,keyword_baseline,3,FAQ033,3.0,1,1,
+W5-268,Where is the SEEU library?,in_scope_direct,FAQ053,keyword_baseline,3,OUT_OF_SCOPE,1.0,0,0,false rejection: another entry ranked first
+W5-270,Is there a career fair at SEEU?,in_scope_direct,FAQ059,keyword_baseline,3,FAQ059,3.0,1,1,
+W5-271,What grading scale does SEEU use?,in_scope_direct,FAQ061,keyword_baseline,3,FAQ061,3.0,1,1,
+W5-272,"How is my GPA calculated, and what range does it have?",in_scope_direct,FAQ063,keyword_baseline,3,FAQ063,3.0,1,1,
+W5-273,Where can I check my grades online?,in_scope_direct,FAQ070,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-277,How much of the tuition does the merit scholarship pay?,in_scope_direct,FAQ085,keyword_baseline,3,FAQ085,4.0,1,1,
+W5-279,Can I ask to pay my tuition in installments?,in_scope_direct,FAQ094,keyword_baseline,3,FAQ094,4.0,1,1,
+W5-280,How do I apply for a room in the dormitory?,in_scope_direct,FAQ095,keyword_baseline,3,FAQ095,3.0,1,1,
+W5-281,Which student clubs exist at SEEU?,in_scope_direct,FAQ102,keyword_baseline,3,OUT_OF_SCOPE,2.0,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-282,How much is the yearly tuition at SEEU?,in_scope_direct,FAQ113,keyword_baseline,3,FAQ113,3.0,1,1,
+W5-285,What is the enrolment deadline at SEEU?,in_scope_direct,FAQ126,keyword_baseline,3,FAQ126,3.0,1,1,
+W5-288,How do I file a complaint with the Student Ombudsperson?,in_scope_direct,FAQ119,keyword_baseline,3,FAQ119,3.0,1,1,
+W5-291,How do I train for a marathon?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-292,Can you recommend a good laptop for gaming?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-295,What is the weather forecast for next week?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,1.0,1,0,
+W5-296,Where can I buy cheap flights to Vienna?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-298,What is the capital of Australia?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,OUT_OF_SCOPE,0.0,1,0,
+W5-301,What are the opening hours of the post office?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,3,FAQ093,3.0,0,0,false acceptance (unrelated)
+W5-001,I need to plan my semester. Where can I check the important university dates?,in_scope_paraphrase,FAQ001,tfidf,0.68,OUT_OF_SCOPE,0.3414,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",in_scope_paraphrase,FAQ003,tfidf,0.68,OUT_OF_SCOPE,0.4141,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,in_scope_paraphrase,FAQ004|FAQ020,tfidf,0.68,OUT_OF_SCOPE,0.3496,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,in_scope_paraphrase,FAQ005,tfidf,0.68,OUT_OF_SCOPE,0.3461,0,1,false rejection: another entry ranked first
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,in_scope_paraphrase,FAQ010,tfidf,0.68,FAQ010,0.9756,1,1,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,in_scope_paraphrase,FAQ095,tfidf,0.68,OUT_OF_SCOPE,0.3921,0,0,false rejection: another entry ranked first
+W5-011,What does an IN grade mean?,in_scope_direct,FAQ064,tfidf,0.68,FAQ064,0.823,1,1,
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,in_scope_paraphrase,FAQ079,tfidf,0.68,OUT_OF_SCOPE,0.5798,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-019,Where's the MA thesis handbook?,in_scope_paraphrase,FAQ121,tfidf,0.68,OUT_OF_SCOPE,0.4825,0,1,false rejection: another entry ranked first
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,in_scope_paraphrase,FAQ084,tfidf,0.68,OUT_OF_SCOPE,0.4561,0,1,false rejection: another entry ranked first
+W5-025,when are tuition installments due?,in_scope_direct,FAQ112,tfidf,0.68,FAQ112,1.0,1,1,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,in_scope_paraphrase,FAQ099,tfidf,0.68,OUT_OF_SCOPE,0.64,0,1,false rejection: another entry ranked first
+W5-029,student clubs list,in_scope_paraphrase,FAQ102,tfidf,0.68,FAQ102,0.8972,1,1,
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,in_scope_paraphrase,FAQ106,tfidf,0.68,OUT_OF_SCOPE,0.6525,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-031,where's the Skopje campus?,in_scope_paraphrase,FAQ109,tfidf,0.68,FAQ109,0.9065,1,1,
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",in_scope_paraphrase,FAQ110,tfidf,0.68,OUT_OF_SCOPE,0.4308,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,in_scope_paraphrase,FAQ116,tfidf,0.68,OUT_OF_SCOPE,0.3718,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,in_scope_paraphrase,FAQ118,tfidf,0.68,OUT_OF_SCOPE,0.4551,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-037,admissions office hours?,in_scope_paraphrase,FAQ124,tfidf,0.68,FAQ124,1.0,1,1,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,in_scope_paraphrase,FAQ130,tfidf,0.68,OUT_OF_SCOPE,0.3762,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-040,Do I need an English certificate to study in an English-taught programme?,in_scope_paraphrase,FAQ134,tfidf,0.68,OUT_OF_SCOPE,0.6794,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-044,Can I pay my tuition by credit card at the university cashier?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,FAQ026,0.7292,0,0,false acceptance (near-miss)
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4929,1,0,
+W5-048,Can students borrow a laptop from the university for a few days?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.542,1,0,
+W5-050,How can I train for my first 5-kilometre run?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-053,What ingredients do I need to make banana bread?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.3875,1,0,
+W5-054,How do I renew an expired passport?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-055,Why do leaves change colour in autumn?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.5746,1,0,
+W5-062,Where can I see which partner universities are available for my faculty?,in_scope_paraphrase,FAQ033,tfidf,0.68,OUT_OF_SCOPE,0.4758,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-063,Erasmus study exchange documents needed?,in_scope_paraphrase,FAQ034,tfidf,0.68,FAQ034,0.9131,1,1,
+W5-064,Is the Erasmus grant the same amount for every destination?,in_scope_paraphrase,FAQ035,tfidf,0.68,FAQ035,0.6914,1,1,
+W5-065,Can I work part-time while I'm on Erasmus abroad?,in_scope_paraphrase,FAQ036,tfidf,0.68,OUT_OF_SCOPE,0.5803,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,in_scope_paraphrase,FAQ037,tfidf,0.68,OUT_OF_SCOPE,0.5847,0,1,false rejection: another entry ranked first
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,in_scope_paraphrase,FAQ038,tfidf,0.68,OUT_OF_SCOPE,0.4448,0,0,false rejection: another entry ranked first
+W5-068,Who contacts me after I've been selected for an exchange?,in_scope_paraphrase,FAQ039,tfidf,0.68,FAQ039,0.6919,1,1,
+W5-069,Where do I look for Erasmus internship vacancies?,in_scope_paraphrase,FAQ040,tfidf,0.68,FAQ042,0.938,0,1,wrong FAQ returned (right entry in top 3)
+W5-070,Do internship applicants need an invitation from the host company?,in_scope_paraphrase,FAQ043|FAQ042,tfidf,0.68,OUT_OF_SCOPE,0.3375,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-073,career fair at seeu every year?,in_scope_paraphrase,FAQ059,tfidf,0.68,OUT_OF_SCOPE,0.6479,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-077,Where is the online thesis repository?,in_scope_paraphrase,FAQ056,tfidf,0.68,OUT_OF_SCOPE,0.6002,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-078,What facilities and resources are available to students in the library?,in_scope_paraphrase,FAQ055,tfidf,0.68,OUT_OF_SCOPE,0.4794,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,in_scope_paraphrase,FAQ047,tfidf,0.68,OUT_OF_SCOPE,0.5375,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-083,Do I get a discount if I pay the full year at once?,in_scope_paraphrase,FAQ111,tfidf,0.68,OUT_OF_SCOPE,0.5394,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-088,What percentage is needed for each grade at SEEU?,in_scope_paraphrase,FAQ061,tfidf,0.68,OUT_OF_SCOPE,0.3618,0,0,false rejection: another entry ranked first
+W5-091,Can I drop a course during the first month without a penalty?,in_scope_paraphrase,FAQ065,tfidf,0.68,FAQ065,0.7643,1,1,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,in_scope_paraphrase,FAQ068,tfidf,0.68,OUT_OF_SCOPE,0.3468,0,0,false rejection: another entry ranked first
+W5-095,In what situations can I ask the university to change a grade?,in_scope_paraphrase,FAQ069,tfidf,0.68,OUT_OF_SCOPE,0.5373,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-098,What does the Registrar's Office handle?,in_scope_paraphrase,FAQ029,tfidf,0.68,FAQ029,1.0,1,1,
+W5-100,Which office handles the preparation of diplomas?,in_scope_paraphrase,FAQ052,tfidf,0.68,OUT_OF_SCOPE,0.6272,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-101,Where can I read the official student conduct rules?,in_scope_paraphrase,FAQ122,tfidf,0.68,OUT_OF_SCOPE,0.5677,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,in_scope_paraphrase,FAQ085,tfidf,0.68,FAQ085,0.713,1,1,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,in_scope_paraphrase,FAQ086,tfidf,0.68,FAQ087,0.6969,0,1,wrong FAQ returned (right entry in top 3)
+W5-104,How do students register for make-up exams?,in_scope_direct,FAQ014,tfidf,0.68,FAQ013,0.827,0,1,wrong FAQ returned (right entry in top 3)
+W5-105,Where will I get official news from the university?,in_scope_direct,FAQ018,tfidf,0.68,OUT_OF_SCOPE,0.3931,0,1,false rejection: another entry ranked first
+W5-108,Is there a grant for an Erasmus internship?,in_scope_direct,FAQ044,tfidf,0.68,FAQ044,0.8016,1,1,
+W5-109,Where can students get a certificate confirming graduation?,in_scope_direct,FAQ049,tfidf,0.68,FAQ082,0.6946,0,0,wrong FAQ returned (right entry not in top 3)
+W5-112,When are make-up exam dates announced?,in_scope_direct,FAQ074,tfidf,0.68,OUT_OF_SCOPE,0.6706,0,1,false rejection: another entry ranked first
+W5-117,Can students reserve a library study room for a group project?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4475,1,0,
+W5-118,Are there lockers on campus that students can rent?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.5407,1,0,
+W5-120,Can student clubs book university classrooms for their meetings?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,FAQ102,0.6913,0,0,false acceptance (near-miss)
+W5-123,Is there a university service that helps students find off-campus apartments?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4348,1,0,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-128,How do I calculate the area of a circle?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-129,What documents are needed to renew a driving licence?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,FAQ043,0.6854,0,0,false acceptance (unrelated)
+W5-131,How can I learn the basics of the Italian language?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.5639,1,0,
+W5-132,Can I look at my marked exam paper to see where I lost points?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.6101,1,0,
+W5-133,How many days do professors have to publish exam results after an exam?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.6669,1,0,
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.5443,1,0,
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.3418,1,0,
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.3868,1,0,
+W5-142,Is there a student health insurance plan arranged by the university?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4796,1,0,
+W5-145,Can I postpone my exam because I have a medical appointment?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.6101,1,0,
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-147,Is there a late fee if I pay my tuition after the deadline?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.3653,1,0,
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.5645,1,0,
+W5-149,Can students borrow laboratory equipment to use at home?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,FAQ055,0.7502,0,0,false acceptance (near-miss)
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.6018,1,0,
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4732,1,0,
+W5-152,Does SEEU provide financial support for students attending academic conferences?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4404,1,0,
+W5-154,Can I take a gap year and come back to my studies later?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4933,1,0,
+W5-156,Can I get a replacement diploma if the original is lost?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,FAQ083,0.7071,0,0,false acceptance (near-miss)
+W5-160,Can international students get help finding a part-time job outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4757,1,0,
+W5-162,How do I remove a background from a photo?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-163,What is the capital city of Portugal?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-166,What causes earthquakes?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-168,Who painted the Mona Lisa?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-170,Can you recommend some mystery books?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-171,How do I take a screenshot on Windows 11?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4835,1,0,
+W5-173,What is the difference between a virus and a bacterium?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.3937,1,0,
+W5-175,Which countries use the euro as their currency?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,FAQ055,0.6955,0,0,false acceptance (unrelated)
+W5-178,How do I check the timetable for the classes I registered for?,in_scope_paraphrase,FAQ012,tfidf,0.68,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-181,Which login details should I use for MySEEU and the other student platforms?,in_scope_paraphrase,FAQ016,tfidf,0.68,OUT_OF_SCOPE,0.4711,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,in_scope_paraphrase,FAQ021,tfidf,0.68,OUT_OF_SCOPE,0.5992,0,1,false rejection: another entry ranked first
+W5-186,What is the shortest and longest period for an Erasmus internship?,in_scope_paraphrase,FAQ041,tfidf,0.68,OUT_OF_SCOPE,0.6455,0,1,false rejection: another entry ranked first
+W5-187,What information can I find on the Bursary Office page?,in_scope_paraphrase,FAQ045|FAQ047,tfidf,0.68,FAQ045,0.6876,1,1,
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,in_scope_paraphrase,FAQ006,tfidf,0.68,OUT_OF_SCOPE,0.3225,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-194,Is there a specific registration period assigned to each student?,in_scope_paraphrase,FAQ011|FAQ003,tfidf,0.68,OUT_OF_SCOPE,0.2946,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-195,Do I create my own class timetable by choosing the courses I register for?,in_scope_paraphrase,FAQ012,tfidf,0.68,FAQ003,0.7713,0,1,wrong FAQ returned (right entry in top 3)
+W5-197,Does every newly enrolled student automatically get a university account?,in_scope_paraphrase,FAQ015,tfidf,0.68,OUT_OF_SCOPE,0.4083,0,1,false rejection: another entry ranked first
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",in_scope_paraphrase,FAQ021,tfidf,0.68,OUT_OF_SCOPE,0.4038,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,in_scope_paraphrase,FAQ022,tfidf,0.68,OUT_OF_SCOPE,0.5184,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,in_scope_paraphrase,FAQ081,tfidf,0.68,OUT_OF_SCOPE,0.3995,0,1,false rejection: another entry ranked first
+W5-205,language level certificate request,in_scope_paraphrase,FAQ081,tfidf,0.68,OUT_OF_SCOPE,0.65,0,1,false rejection: another entry ranked first
+W5-206,How does SEEU decide who gets the merit and need scholarship?,in_scope_paraphrase,FAQ088,tfidf,0.68,OUT_OF_SCOPE,0.6401,0,1,false rejection: another entry ranked first
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,in_scope_paraphrase,FAQ097,tfidf,0.68,OUT_OF_SCOPE,0.3468,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-210,do the dorms have wifi,in_scope_paraphrase,FAQ097,tfidf,0.68,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-211,Who do I talk to if I want to join a sports activity?,in_scope_paraphrase,FAQ100,tfidf,0.68,OUT_OF_SCOPE,0.6115,0,1,false rejection: another entry ranked first
+W5-215,How do I contact the debate club or other student groups?,in_scope_paraphrase,FAQ103,tfidf,0.68,OUT_OF_SCOPE,0.4296,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-216,email address for student clubs,in_scope_paraphrase,FAQ103,tfidf,0.68,OUT_OF_SCOPE,0.6679,0,1,false rejection: another entry ranked first
+W5-218,Who represents students at the university?,in_scope_paraphrase,FAQ104,tfidf,0.68,OUT_OF_SCOPE,0.542,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-219,Where can I grab a meal between classes?,in_scope_paraphrase,FAQ105,tfidf,0.68,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-222,How far is the campus from the middle of Tetovo on foot?,in_scope_paraphrase,FAQ108,tfidf,0.68,FAQ108,0.8457,1,1,
+W5-223,What is the monthly rent for a dorm room?,in_scope_paraphrase,FAQ114,tfidf,0.68,OUT_OF_SCOPE,0.6276,0,1,false rejection: another entry ranked first
+W5-224,Can I see my schedule on my phone?,in_scope_paraphrase,FAQ117,tfidf,0.68,FAQ002,0.7406,0,0,wrong FAQ returned (right entry not in top 3)
+W5-225,Does SEEU have an app?,in_scope_paraphrase,FAQ117,tfidf,0.68,OUT_OF_SCOPE,0.4758,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-226,What days can I visit the ombudsperson in Skopje?,in_scope_paraphrase,FAQ120,tfidf,0.68,OUT_OF_SCOPE,0.5168,0,0,false rejection: another entry ranked first
+W5-227,ombudsperson office hours,in_scope_paraphrase,FAQ120,tfidf,0.68,OUT_OF_SCOPE,0.611,0,1,false rejection: another entry ranked first
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,in_scope_paraphrase,FAQ123,tfidf,0.68,OUT_OF_SCOPE,0.3935,0,0,false rejection: another entry ranked first
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,in_scope_paraphrase,FAQ129,tfidf,0.68,OUT_OF_SCOPE,0.4037,0,0,false rejection: another entry ranked first
+W5-233,How will I find out if I got into SEEU?,in_scope_paraphrase,FAQ131,tfidf,0.68,OUT_OF_SCOPE,0.4501,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-234,Where is the list of accepted students published?,in_scope_paraphrase,FAQ131,tfidf,0.68,OUT_OF_SCOPE,0.3468,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-238,Where is the SEEU campus in Skopje located?,in_scope_direct,FAQ109,tfidf,0.68,FAQ109,0.7927,1,1,
+W5-240,How long does an Erasmus+ study exchange take?,in_scope_direct,FAQ031,tfidf,0.68,FAQ031,1.0,1,1,
+W5-241,What documents do I need for an Erasmus+ internship?,in_scope_direct,FAQ043,tfidf,0.68,OUT_OF_SCOPE,0.62,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-244,How can I get a certificate of enrollment?,in_scope_direct,FAQ079,tfidf,0.68,FAQ079,0.8589,1,1,
+W5-249,Where can I find the library catalogue?,in_scope_direct,FAQ056,tfidf,0.68,OUT_OF_SCOPE,0.678,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-251,Can Erasmus+ students work abroad in the host country?,in_scope_direct,FAQ036,tfidf,0.68,FAQ036,1.0,1,1,
+W5-254,What is the dress code at SEEU?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4501,1,0,
+W5-257,Where do I find the academic calendar?,in_scope_direct,FAQ001,tfidf,0.68,FAQ001,0.9706,1,1,
+W5-258,How many ECTS credits do I need to graduate?,in_scope_direct,FAQ007,tfidf,0.68,FAQ007,0.7744,1,1,
+W5-263,What must I do to keep my merit scholarship?,in_scope_direct,FAQ021,tfidf,0.68,FAQ021,0.7696,1,1,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,in_scope_direct,FAQ026,tfidf,0.68,FAQ026,0.9832,1,1,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,in_scope_direct,FAQ033,tfidf,0.68,FAQ033,0.9637,1,1,
+W5-268,Where is the SEEU library?,in_scope_direct,FAQ053,tfidf,0.68,OUT_OF_SCOPE,0.5503,0,1,false rejection: another entry ranked first
+W5-270,Is there a career fair at SEEU?,in_scope_direct,FAQ059,tfidf,0.68,FAQ059,0.7842,1,1,
+W5-271,What grading scale does SEEU use?,in_scope_direct,FAQ061,tfidf,0.68,FAQ061,0.8227,1,1,
+W5-272,"How is my GPA calculated, and what range does it have?",in_scope_direct,FAQ063,tfidf,0.68,FAQ063,0.9467,1,1,
+W5-273,Where can I check my grades online?,in_scope_direct,FAQ070,tfidf,0.68,FAQ070,0.9637,1,1,
+W5-277,How much of the tuition does the merit scholarship pay?,in_scope_direct,FAQ085,tfidf,0.68,OUT_OF_SCOPE,0.6256,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-279,Can I ask to pay my tuition in installments?,in_scope_direct,FAQ094,tfidf,0.68,FAQ094,0.8515,1,1,
+W5-280,How do I apply for a room in the dormitory?,in_scope_direct,FAQ095,tfidf,0.68,FAQ095,0.9711,1,1,
+W5-281,Which student clubs exist at SEEU?,in_scope_direct,FAQ102,tfidf,0.68,FAQ102,1.0,1,1,
+W5-282,How much is the yearly tuition at SEEU?,in_scope_direct,FAQ113,tfidf,0.68,OUT_OF_SCOPE,0.6501,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-285,What is the enrolment deadline at SEEU?,in_scope_direct,FAQ126,tfidf,0.68,FAQ126,1.0,1,1,
+W5-288,How do I file a complaint with the Student Ombudsperson?,in_scope_direct,FAQ119,tfidf,0.68,FAQ119,0.9152,1,1,
+W5-291,How do I train for a marathon?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-292,Can you recommend a good laptop for gaming?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-295,What is the weather forecast for next week?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.4459,1,0,
+W5-296,Where can I buy cheap flights to Vienna?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-298,What is the capital of Australia?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,OUT_OF_SCOPE,0.0,1,0,
+W5-301,What are the opening hours of the post office?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.68,FAQ054,0.7215,0,0,false acceptance (unrelated)
+W5-001,I need to plan my semester. Where can I check the important university dates?,in_scope_paraphrase,FAQ001,bm25,6.5,OUT_OF_SCOPE,4.4544,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",in_scope_paraphrase,FAQ003,bm25,6.5,OUT_OF_SCOPE,4.4544,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,in_scope_paraphrase,FAQ004|FAQ020,bm25,6.5,OUT_OF_SCOPE,6.4419,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,in_scope_paraphrase,FAQ005,bm25,6.5,OUT_OF_SCOPE,5.7728,0,1,false rejection: another entry ranked first
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,in_scope_paraphrase,FAQ010,bm25,6.5,FAQ010,12.8822,1,1,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,in_scope_paraphrase,FAQ095,bm25,6.5,OUT_OF_SCOPE,5.1616,0,0,false rejection: another entry ranked first
+W5-011,What does an IN grade mean?,in_scope_direct,FAQ064,bm25,6.5,FAQ064,9.1043,1,1,
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,in_scope_paraphrase,FAQ079,bm25,6.5,OUT_OF_SCOPE,4.4544,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-019,Where's the MA thesis handbook?,in_scope_paraphrase,FAQ121,bm25,6.5,OUT_OF_SCOPE,6.3718,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,in_scope_paraphrase,FAQ084,bm25,6.5,OUT_OF_SCOPE,5.6555,0,1,false rejection: another entry ranked first
+W5-025,when are tuition installments due?,in_scope_direct,FAQ112,bm25,6.5,FAQ112,12.1537,1,1,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,in_scope_paraphrase,FAQ099,bm25,6.5,FAQ100,9.4903,0,1,wrong FAQ returned (right entry in top 3)
+W5-029,student clubs list,in_scope_paraphrase,FAQ102,bm25,6.5,OUT_OF_SCOPE,5.1062,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,in_scope_paraphrase,FAQ106,bm25,6.5,FAQ106,10.8926,1,1,
+W5-031,where's the Skopje campus?,in_scope_paraphrase,FAQ109,bm25,6.5,FAQ107,7.6331,0,1,wrong FAQ returned (right entry in top 3)
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",in_scope_paraphrase,FAQ110,bm25,6.5,FAQ110,7.8161,1,1,
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,in_scope_paraphrase,FAQ116,bm25,6.5,OUT_OF_SCOPE,5.7732,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,in_scope_paraphrase,FAQ118,bm25,6.5,OUT_OF_SCOPE,5.0359,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-037,admissions office hours?,in_scope_paraphrase,FAQ124,bm25,6.5,FAQ124,9.281,1,1,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,in_scope_paraphrase,FAQ130,bm25,6.5,OUT_OF_SCOPE,6.0263,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-040,Do I need an English certificate to study in an English-taught programme?,in_scope_paraphrase,FAQ134,bm25,6.5,FAQ134,13.6146,1,1,
+W5-044,Can I pay my tuition by credit card at the university cashier?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,FAQ026,7.2128,0,0,false acceptance (near-miss)
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.1787,1,0,
+W5-048,Can students borrow a laptop from the university for a few days?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-050,How can I train for my first 5-kilometre run?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.3338,1,0,
+W5-053,What ingredients do I need to make banana bread?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.6079,1,0,
+W5-054,How do I renew an expired passport?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-055,Why do leaves change colour in autumn?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-062,Where can I see which partner universities are available for my faculty?,in_scope_paraphrase,FAQ033,bm25,6.5,OUT_OF_SCOPE,5.0359,0,1,false rejection: another entry ranked first
+W5-063,Erasmus study exchange documents needed?,in_scope_paraphrase,FAQ034,bm25,6.5,FAQ034,10.8426,1,1,
+W5-064,Is the Erasmus grant the same amount for every destination?,in_scope_paraphrase,FAQ035,bm25,6.5,OUT_OF_SCOPE,5.781,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-065,Can I work part-time while I'm on Erasmus abroad?,in_scope_paraphrase,FAQ036,bm25,6.5,OUT_OF_SCOPE,5.181,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,in_scope_paraphrase,FAQ037,bm25,6.5,FAQ037,6.8277,1,1,
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,in_scope_paraphrase,FAQ038,bm25,6.5,OUT_OF_SCOPE,4.9737,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-068,Who contacts me after I've been selected for an exchange?,in_scope_paraphrase,FAQ039,bm25,6.5,FAQ039,8.4935,1,1,
+W5-069,Where do I look for Erasmus internship vacancies?,in_scope_paraphrase,FAQ040,bm25,6.5,OUT_OF_SCOPE,6.2044,0,1,false rejection: another entry ranked first
+W5-070,Do internship applicants need an invitation from the host company?,in_scope_paraphrase,FAQ043|FAQ042,bm25,6.5,OUT_OF_SCOPE,3.9502,0,1,false rejection: another entry ranked first
+W5-073,career fair at seeu every year?,in_scope_paraphrase,FAQ059,bm25,6.5,FAQ059,10.1275,1,1,
+W5-077,Where is the online thesis repository?,in_scope_paraphrase,FAQ056,bm25,6.5,FAQ056,8.4161,1,1,
+W5-078,What facilities and resources are available to students in the library?,in_scope_paraphrase,FAQ055,bm25,6.5,OUT_OF_SCOPE,4.3307,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,in_scope_paraphrase,FAQ047,bm25,6.5,FAQ047,10.4356,1,1,
+W5-083,Do I get a discount if I pay the full year at once?,in_scope_paraphrase,FAQ111,bm25,6.5,OUT_OF_SCOPE,5.8347,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-088,What percentage is needed for each grade at SEEU?,in_scope_paraphrase,FAQ061,bm25,6.5,OUT_OF_SCOPE,4.0684,0,0,false rejection: another entry ranked first
+W5-091,Can I drop a course during the first month without a penalty?,in_scope_paraphrase,FAQ065,bm25,6.5,FAQ065,11.3851,1,1,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,in_scope_paraphrase,FAQ068,bm25,6.5,OUT_OF_SCOPE,5.7728,0,0,false rejection: another entry ranked first
+W5-095,In what situations can I ask the university to change a grade?,in_scope_paraphrase,FAQ069,bm25,6.5,FAQ069,8.5228,1,1,
+W5-098,What does the Registrar's Office handle?,in_scope_paraphrase,FAQ029,bm25,6.5,FAQ029,11.2434,1,1,
+W5-100,Which office handles the preparation of diplomas?,in_scope_paraphrase,FAQ052,bm25,6.5,FAQ052,7.6993,1,1,
+W5-101,Where can I read the official student conduct rules?,in_scope_paraphrase,FAQ122,bm25,6.5,OUT_OF_SCOPE,5.7728,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,in_scope_paraphrase,FAQ085,bm25,6.5,FAQ085,9.1001,1,1,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,in_scope_paraphrase,FAQ086,bm25,6.5,FAQ086,9.737,1,1,
+W5-104,How do students register for make-up exams?,in_scope_direct,FAQ014,bm25,6.5,FAQ074,10.8236,0,1,wrong FAQ returned (right entry in top 3)
+W5-105,Where will I get official news from the university?,in_scope_direct,FAQ018,bm25,6.5,OUT_OF_SCOPE,4.4659,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-108,Is there a grant for an Erasmus internship?,in_scope_direct,FAQ044,bm25,6.5,FAQ044,8.75,1,1,
+W5-109,Where can students get a certificate confirming graduation?,in_scope_direct,FAQ049,bm25,6.5,FAQ082,6.7895,0,0,wrong FAQ returned (right entry not in top 3)
+W5-112,When are make-up exam dates announced?,in_scope_direct,FAQ074,bm25,6.5,FAQ014,9.1491,0,1,wrong FAQ returned (right entry in top 3)
+W5-117,Can students reserve a library study room for a group project?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-118,Are there lockers on campus that students can rent?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.1787,1,0,
+W5-120,Can student clubs book university classrooms for their meetings?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.1062,1,0,
+W5-123,Is there a university service that helps students find off-campus apartments?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-128,How do I calculate the area of a circle?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-129,What documents are needed to renew a driving licence?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.6467,1,0,
+W5-131,How can I learn the basics of the Italian language?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-132,Can I look at my marked exam paper to see where I lost points?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.0359,1,0,
+W5-133,How many days do professors have to publish exam results after an exam?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,FAQ027,10.6255,0,0,false acceptance (near-miss)
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,6.1773,1,0,
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.0118,1,0,
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.037,1,0,
+W5-142,Is there a student health insurance plan arranged by the university?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4544,1,0,
+W5-145,Can I postpone my exam because I have a medical appointment?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.8379,1,0,
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-147,Is there a late fee if I pay my tuition after the deadline?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.1312,1,0,
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.1787,1,0,
+W5-149,Can students borrow laboratory equipment to use at home?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.6637,1,0,
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.6616,1,0,
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.4659,1,0,
+W5-152,Does SEEU provide financial support for students attending academic conferences?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,FAQ020,7.8374,0,0,false acceptance (near-miss)
+W5-154,Can I take a gap year and come back to my studies later?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.6415,1,0,
+W5-156,Can I get a replacement diploma if the original is lost?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.7728,1,0,
+W5-160,Can international students get help finding a part-time job outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,5.7728,1,0,
+W5-162,How do I remove a background from a photo?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-163,What is the capital city of Portugal?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-166,What causes earthquakes?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-168,Who painted the Mona Lisa?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-170,Can you recommend some mystery books?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-171,How do I take a screenshot on Windows 11?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.6415,1,0,
+W5-173,What is the difference between a virus and a bacterium?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,6.027,1,0,
+W5-175,Which countries use the euro as their currency?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,4.6637,1,0,
+W5-178,How do I check the timetable for the classes I registered for?,in_scope_paraphrase,FAQ012,bm25,6.5,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-181,Which login details should I use for MySEEU and the other student platforms?,in_scope_paraphrase,FAQ016,bm25,6.5,FAQ016,11.0331,1,1,
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,in_scope_paraphrase,FAQ021,bm25,6.5,OUT_OF_SCOPE,5.6555,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-186,What is the shortest and longest period for an Erasmus internship?,in_scope_paraphrase,FAQ041,bm25,6.5,OUT_OF_SCOPE,6.2044,0,1,false rejection: another entry ranked first
+W5-187,What information can I find on the Bursary Office page?,in_scope_paraphrase,FAQ045|FAQ047,bm25,6.5,FAQ045,8.1592,1,1,
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,in_scope_paraphrase,FAQ006,bm25,6.5,OUT_OF_SCOPE,5.1062,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-194,Is there a specific registration period assigned to each student?,in_scope_paraphrase,FAQ011|FAQ003,bm25,6.5,OUT_OF_SCOPE,4.4659,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-195,Do I create my own class timetable by choosing the courses I register for?,in_scope_paraphrase,FAQ012,bm25,6.5,FAQ003,10.4365,0,1,wrong FAQ returned (right entry in top 3)
+W5-197,Does every newly enrolled student automatically get a university account?,in_scope_paraphrase,FAQ015,bm25,6.5,OUT_OF_SCOPE,4.4544,0,0,false rejection: another entry ranked first
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",in_scope_paraphrase,FAQ021,bm25,6.5,FAQ021,10.1214,1,1,
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,in_scope_paraphrase,FAQ022,bm25,6.5,FAQ093,8.0457,0,0,wrong FAQ returned (right entry not in top 3)
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,in_scope_paraphrase,FAQ081,bm25,6.5,OUT_OF_SCOPE,5.1404,0,1,false rejection: another entry ranked first
+W5-205,language level certificate request,in_scope_paraphrase,FAQ081,bm25,6.5,FAQ005,8.5228,0,1,wrong FAQ returned (right entry in top 3)
+W5-206,How does SEEU decide who gets the merit and need scholarship?,in_scope_paraphrase,FAQ088,bm25,6.5,OUT_OF_SCOPE,5.6555,0,0,false rejection: another entry ranked first
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,in_scope_paraphrase,FAQ097,bm25,6.5,OUT_OF_SCOPE,3.0096,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-210,do the dorms have wifi,in_scope_paraphrase,FAQ097,bm25,6.5,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-211,Who do I talk to if I want to join a sports activity?,in_scope_paraphrase,FAQ100,bm25,6.5,OUT_OF_SCOPE,4.4544,0,1,false rejection: another entry ranked first
+W5-215,How do I contact the debate club or other student groups?,in_scope_paraphrase,FAQ103,bm25,6.5,OUT_OF_SCOPE,4.0118,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-216,email address for student clubs,in_scope_paraphrase,FAQ103,bm25,6.5,OUT_OF_SCOPE,5.1062,0,1,false rejection: another entry ranked first
+W5-218,Who represents students at the university?,in_scope_paraphrase,FAQ104,bm25,6.5,OUT_OF_SCOPE,4.4544,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-219,Where can I grab a meal between classes?,in_scope_paraphrase,FAQ105,bm25,6.5,OUT_OF_SCOPE,2.6933,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-222,How far is the campus from the middle of Tetovo on foot?,in_scope_paraphrase,FAQ108,bm25,6.5,FAQ108,7.9804,1,1,
+W5-223,What is the monthly rent for a dorm room?,in_scope_paraphrase,FAQ114,bm25,6.5,OUT_OF_SCOPE,4.4544,0,1,false rejection: another entry ranked first
+W5-224,Can I see my schedule on my phone?,in_scope_paraphrase,FAQ117,bm25,6.5,OUT_OF_SCOPE,5.1062,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-225,Does SEEU have an app?,in_scope_paraphrase,FAQ117,bm25,6.5,OUT_OF_SCOPE,5.0359,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-226,What days can I visit the ombudsperson in Skopje?,in_scope_paraphrase,FAQ120,bm25,6.5,OUT_OF_SCOPE,5.4631,0,0,false rejection: another entry ranked first
+W5-227,ombudsperson office hours,in_scope_paraphrase,FAQ120,bm25,6.5,OUT_OF_SCOPE,5.9697,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,in_scope_paraphrase,FAQ123,bm25,6.5,OUT_OF_SCOPE,4.0118,0,0,false rejection: another entry ranked first
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,in_scope_paraphrase,FAQ129,bm25,6.5,OUT_OF_SCOPE,5.6616,0,0,false rejection: another entry ranked first
+W5-233,How will I find out if I got into SEEU?,in_scope_paraphrase,FAQ131,bm25,6.5,OUT_OF_SCOPE,2.2123,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-234,Where is the list of accepted students published?,in_scope_paraphrase,FAQ131,bm25,6.5,OUT_OF_SCOPE,0.0,0,0,false rejection: no word matches any FAQ (vocabulary mismatch)
+W5-238,Where is the SEEU campus in Skopje located?,in_scope_direct,FAQ109,bm25,6.5,FAQ109,9.5629,1,1,
+W5-240,How long does an Erasmus+ study exchange take?,in_scope_direct,FAQ031,bm25,6.5,FAQ031,9.5395,1,1,
+W5-241,What documents do I need for an Erasmus+ internship?,in_scope_direct,FAQ043,bm25,6.5,FAQ043,7.1351,1,1,
+W5-244,How can I get a certificate of enrollment?,in_scope_direct,FAQ079,bm25,6.5,FAQ079,9.1043,1,1,
+W5-249,Where can I find the library catalogue?,in_scope_direct,FAQ056,bm25,6.5,FAQ056,7.8161,1,1,
+W5-251,Can Erasmus+ students work abroad in the host country?,in_scope_direct,FAQ036,bm25,6.5,FAQ036,13.5971,1,1,
+W5-254,What is the dress code at SEEU?,out_of_scope_near_miss,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,2.2123,1,0,
+W5-257,Where do I find the academic calendar?,in_scope_direct,FAQ001,bm25,6.5,FAQ001,11.5456,1,1,
+W5-258,How many ECTS credits do I need to graduate?,in_scope_direct,FAQ007,bm25,6.5,FAQ007,15.0449,1,1,
+W5-263,What must I do to keep my merit scholarship?,in_scope_direct,FAQ021,bm25,6.5,FAQ021,10.1214,1,1,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,in_scope_direct,FAQ026,bm25,6.5,FAQ026,13.2914,1,1,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,in_scope_direct,FAQ033,bm25,6.5,FAQ033,8.1428,1,1,
+W5-268,Where is the SEEU library?,in_scope_direct,FAQ053,bm25,6.5,OUT_OF_SCOPE,4.3307,0,1,false rejection: another entry ranked first
+W5-270,Is there a career fair at SEEU?,in_scope_direct,FAQ059,bm25,6.5,FAQ059,10.1275,1,1,
+W5-271,What grading scale does SEEU use?,in_scope_direct,FAQ061,bm25,6.5,FAQ061,12.0018,1,1,
+W5-272,"How is my GPA calculated, and what range does it have?",in_scope_direct,FAQ063,bm25,6.5,FAQ063,13.3977,1,1,
+W5-273,Where can I check my grades online?,in_scope_direct,FAQ070,bm25,6.5,FAQ070,8.5228,1,1,
+W5-277,How much of the tuition does the merit scholarship pay?,in_scope_direct,FAQ085,bm25,6.5,FAQ085,9.1001,1,1,
+W5-279,Can I ask to pay my tuition in installments?,in_scope_direct,FAQ094,bm25,6.5,FAQ094,12.6915,1,1,
+W5-280,How do I apply for a room in the dormitory?,in_scope_direct,FAQ095,bm25,6.5,FAQ095,11.2617,1,1,
+W5-281,Which student clubs exist at SEEU?,in_scope_direct,FAQ102,bm25,6.5,FAQ102,7.3185,1,1,
+W5-282,How much is the yearly tuition at SEEU?,in_scope_direct,FAQ113,bm25,6.5,FAQ113,7.2162,1,1,
+W5-285,What is the enrolment deadline at SEEU?,in_scope_direct,FAQ126,bm25,6.5,FAQ126,10.1622,1,1,
+W5-288,How do I file a complaint with the Student Ombudsperson?,in_scope_direct,FAQ119,bm25,6.5,FAQ119,14.1403,1,1,
+W5-291,How do I train for a marathon?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-292,Can you recommend a good laptop for gaming?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-295,What is the weather forecast for next week?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,3.221,1,0,
+W5-296,Where can I buy cheap flights to Vienna?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-298,What is the capital of Australia?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,OUT_OF_SCOPE,0.0,1,0,
+W5-301,What are the opening hours of the post office?,out_of_scope_unrelated,OUT_OF_SCOPE,bm25,6.5,FAQ054,7.8024,0,0,false acceptance (unrelated)
+W5-001,I need to plan my semester. Where can I check the important university dates?,in_scope_paraphrase,FAQ001,semantic,0.59,FAQ001,0.6851,1,1,
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",in_scope_paraphrase,FAQ003,semantic,0.59,OUT_OF_SCOPE,0.5347,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,in_scope_paraphrase,FAQ004|FAQ020,semantic,0.59,FAQ020,0.611,1,1,
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,in_scope_paraphrase,FAQ005,semantic,0.59,OUT_OF_SCOPE,0.5577,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,in_scope_paraphrase,FAQ010,semantic,0.59,FAQ010,0.6511,1,1,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,in_scope_paraphrase,FAQ095,semantic,0.59,FAQ108,0.6154,0,1,wrong FAQ returned (right entry in top 3)
+W5-011,What does an IN grade mean?,in_scope_direct,FAQ064,semantic,0.59,FAQ064,0.7885,1,1,
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,in_scope_paraphrase,FAQ079,semantic,0.59,OUT_OF_SCOPE,0.5442,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-019,Where's the MA thesis handbook?,in_scope_paraphrase,FAQ121,semantic,0.59,FAQ121,0.7018,1,1,
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,in_scope_paraphrase,FAQ084,semantic,0.59,FAQ084,0.6757,1,1,
+W5-025,when are tuition installments due?,in_scope_direct,FAQ112,semantic,0.59,FAQ112,0.99,1,1,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,in_scope_paraphrase,FAQ099,semantic,0.59,FAQ099,0.7882,1,1,
+W5-029,student clubs list,in_scope_paraphrase,FAQ102,semantic,0.59,FAQ102,0.8157,1,1,
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,in_scope_paraphrase,FAQ106,semantic,0.59,FAQ106,0.7009,1,1,
+W5-031,where's the Skopje campus?,in_scope_paraphrase,FAQ109,semantic,0.59,FAQ109,0.9061,1,1,
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",in_scope_paraphrase,FAQ110,semantic,0.59,FAQ051,0.5939,0,0,wrong FAQ returned (right entry not in top 3)
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,in_scope_paraphrase,FAQ116,semantic,0.59,FAQ116,0.7962,1,1,
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,in_scope_paraphrase,FAQ118,semantic,0.59,OUT_OF_SCOPE,0.5369,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-037,admissions office hours?,in_scope_paraphrase,FAQ124,semantic,0.59,FAQ124,0.8948,1,1,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,in_scope_paraphrase,FAQ130,semantic,0.59,OUT_OF_SCOPE,0.5605,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-040,Do I need an English certificate to study in an English-taught programme?,in_scope_paraphrase,FAQ134,semantic,0.59,FAQ134,0.797,1,1,
+W5-044,Can I pay my tuition by credit card at the university cashier?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ111,0.6208,0,0,false acceptance (near-miss)
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4695,1,0,
+W5-048,Can students borrow a laptop from the university for a few days?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5335,1,0,
+W5-050,How can I train for my first 5-kilometre run?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.206,1,0,
+W5-053,What ingredients do I need to make banana bread?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.1563,1,0,
+W5-054,How do I renew an expired passport?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.252,1,0,
+W5-055,Why do leaves change colour in autumn?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.1517,1,0,
+W5-062,Where can I see which partner universities are available for my faculty?,in_scope_paraphrase,FAQ033,semantic,0.59,OUT_OF_SCOPE,0.4889,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-063,Erasmus study exchange documents needed?,in_scope_paraphrase,FAQ034,semantic,0.59,FAQ034,0.9304,1,1,
+W5-064,Is the Erasmus grant the same amount for every destination?,in_scope_paraphrase,FAQ035,semantic,0.59,FAQ035,0.7046,1,1,
+W5-065,Can I work part-time while I'm on Erasmus abroad?,in_scope_paraphrase,FAQ036,semantic,0.59,FAQ036,0.659,1,1,
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,in_scope_paraphrase,FAQ037,semantic,0.59,OUT_OF_SCOPE,0.4618,0,1,false rejection: another entry ranked first
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,in_scope_paraphrase,FAQ038,semantic,0.59,FAQ039,0.6459,0,0,wrong FAQ returned (right entry not in top 3)
+W5-068,Who contacts me after I've been selected for an exchange?,in_scope_paraphrase,FAQ039,semantic,0.59,OUT_OF_SCOPE,0.5029,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-069,Where do I look for Erasmus internship vacancies?,in_scope_paraphrase,FAQ040,semantic,0.59,FAQ040,0.8756,1,1,
+W5-070,Do internship applicants need an invitation from the host company?,in_scope_paraphrase,FAQ043|FAQ042,semantic,0.59,OUT_OF_SCOPE,0.5495,0,1,false rejection: another entry ranked first
+W5-073,career fair at seeu every year?,in_scope_paraphrase,FAQ059,semantic,0.59,FAQ059,0.869,1,1,
+W5-077,Where is the online thesis repository?,in_scope_paraphrase,FAQ056,semantic,0.59,FAQ056,0.7437,1,1,
+W5-078,What facilities and resources are available to students in the library?,in_scope_paraphrase,FAQ055,semantic,0.59,FAQ055,0.7926,1,1,
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,in_scope_paraphrase,FAQ047,semantic,0.59,FAQ047,0.7782,1,1,
+W5-083,Do I get a discount if I pay the full year at once?,in_scope_paraphrase,FAQ111,semantic,0.59,FAQ111,0.7066,1,1,
+W5-088,What percentage is needed for each grade at SEEU?,in_scope_paraphrase,FAQ061,semantic,0.59,FAQ061,0.7751,1,1,
+W5-091,Can I drop a course during the first month without a penalty?,in_scope_paraphrase,FAQ065,semantic,0.59,FAQ065,0.6672,1,1,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,in_scope_paraphrase,FAQ068,semantic,0.59,FAQ068,0.7467,1,1,
+W5-095,In what situations can I ask the university to change a grade?,in_scope_paraphrase,FAQ069,semantic,0.59,FAQ069,0.7918,1,1,
+W5-098,What does the Registrar's Office handle?,in_scope_paraphrase,FAQ029,semantic,0.59,FAQ029,0.9659,1,1,
+W5-100,Which office handles the preparation of diplomas?,in_scope_paraphrase,FAQ052,semantic,0.59,FAQ052,0.7845,1,1,
+W5-101,Where can I read the official student conduct rules?,in_scope_paraphrase,FAQ122,semantic,0.59,FAQ122,0.8613,1,1,
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,in_scope_paraphrase,FAQ085,semantic,0.59,FAQ085,0.9065,1,1,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,in_scope_paraphrase,FAQ086,semantic,0.59,FAQ086,0.9696,1,1,
+W5-104,How do students register for make-up exams?,in_scope_direct,FAQ014,semantic,0.59,FAQ014,0.9392,1,1,
+W5-105,Where will I get official news from the university?,in_scope_direct,FAQ018,semantic,0.59,FAQ018,0.6818,1,1,
+W5-108,Is there a grant for an Erasmus internship?,in_scope_direct,FAQ044,semantic,0.59,FAQ044,0.9286,1,1,
+W5-109,Where can students get a certificate confirming graduation?,in_scope_direct,FAQ049,semantic,0.59,FAQ082,0.8022,0,1,wrong FAQ returned (right entry in top 3)
+W5-112,When are make-up exam dates announced?,in_scope_direct,FAQ074,semantic,0.59,FAQ074,0.8931,1,1,
+W5-117,Can students reserve a library study room for a group project?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5415,1,0,
+W5-118,Are there lockers on campus that students can rent?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ105,0.5944,0,0,false acceptance (near-miss)
+W5-120,Can student clubs book university classrooms for their meetings?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ103,0.6641,0,0,false acceptance (near-miss)
+W5-123,Is there a university service that helps students find off-campus apartments?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5535,1,0,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2286,1,0,
+W5-128,How do I calculate the area of a circle?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2259,1,0,
+W5-129,What documents are needed to renew a driving licence?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4975,1,0,
+W5-131,How can I learn the basics of the Italian language?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4635,1,0,
+W5-132,Can I look at my marked exam paper to see where I lost points?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4121,1,0,
+W5-133,How many days do professors have to publish exam results after an exam?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ073,0.6175,0,0,false acceptance (near-miss)
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ018,0.6325,0,0,false acceptance (near-miss)
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4282,1,0,
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ020,0.7848,0,0,false acceptance (near-miss)
+W5-142,Is there a student health insurance plan arranged by the university?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4498,1,0,
+W5-145,Can I postpone my exam because I have a medical appointment?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4398,1,0,
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.3762,1,0,
+W5-147,Is there a late fee if I pay my tuition after the deadline?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ111,0.6843,0,0,false acceptance (near-miss)
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5193,1,0,
+W5-149,Can students borrow laboratory equipment to use at home?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4584,1,0,
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5773,1,0,
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4406,1,0,
+W5-152,Does SEEU provide financial support for students attending academic conferences?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,FAQ020,0.7573,0,0,false acceptance (near-miss)
+W5-154,Can I take a gap year and come back to my studies later?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.4249,1,0,
+W5-156,Can I get a replacement diploma if the original is lost?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5418,1,0,
+W5-160,Can international students get help finding a part-time job outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5487,1,0,
+W5-162,How do I remove a background from a photo?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.1466,1,0,
+W5-163,What is the capital city of Portugal?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2921,1,0,
+W5-166,What causes earthquakes?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2046,1,0,
+W5-168,Who painted the Mona Lisa?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2394,1,0,
+W5-170,Can you recommend some mystery books?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2712,1,0,
+W5-171,How do I take a screenshot on Windows 11?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.1563,1,0,
+W5-173,What is the difference between a virus and a bacterium?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.1665,1,0,
+W5-175,Which countries use the euro as their currency?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.3491,1,0,
+W5-178,How do I check the timetable for the classes I registered for?,in_scope_paraphrase,FAQ012,semantic,0.59,FAQ012,0.6865,1,1,
+W5-181,Which login details should I use for MySEEU and the other student platforms?,in_scope_paraphrase,FAQ016,semantic,0.59,FAQ016,0.7749,1,1,
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,in_scope_paraphrase,FAQ021,semantic,0.59,FAQ087,0.7082,0,1,wrong FAQ returned (right entry in top 3)
+W5-186,What is the shortest and longest period for an Erasmus internship?,in_scope_paraphrase,FAQ041,semantic,0.59,FAQ041,0.8597,1,1,
+W5-187,What information can I find on the Bursary Office page?,in_scope_paraphrase,FAQ045|FAQ047,semantic,0.59,FAQ045,0.7456,1,1,
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,in_scope_paraphrase,FAQ006,semantic,0.59,FAQ115,0.6221,0,1,wrong FAQ returned (right entry in top 3)
+W5-194,Is there a specific registration period assigned to each student?,in_scope_paraphrase,FAQ011|FAQ003,semantic,0.59,FAQ003,0.6637,1,1,
+W5-195,Do I create my own class timetable by choosing the courses I register for?,in_scope_paraphrase,FAQ012,semantic,0.59,FAQ012,0.6188,1,1,
+W5-197,Does every newly enrolled student automatically get a university account?,in_scope_paraphrase,FAQ015,semantic,0.59,FAQ015,0.6024,1,1,
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",in_scope_paraphrase,FAQ021,semantic,0.59,FAQ021,0.6918,1,1,
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,in_scope_paraphrase,FAQ022,semantic,0.59,FAQ093,0.6598,0,0,wrong FAQ returned (right entry not in top 3)
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,in_scope_paraphrase,FAQ081,semantic,0.59,FAQ081,0.6019,1,1,
+W5-205,language level certificate request,in_scope_paraphrase,FAQ081,semantic,0.59,OUT_OF_SCOPE,0.5054,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-206,How does SEEU decide who gets the merit and need scholarship?,in_scope_paraphrase,FAQ088,semantic,0.59,FAQ088,0.7407,1,1,
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,in_scope_paraphrase,FAQ097,semantic,0.59,FAQ114,0.6068,0,1,wrong FAQ returned (right entry in top 3)
+W5-210,do the dorms have wifi,in_scope_paraphrase,FAQ097,semantic,0.59,FAQ116,0.6465,0,0,wrong FAQ returned (right entry not in top 3)
+W5-211,Who do I talk to if I want to join a sports activity?,in_scope_paraphrase,FAQ100,semantic,0.59,FAQ100,0.6871,1,1,
+W5-215,How do I contact the debate club or other student groups?,in_scope_paraphrase,FAQ103,semantic,0.59,FAQ103,0.598,1,1,
+W5-216,email address for student clubs,in_scope_paraphrase,FAQ103,semantic,0.59,FAQ103,0.7806,1,1,
+W5-218,Who represents students at the university?,in_scope_paraphrase,FAQ104,semantic,0.59,FAQ104,0.6743,1,1,
+W5-219,Where can I grab a meal between classes?,in_scope_paraphrase,FAQ105,semantic,0.59,OUT_OF_SCOPE,0.5776,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-222,How far is the campus from the middle of Tetovo on foot?,in_scope_paraphrase,FAQ108,semantic,0.59,FAQ108,0.7161,1,1,
+W5-223,What is the monthly rent for a dorm room?,in_scope_paraphrase,FAQ114,semantic,0.59,FAQ114,0.7332,1,1,
+W5-224,Can I see my schedule on my phone?,in_scope_paraphrase,FAQ117,semantic,0.59,OUT_OF_SCOPE,0.4722,0,1,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-225,Does SEEU have an app?,in_scope_paraphrase,FAQ117,semantic,0.59,FAQ018,0.5954,0,1,wrong FAQ returned (right entry in top 3)
+W5-226,What days can I visit the ombudsperson in Skopje?,in_scope_paraphrase,FAQ120,semantic,0.59,FAQ109,0.6486,0,1,wrong FAQ returned (right entry in top 3)
+W5-227,ombudsperson office hours,in_scope_paraphrase,FAQ120,semantic,0.59,FAQ120,0.6868,1,1,
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,in_scope_paraphrase,FAQ123,semantic,0.59,OUT_OF_SCOPE,0.5109,0,0,false rejection: another entry ranked first
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,in_scope_paraphrase,FAQ129,semantic,0.59,FAQ129,0.8194,1,1,
+W5-233,How will I find out if I got into SEEU?,in_scope_paraphrase,FAQ131,semantic,0.59,FAQ127,0.6926,0,0,wrong FAQ returned (right entry not in top 3)
+W5-234,Where is the list of accepted students published?,in_scope_paraphrase,FAQ131,semantic,0.59,OUT_OF_SCOPE,0.573,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-238,Where is the SEEU campus in Skopje located?,in_scope_direct,FAQ109,semantic,0.59,FAQ109,0.9948,1,1,
+W5-240,How long does an Erasmus+ study exchange take?,in_scope_direct,FAQ031,semantic,0.59,FAQ031,0.9242,1,1,
+W5-241,What documents do I need for an Erasmus+ internship?,in_scope_direct,FAQ043,semantic,0.59,FAQ043,0.9672,1,1,
+W5-244,How can I get a certificate of enrollment?,in_scope_direct,FAQ079,semantic,0.59,FAQ079,0.8982,1,1,
+W5-249,Where can I find the library catalogue?,in_scope_direct,FAQ056,semantic,0.59,FAQ056,0.7671,1,1,
+W5-251,Can Erasmus+ students work abroad in the host country?,in_scope_direct,FAQ036,semantic,0.59,FAQ036,0.9622,1,1,
+W5-254,What is the dress code at SEEU?,out_of_scope_near_miss,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.5389,1,0,
+W5-257,Where do I find the academic calendar?,in_scope_direct,FAQ001,semantic,0.59,FAQ001,0.9217,1,1,
+W5-258,How many ECTS credits do I need to graduate?,in_scope_direct,FAQ007,semantic,0.59,FAQ007,0.9779,1,1,
+W5-263,What must I do to keep my merit scholarship?,in_scope_direct,FAQ021,semantic,0.59,FAQ021,0.8286,1,1,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,in_scope_direct,FAQ026,semantic,0.59,FAQ026,0.9475,1,1,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,in_scope_direct,FAQ033,semantic,0.59,FAQ033,0.9414,1,1,
+W5-268,Where is the SEEU library?,in_scope_direct,FAQ053,semantic,0.59,FAQ053,0.7506,1,1,
+W5-270,Is there a career fair at SEEU?,in_scope_direct,FAQ059,semantic,0.59,FAQ059,0.9114,1,1,
+W5-271,What grading scale does SEEU use?,in_scope_direct,FAQ061,semantic,0.59,FAQ061,0.9463,1,1,
+W5-272,"How is my GPA calculated, and what range does it have?",in_scope_direct,FAQ063,semantic,0.59,FAQ063,0.9625,1,1,
+W5-273,Where can I check my grades online?,in_scope_direct,FAQ070,semantic,0.59,FAQ070,0.8888,1,1,
+W5-277,How much of the tuition does the merit scholarship pay?,in_scope_direct,FAQ085,semantic,0.59,FAQ085,0.9368,1,1,
+W5-279,Can I ask to pay my tuition in installments?,in_scope_direct,FAQ094,semantic,0.59,FAQ094,0.8594,1,1,
+W5-280,How do I apply for a room in the dormitory?,in_scope_direct,FAQ095,semantic,0.59,FAQ095,0.9036,1,1,
+W5-281,Which student clubs exist at SEEU?,in_scope_direct,FAQ102,semantic,0.59,FAQ102,0.9844,1,1,
+W5-282,How much is the yearly tuition at SEEU?,in_scope_direct,FAQ113,semantic,0.59,FAQ113,0.9876,1,1,
+W5-285,What is the enrolment deadline at SEEU?,in_scope_direct,FAQ126,semantic,0.59,FAQ126,0.9646,1,1,
+W5-288,How do I file a complaint with the Student Ombudsperson?,in_scope_direct,FAQ119,semantic,0.59,FAQ119,0.9216,1,1,
+W5-291,How do I train for a marathon?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2313,1,0,
+W5-292,Can you recommend a good laptop for gaming?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2704,1,0,
+W5-295,What is the weather forecast for next week?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2007,1,0,
+W5-296,Where can I buy cheap flights to Vienna?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.3413,1,0,
+W5-298,What is the capital of Australia?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,OUT_OF_SCOPE,0.2678,1,0,
+W5-301,What are the opening hours of the post office?,out_of_scope_unrelated,OUT_OF_SCOPE,semantic,0.59,FAQ054,0.6482,0,0,false acceptance (unrelated)
+W5-001,I need to plan my semester. Where can I check the important university dates?,in_scope_paraphrase,FAQ001,hybrid_rerank,0.805,OUT_OF_SCOPE,0.2532,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",in_scope_paraphrase,FAQ003,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0002,0,1,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,in_scope_paraphrase,FAQ004|FAQ020,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0036,0,1,false rejection: another entry ranked first
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,in_scope_paraphrase,FAQ005,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0058,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,in_scope_paraphrase,FAQ010,hybrid_rerank,0.805,FAQ010,0.9994,1,1,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,in_scope_paraphrase,FAQ095,hybrid_rerank,0.805,FAQ127,0.9144,0,0,wrong FAQ returned (right entry not in top 3)
+W5-011,What does an IN grade mean?,in_scope_direct,FAQ064,hybrid_rerank,0.805,FAQ064,0.9995,1,1,
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,in_scope_paraphrase,FAQ079,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0009,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-019,Where's the MA thesis handbook?,in_scope_paraphrase,FAQ121,hybrid_rerank,0.805,FAQ121,0.9955,1,1,
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,in_scope_paraphrase,FAQ084,hybrid_rerank,0.805,FAQ084,0.9972,1,1,
+W5-025,when are tuition installments due?,in_scope_direct,FAQ112,hybrid_rerank,0.805,FAQ112,1.0,1,1,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,in_scope_paraphrase,FAQ099,hybrid_rerank,0.805,FAQ099,0.9875,1,1,
+W5-029,student clubs list,in_scope_paraphrase,FAQ102,hybrid_rerank,0.805,FAQ102,0.9986,1,1,
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,in_scope_paraphrase,FAQ106,hybrid_rerank,0.805,OUT_OF_SCOPE,0.1723,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-031,where's the Skopje campus?,in_scope_paraphrase,FAQ109,hybrid_rerank,0.805,FAQ109,0.9999,1,1,
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",in_scope_paraphrase,FAQ110,hybrid_rerank,0.805,OUT_OF_SCOPE,0.3136,0,0,false rejection: another entry ranked first
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,in_scope_paraphrase,FAQ116,hybrid_rerank,0.805,FAQ116,0.9252,1,1,
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,in_scope_paraphrase,FAQ118,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0018,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-037,admissions office hours?,in_scope_paraphrase,FAQ124,hybrid_rerank,0.805,FAQ124,0.9998,1,1,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,in_scope_paraphrase,FAQ130,hybrid_rerank,0.805,OUT_OF_SCOPE,0.7844,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-040,Do I need an English certificate to study in an English-taught programme?,in_scope_paraphrase,FAQ134,hybrid_rerank,0.805,FAQ134,0.9995,1,1,
+W5-044,Can I pay my tuition by credit card at the university cashier?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.6536,1,0,
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0002,1,0,
+W5-048,Can students borrow a laptop from the university for a few days?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0002,1,0,
+W5-050,How can I train for my first 5-kilometre run?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-053,What ingredients do I need to make banana bread?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-054,How do I renew an expired passport?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0001,1,0,
+W5-055,Why do leaves change colour in autumn?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-062,Where can I see which partner universities are available for my faculty?,in_scope_paraphrase,FAQ033,hybrid_rerank,0.805,FAQ033,0.8477,1,1,
+W5-063,Erasmus study exchange documents needed?,in_scope_paraphrase,FAQ034,hybrid_rerank,0.805,FAQ034,0.9999,1,1,
+W5-064,Is the Erasmus grant the same amount for every destination?,in_scope_paraphrase,FAQ035,hybrid_rerank,0.805,FAQ035,0.9969,1,1,
+W5-065,Can I work part-time while I'm on Erasmus abroad?,in_scope_paraphrase,FAQ036,hybrid_rerank,0.805,FAQ036,0.9453,1,1,
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,in_scope_paraphrase,FAQ037,hybrid_rerank,0.805,OUT_OF_SCOPE,0.1339,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,in_scope_paraphrase,FAQ038,hybrid_rerank,0.805,FAQ038,0.9952,1,1,
+W5-068,Who contacts me after I've been selected for an exchange?,in_scope_paraphrase,FAQ039,hybrid_rerank,0.805,FAQ039,0.9628,1,1,
+W5-069,Where do I look for Erasmus internship vacancies?,in_scope_paraphrase,FAQ040,hybrid_rerank,0.805,FAQ040,0.9859,1,1,
+W5-070,Do internship applicants need an invitation from the host company?,in_scope_paraphrase,FAQ043|FAQ042,hybrid_rerank,0.805,FAQ043,0.9971,1,1,
+W5-073,career fair at seeu every year?,in_scope_paraphrase,FAQ059,hybrid_rerank,0.805,FAQ059,0.9999,1,1,
+W5-077,Where is the online thesis repository?,in_scope_paraphrase,FAQ056,hybrid_rerank,0.805,FAQ056,0.9982,1,1,
+W5-078,What facilities and resources are available to students in the library?,in_scope_paraphrase,FAQ055,hybrid_rerank,0.805,FAQ055,0.9989,1,1,
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,in_scope_paraphrase,FAQ047,hybrid_rerank,0.805,OUT_OF_SCOPE,0.4611,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-083,Do I get a discount if I pay the full year at once?,in_scope_paraphrase,FAQ111,hybrid_rerank,0.805,FAQ111,0.9967,1,1,
+W5-088,What percentage is needed for each grade at SEEU?,in_scope_paraphrase,FAQ061,hybrid_rerank,0.805,FAQ061,0.9998,1,1,
+W5-091,Can I drop a course during the first month without a penalty?,in_scope_paraphrase,FAQ065,hybrid_rerank,0.805,FAQ065,0.997,1,1,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,in_scope_paraphrase,FAQ068,hybrid_rerank,0.805,FAQ068,0.9968,1,1,
+W5-095,In what situations can I ask the university to change a grade?,in_scope_paraphrase,FAQ069,hybrid_rerank,0.805,FAQ069,0.9983,1,1,
+W5-098,What does the Registrar's Office handle?,in_scope_paraphrase,FAQ029,hybrid_rerank,0.805,FAQ029,0.9998,1,1,
+W5-100,Which office handles the preparation of diplomas?,in_scope_paraphrase,FAQ052,hybrid_rerank,0.805,FAQ052,0.9993,1,1,
+W5-101,Where can I read the official student conduct rules?,in_scope_paraphrase,FAQ122,hybrid_rerank,0.805,FAQ122,0.9982,1,1,
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,in_scope_paraphrase,FAQ085,hybrid_rerank,0.805,FAQ085,0.9994,1,1,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,in_scope_paraphrase,FAQ086,hybrid_rerank,0.805,FAQ086,0.9999,1,1,
+W5-104,How do students register for make-up exams?,in_scope_direct,FAQ014,hybrid_rerank,0.805,FAQ014,0.9999,1,1,
+W5-105,Where will I get official news from the university?,in_scope_direct,FAQ018,hybrid_rerank,0.805,OUT_OF_SCOPE,0.1547,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-108,Is there a grant for an Erasmus internship?,in_scope_direct,FAQ044,hybrid_rerank,0.805,FAQ044,0.9999,1,1,
+W5-109,Where can students get a certificate confirming graduation?,in_scope_direct,FAQ049,hybrid_rerank,0.805,FAQ082,0.992,0,1,wrong FAQ returned (right entry in top 3)
+W5-112,When are make-up exam dates announced?,in_scope_direct,FAQ074,hybrid_rerank,0.805,FAQ074,0.998,1,1,
+W5-117,Can students reserve a library study room for a group project?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0371,1,0,
+W5-118,Are there lockers on campus that students can rent?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0218,1,0,
+W5-120,Can student clubs book university classrooms for their meetings?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.1244,1,0,
+W5-123,Is there a university service that helps students find off-campus apartments?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.4372,1,0,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-128,How do I calculate the area of a circle?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-129,What documents are needed to renew a driving licence?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.004,1,0,
+W5-131,How can I learn the basics of the Italian language?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-132,Can I look at my marked exam paper to see where I lost points?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0002,1,0,
+W5-133,How many days do professors have to publish exam results after an exam?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.2641,1,0,
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,FAQ059,0.9857,0,0,false acceptance (near-miss)
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0017,1,0,
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,FAQ020,0.9853,0,0,false acceptance (near-miss)
+W5-142,Is there a student health insurance plan arranged by the university?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0001,1,0,
+W5-145,Can I postpone my exam because I have a medical appointment?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-147,Is there a late fee if I pay my tuition after the deadline?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0069,1,0,
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0014,1,0,
+W5-149,Can students borrow laboratory equipment to use at home?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0007,1,0,
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,FAQ028,0.8614,0,0,false acceptance (near-miss)
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0044,1,0,
+W5-152,Does SEEU provide financial support for students attending academic conferences?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,FAQ020,0.9976,0,0,false acceptance (near-miss)
+W5-154,Can I take a gap year and come back to my studies later?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-156,Can I get a replacement diploma if the original is lost?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0001,1,0,
+W5-160,Can international students get help finding a part-time job outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.109,1,0,
+W5-162,How do I remove a background from a photo?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-163,What is the capital city of Portugal?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-166,What causes earthquakes?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-168,Who painted the Mona Lisa?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-170,Can you recommend some mystery books?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-171,How do I take a screenshot on Windows 11?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-173,What is the difference between a virus and a bacterium?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-175,Which countries use the euro as their currency?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-178,How do I check the timetable for the classes I registered for?,in_scope_paraphrase,FAQ012,hybrid_rerank,0.805,FAQ003,0.9733,0,1,wrong FAQ returned (right entry in top 3)
+W5-181,Which login details should I use for MySEEU and the other student platforms?,in_scope_paraphrase,FAQ016,hybrid_rerank,0.805,FAQ016,0.9968,1,1,
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,in_scope_paraphrase,FAQ021,hybrid_rerank,0.805,FAQ021,0.9938,1,1,
+W5-186,What is the shortest and longest period for an Erasmus internship?,in_scope_paraphrase,FAQ041,hybrid_rerank,0.805,FAQ041,0.9856,1,1,
+W5-187,What information can I find on the Bursary Office page?,in_scope_paraphrase,FAQ045|FAQ047,hybrid_rerank,0.805,FAQ045,0.9666,1,1,
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,in_scope_paraphrase,FAQ006,hybrid_rerank,0.805,OUT_OF_SCOPE,0.2167,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-194,Is there a specific registration period assigned to each student?,in_scope_paraphrase,FAQ011|FAQ003,hybrid_rerank,0.805,OUT_OF_SCOPE,0.5071,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-195,Do I create my own class timetable by choosing the courses I register for?,in_scope_paraphrase,FAQ012,hybrid_rerank,0.805,FAQ012,0.997,1,1,
+W5-197,Does every newly enrolled student automatically get a university account?,in_scope_paraphrase,FAQ015,hybrid_rerank,0.805,FAQ015,0.8927,1,1,
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",in_scope_paraphrase,FAQ021,hybrid_rerank,0.805,FAQ021,0.9961,1,1,
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,in_scope_paraphrase,FAQ022,hybrid_rerank,0.805,FAQ127,0.8417,0,0,wrong FAQ returned (right entry not in top 3)
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,in_scope_paraphrase,FAQ081,hybrid_rerank,0.805,FAQ081,0.9786,1,1,
+W5-205,language level certificate request,in_scope_paraphrase,FAQ081,hybrid_rerank,0.805,FAQ081,0.9726,1,1,
+W5-206,How does SEEU decide who gets the merit and need scholarship?,in_scope_paraphrase,FAQ088,hybrid_rerank,0.805,FAQ088,0.9858,1,1,
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,in_scope_paraphrase,FAQ097,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-210,do the dorms have wifi,in_scope_paraphrase,FAQ097,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-211,Who do I talk to if I want to join a sports activity?,in_scope_paraphrase,FAQ100,hybrid_rerank,0.805,OUT_OF_SCOPE,0.2646,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-215,How do I contact the debate club or other student groups?,in_scope_paraphrase,FAQ103,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0015,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-216,email address for student clubs,in_scope_paraphrase,FAQ103,hybrid_rerank,0.805,OUT_OF_SCOPE,0.6931,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-218,Who represents students at the university?,in_scope_paraphrase,FAQ104,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0287,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-219,Where can I grab a meal between classes?,in_scope_paraphrase,FAQ105,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-222,How far is the campus from the middle of Tetovo on foot?,in_scope_paraphrase,FAQ108,hybrid_rerank,0.805,FAQ108,0.9828,1,1,
+W5-223,What is the monthly rent for a dorm room?,in_scope_paraphrase,FAQ114,hybrid_rerank,0.805,OUT_OF_SCOPE,0.7172,0,1,"false rejection: right entry ranked first, score below threshold"
+W5-224,Can I see my schedule on my phone?,in_scope_paraphrase,FAQ117,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0018,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-225,Does SEEU have an app?,in_scope_paraphrase,FAQ117,hybrid_rerank,0.805,FAQ117,0.9995,1,1,
+W5-226,What days can I visit the ombudsperson in Skopje?,in_scope_paraphrase,FAQ120,hybrid_rerank,0.805,FAQ120,0.9995,1,1,
+W5-227,ombudsperson office hours,in_scope_paraphrase,FAQ120,hybrid_rerank,0.805,FAQ120,0.9986,1,1,
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,in_scope_paraphrase,FAQ123,hybrid_rerank,0.805,FAQ123,0.9997,1,1,
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,in_scope_paraphrase,FAQ129,hybrid_rerank,0.805,FAQ061,0.9766,0,1,wrong FAQ returned (right entry in top 3)
+W5-233,How will I find out if I got into SEEU?,in_scope_paraphrase,FAQ131,hybrid_rerank,0.805,OUT_OF_SCOPE,0.7431,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-234,Where is the list of accepted students published?,in_scope_paraphrase,FAQ131,hybrid_rerank,0.805,OUT_OF_SCOPE,0.002,0,0,false rejection: no word shared with the right entry (vocabulary mismatch)
+W5-238,Where is the SEEU campus in Skopje located?,in_scope_direct,FAQ109,hybrid_rerank,0.805,FAQ109,1.0,1,1,
+W5-240,How long does an Erasmus+ study exchange take?,in_scope_direct,FAQ031,hybrid_rerank,0.805,FAQ031,0.9998,1,1,
+W5-241,What documents do I need for an Erasmus+ internship?,in_scope_direct,FAQ043,hybrid_rerank,0.805,FAQ043,1.0,1,1,
+W5-244,How can I get a certificate of enrollment?,in_scope_direct,FAQ079,hybrid_rerank,0.805,FAQ079,0.9997,1,1,
+W5-249,Where can I find the library catalogue?,in_scope_direct,FAQ056,hybrid_rerank,0.805,FAQ056,0.9993,1,1,
+W5-251,Can Erasmus+ students work abroad in the host country?,in_scope_direct,FAQ036,hybrid_rerank,0.805,FAQ036,0.9999,1,1,
+W5-254,What is the dress code at SEEU?,out_of_scope_near_miss,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.1606,1,0,
+W5-257,Where do I find the academic calendar?,in_scope_direct,FAQ001,hybrid_rerank,0.805,FAQ001,0.9998,1,1,
+W5-258,How many ECTS credits do I need to graduate?,in_scope_direct,FAQ007,hybrid_rerank,0.805,FAQ007,0.9999,1,1,
+W5-263,What must I do to keep my merit scholarship?,in_scope_direct,FAQ021,hybrid_rerank,0.805,FAQ021,0.999,1,1,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,in_scope_direct,FAQ026,hybrid_rerank,0.805,FAQ026,1.0,1,1,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,in_scope_direct,FAQ033,hybrid_rerank,0.805,FAQ033,0.9999,1,1,
+W5-268,Where is the SEEU library?,in_scope_direct,FAQ053,hybrid_rerank,0.805,FAQ053,0.9998,1,1,
+W5-270,Is there a career fair at SEEU?,in_scope_direct,FAQ059,hybrid_rerank,0.805,FAQ059,1.0,1,1,
+W5-271,What grading scale does SEEU use?,in_scope_direct,FAQ061,hybrid_rerank,0.805,FAQ061,0.9999,1,1,
+W5-272,"How is my GPA calculated, and what range does it have?",in_scope_direct,FAQ063,hybrid_rerank,0.805,FAQ063,0.9999,1,1,
+W5-273,Where can I check my grades online?,in_scope_direct,FAQ070,hybrid_rerank,0.805,FAQ070,0.9993,1,1,
+W5-277,How much of the tuition does the merit scholarship pay?,in_scope_direct,FAQ085,hybrid_rerank,0.805,FAQ085,0.9998,1,1,
+W5-279,Can I ask to pay my tuition in installments?,in_scope_direct,FAQ094,hybrid_rerank,0.805,FAQ094,0.9999,1,1,
+W5-280,How do I apply for a room in the dormitory?,in_scope_direct,FAQ095,hybrid_rerank,0.805,FAQ095,0.9996,1,1,
+W5-281,Which student clubs exist at SEEU?,in_scope_direct,FAQ102,hybrid_rerank,0.805,FAQ102,0.9999,1,1,
+W5-282,How much is the yearly tuition at SEEU?,in_scope_direct,FAQ113,hybrid_rerank,0.805,FAQ113,1.0,1,1,
+W5-285,What is the enrolment deadline at SEEU?,in_scope_direct,FAQ126,hybrid_rerank,0.805,FAQ126,0.9992,1,1,
+W5-288,How do I file a complaint with the Student Ombudsperson?,in_scope_direct,FAQ119,hybrid_rerank,0.805,FAQ119,0.9999,1,1,
+W5-291,How do I train for a marathon?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-292,Can you recommend a good laptop for gaming?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-295,What is the weather forecast for next week?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-296,Where can I buy cheap flights to Vienna?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-298,What is the capital of Australia?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,OUT_OF_SCOPE,0.0,1,0,
+W5-301,What are the opening hours of the post office?,out_of_scope_unrelated,OUT_OF_SCOPE,hybrid_rerank,0.805,FAQ093,0.8946,0,0,false acceptance (unrelated)

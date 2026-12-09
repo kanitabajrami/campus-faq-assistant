@@ -1,0 +1,67 @@
+{
+  "created_utc": "2026-12-09T20:48:59+00:00",
+  "stub_models": false,
+  "condition": "alias",
+  "faq_file": "faq.csv",
+  "n_faq": 134,
+  "n_documents": 213,
+  "questions_file": "test_questions_week5.csv",
+  "n_questions": 302,
+  "aliases_file": "faq_aliases.csv",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "libraries": {
+    "scikit-learn": "1.6.1",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "5.7.0",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "numpy": "2.4.6"
+  },
+  "models": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "cross_encoder": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "tfidf": "TfidfVectorizer(lowercase=True, stop_words='english')",
+    "bm25": "rank_bm25.BM25Okapi (k1=1.5, b=0.75 defaults)",
+    "hybrid": {
+      "fusion": "reciprocal rank fusion k=60",
+      "n_candidates": 10,
+      "n_rerank": 5,
+      "cross_input": "question + FAQ question + FAQ answer"
+    }
+  },
+  "generative_ai_prompt": "none: no generative model and no prompt is used in this system",
+  "random_seed": "none needed: no training, no sampling; all methods are deterministic",
+  "load_seconds": {
+    "keyword_baseline": 0.0,
+    "tfidf": 2.69,
+    "bm25": 0.01,
+    "semantic": 11.53,
+    "hybrid_rerank": 1.73
+  },
+  "methods": {
+    "keyword_baseline": {
+      "median_ms": 0.239,
+      "p95_ms": 0.277
+    },
+    "tfidf": {
+      "median_ms": 1.603,
+      "p95_ms": 1.935
+    },
+    "bm25": {
+      "median_ms": 0.363,
+      "p95_ms": 0.58
+    },
+    "semantic": {
+      "median_ms": 7.145,
+      "p95_ms": 9.323
+    },
+    "hybrid_rerank": {
+      "median_ms": 19.504,
+      "p95_ms": 28.863
+    }
+  },
+  "device": "cuda",
+  "total_seconds": 44.4
+}

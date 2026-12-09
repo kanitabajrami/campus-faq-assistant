@@ -1,0 +1,11 @@
+﻿method_a,method_b,a_only_correct_all,b_only_correct_all,p_all,a_only_correct_in_scope,b_only_correct_in_scope,p_in_scope
+keyword_baseline,tfidf,16,12,0.5716,11,10,1.0
+keyword_baseline,bm25,2,14,0.0042,2,14,0.0042
+keyword_baseline,semantic,7,45,0.0,2,45,0.0
+keyword_baseline,hybrid_rerank,6,44,0.0,3,42,0.0
+tfidf,bm25,5,21,0.0025,3,16,0.0044
+tfidf,semantic,7,49,0.0,1,45,0.0
+tfidf,hybrid_rerank,4,46,0.0,0,40,0.0
+bm25,semantic,8,34,0.0001,3,34,0.0
+bm25,hybrid_rerank,7,33,0.0,4,31,0.0
+semantic,hybrid_rerank,14,14,1.0,13,9,0.5235

@@ -1,0 +1,4 @@
+﻿comparison,gain_in_scope_points,gain_ge_15,mcnemar_p_in_scope,p_lt_0.05,semantic_far_final,far_cap,far_ok,measurable_value
+V2 embeddings vs keyword_baseline,41.8,True,0.0,True,0.1277,0.1,False,False
+V2 embeddings vs tfidf,38.8,True,0.0,True,0.1277,0.1,False,False
+SECONDARY: V3 hybrid vs V2 embeddings,-1.0,False,1.0,False,0.1064,0.1,False,
