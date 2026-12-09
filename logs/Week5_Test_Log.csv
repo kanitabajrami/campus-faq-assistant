@@ -1,0 +1,22 @@
+﻿test_id,category,description,expected,actual,status,notes,date
+P01,Equivalence,Week 5 keyword reference ranks like the Week 4 baseline,same,same,PASS,,2026-12-09
+P02,Equivalence,Week 5 TF-IDF ranks like the Week 4 TF-IDF (ids and scores),same,same,PASS,,2026-12-09
+P03,Aliases,alias raises its own entry's score and adds no new entry,True/134,True/134,PASS,,2026-12-09
+P04,Aliases,number of documents = entries + aliases,135,135,PASS,,2026-12-09
+P05,BM25,empty-word question gives all-zero scores (no crash),0.0,0.0,PASS,,2026-12-09
+P06,Semantic,"ranking covers all entries once, best first",134/True,134/True,PASS,,2026-12-09
+P07,Hybrid,"reranks exactly 5 entries (score > 0), rest of 10 candidates have score 0",5/5,5/5,PASS,,2026-12-09
+P08,Hybrid,same question twice gives the same ranking (deterministic),True,True,PASS,,2026-12-09
+P09,Hybrid,"cross-encoder receives (question, FAQ question + FAQ answer) pairs",True,True,PASS,,2026-12-09
+P10,Pipeline,ranking step writes all 5 ranking files and the model log,True,True,PASS,,2026-12-09
+P11,Model log,"model log records stub flag, 134 entries and 'no prompt'",True/134/True,True/134/True,PASS,,2026-12-09
+P12,Guard,final run is refused before the rules are locked,refused,refused,PASS,,2026-12-09
+P13,Guard,lock without --far is refused,refused,refused,PASS,,2026-12-09
+P14,Tuning,tuning step runs and uses the tuning split only,True/True,True/True,PASS,,2026-12-09
+P15,Guard,lock writes lock.json,True,True,PASS,,2026-12-09
+P16,Guard,a second lock is refused,refused,refused,PASS,,2026-12-09
+P17,Final run,"final run writes summary, per-question, by-type, McNemar and table",True,True,PASS,,2026-12-09
+P18,Guard,second final run is refused,refused,refused,PASS,,2026-12-09
+P19,Metrics,reported recall equals an independent recount from the per-question file,0.8000,0.8000,PASS,"first version expected 1.0; wrong expectation (threshold tuned on 15 stand-in questions needs 2 shared words), not a code defect",2026-12-09
+P20,Metrics,unrelated questions are all rejected by TF-IDF (correct rejection),1.0,1.0,PASS,,2026-12-09
+P21,Validator,"unknown id, wrong label for type and duplicate id are all reported as errors",3,3,PASS,,2026-12-09
