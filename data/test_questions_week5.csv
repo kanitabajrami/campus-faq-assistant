@@ -1,0 +1,303 @@
+query_id,query_text,expected_faq_id,query_type,split,notes
+W5-001,I need to plan my semester. Where can I check the important university dates?,FAQ001,in_scope_paraphrase,final,
+W5-002,Where can I see my exam dates?,FAQ002,in_scope_direct,tuning,
+W5-003,"I've chosen the subjects I want next semester, but where do I actually submit my choices?",FAQ003,in_scope_paraphrase,final,
+W5-004,My family is struggling with university costs. Where can I check if there is any financial support available?,FAQ004|FAQ020,in_scope_paraphrase,final,label reviewed
+W5-005,I need an official document showing the courses I've completed and my results. How do I request one?,FAQ005,in_scope_paraphrase,final,
+W5-006,How many credits do I need to finish my degree?,FAQ007,in_scope_paraphrase,tuning,rewritten to ask about total graduation credits
+W5-007,Paying the full tuition at once is difficult for me. Is it possible to divide the amount into smaller payments?,FAQ008|FAQ094,in_scope_paraphrase,tuning,label reviewed
+W5-008,I can't access MySEEU anymore because it says my account is locked. What should I do?,FAQ010,in_scope_paraphrase,final,
+W5-009,I have a few hours between lectures and need a place to study or use library resources. What facilities are available?,FAQ055,in_scope_paraphrase,tuning,
+W5-010,I'm moving to Tetovo for university and need somewhere to stay. How do I apply for student accommodation?,FAQ095,in_scope_paraphrase,final,
+W5-011,What does an IN grade mean?,FAQ064,in_scope_direct,final,
+W5-012,where r my grades?,FAQ070,in_scope_paraphrase,tuning,
+W5-013,How many exam rounds are there?,FAQ072,in_scope_paraphrase,tuning,
+W5-014,What's the max grade for a resit?,FAQ075,in_scope_paraphrase,tuning,
+W5-015,I need to understand what information an official transcript actually shows. What is included?,FAQ077,in_scope_paraphrase,tuning,
+W5-016,My employer asked me to prove that I'm currently enrolled at university. Where can I get that document?,FAQ079,in_scope_paraphrase,final,
+W5-017,IT skills certificate?,FAQ080,in_scope_paraphrase,tuning,
+W5-018,"After I finish my studies, how will I know when and where I can collect my diploma?",FAQ083,in_scope_paraphrase,tuning,
+W5-019,Where's the MA thesis handbook?,FAQ121,in_scope_paraphrase,final,
+W5-020,I transferred into the second year and have a high GPA. Could I qualify for the merit scholarship?,FAQ084,in_scope_paraphrase,final,
+W5-021,I'm not doing great financially. Is there a scholarship that considers both grades and need?,FAQ087,in_scope_paraphrase,tuning,
+W5-022,work and study weekly hours,FAQ089,in_scope_paraphrase,tuning,
+W5-023,My sister and I both study here. Is there a fee reduction?,FAQ024|FAQ091,in_scope_paraphrase,tuning,fixed 9 Dec: two correct entries
+W5-024,financial aid office contact,FAQ093,in_scope_paraphrase,tuning,
+W5-025,when are tuition installments due?,FAQ112,in_scope_direct,final,
+W5-026,I live quite far from Tetovo. Does that improve my chances of getting a place in the dormitory?,FAQ096,in_scope_paraphrase,tuning,
+W5-027,There's an issue in my dorm room. Who do I tell?,FAQ098,in_scope_paraphrase,tuning,
+W5-028,I want to get involved in sports after classes. What activities are available at SEEU?,FAQ099,in_scope_paraphrase,final,
+W5-029,student clubs list,FAQ102,in_scope_paraphrase,final,
+W5-030,My laptop is not working and I need to use university computers. Where should I go on campus?,FAQ106,in_scope_paraphrase,final,
+W5-031,where's the Skopje campus?,FAQ109,in_scope_paraphrase,final,
+W5-032,"I have a general question for the university, but I'm not sure which office handles it. What contact email can I use?",FAQ110,in_scope_paraphrase,final,
+W5-033,IT support contact?,FAQ115,in_scope_paraphrase,tuning,
+W5-034,I am on campus and need internet access on my phone. Which university wireless network should I choose?,FAQ116,in_scope_paraphrase,final,
+W5-035,My department hasn't dealt with my complaint. Is there someone independent I can contact?,FAQ118,in_scope_paraphrase,final,
+W5-036,Something has not been resolved by my faculty. Where can I submit a formal complaint to the university?,FAQ119,in_scope_paraphrase,tuning,
+W5-037,admissions office hours?,FAQ124,in_scope_paraphrase,final,
+W5-038,When is the application deadline this year?,FAQ126,in_scope_paraphrase,tuning,
+W5-039,I picked the wrong campus on my application. Can I change it before applications close?,FAQ130,in_scope_paraphrase,final,
+W5-040,Do I need an English certificate to study in an English-taught programme?,FAQ134,in_scope_paraphrase,final,
+W5-041,I drive to campus. Is there somewhere students can leave their cars?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: no parking entry
+W5-042,My assignment is ready but I need a printer on campus. Where can I use one?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: no printing entry
+W5-043,"If I miss lectures, how many absences am I allowed?",OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"checked: FAQ117 only mentions viewing attendance, no attendance policy"
+W5-044,Can I pay my tuition by credit card at the university cashier?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"checked: FAQ009 describes online invoice payment, not cashier credit-card payments"
+W5-045,I lost my student ID card. Where can I get a replacement?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"checked: ID card is mentioned for identification, no replacement procedure"
+W5-046,Is the campus canteen open late in the evening?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: FAQ105 confirms a canteen but does not state opening hours
+W5-047,I left my bag in a classroom. Is there a lost-and-found office on campus?,OUT_OF_SCOPE,out_of_scope_near_miss,final,checked: no lost-and-found entry
+W5-048,Can students borrow a laptop from the university for a few days?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"checked: FAQ106 mentions computer centres, not laptop loans"
+W5-049,What is the exchange rate between the euro and the Japanese yen?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-050,How can I train for my first 5-kilometre run?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-051,Can you explain how recursion works in Python?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-052,Who won the latest international tennis tournament?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-053,What ingredients do I need to make banana bread?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-054,How do I renew an expired passport?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-055,Why do leaves change colour in autumn?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-056,"Can first-year undergraduates apply for Erasmus, or do they need to finish the year first?",FAQ025,in_scope_paraphrase,tuning,
+W5-057,Do I have to pay tuition to the university abroad during Erasmus?,FAQ026,in_scope_paraphrase,tuning,
+W5-058,How are the courses and credits from my Erasmus semester transferred back to SEEU?,FAQ027,in_scope_paraphrase,tuning,
+W5-059,Can I do an Erasmus internship after I graduate?,FAQ028,in_scope_paraphrase,tuning,
+W5-060,How many semesters can an Erasmus study exchange last?,FAQ031,in_scope_paraphrase,tuning,
+W5-061,When do Erasmus applications usually open?,FAQ032,in_scope_paraphrase,tuning,
+W5-062,Where can I see which partner universities are available for my faculty?,FAQ033,in_scope_paraphrase,final,
+W5-063,Erasmus study exchange documents needed?,FAQ034,in_scope_paraphrase,final,
+W5-064,Is the Erasmus grant the same amount for every destination?,FAQ035,in_scope_paraphrase,final,
+W5-065,Can I work part-time while I'm on Erasmus abroad?,FAQ036,in_scope_paraphrase,final,
+W5-066,What paperwork and arrangements should I finish before leaving for exchange?,FAQ037,in_scope_paraphrase,final,
+W5-067,Do I have to submit anything to SEEU after I return from Erasmus?,FAQ038,in_scope_paraphrase,final,
+W5-068,Who contacts me after I've been selected for an exchange?,FAQ039,in_scope_paraphrase,final,
+W5-069,Where do I look for Erasmus internship vacancies?,FAQ040,in_scope_paraphrase,final,fixed 9 Dec: FAQ040 names where internship offers are listed
+W5-070,Do internship applicants need an invitation from the host company?,FAQ043|FAQ042,in_scope_paraphrase,final,fixed 9 Dec: both entries mention the invitation
+W5-071,Where can I check job vacancies and internship opportunities posted by SEEU?,FAQ057,in_scope_paraphrase,tuning,
+W5-072,Does the Career Centre help students prepare for job interviews?,FAQ060,in_scope_paraphrase,tuning,
+W5-073,career fair at seeu every year?,FAQ059,in_scope_paraphrase,final,
+W5-074,Which forms do I need for the practical training process?,FAQ058,in_scope_paraphrase,tuning,
+W5-075,Where is the Max van der Stoel library?,FAQ053,in_scope_paraphrase,tuning,
+W5-076,"Can I visit the library on Saturday, and until what time?",FAQ054,in_scope_paraphrase,tuning,
+W5-077,Where is the online thesis repository?,FAQ056,in_scope_paraphrase,final,
+W5-078,What facilities and resources are available to students in the library?,FAQ055,in_scope_paraphrase,final,
+W5-079,Who is responsible for student billing and tuition refunds?,FAQ045|FAQ048,in_scope_paraphrase,tuning,fixed 9 Dec: question asks about billing and refunds
+W5-080,"Where is the Bursary Office, and when can I go there?",FAQ046,in_scope_paraphrase,tuning,
+W5-081,I need to make a tuition transfer. Where are the official SEEU bank details?,FAQ047,in_scope_paraphrase,final,
+W5-082,I paid too much tuition. Which office deals with refunds?,FAQ048,in_scope_paraphrase,tuning,
+W5-083,Do I get a discount if I pay the full year at once?,FAQ111,in_scope_paraphrase,final,
+W5-084,What is the yearly tuition fee for my study programme?,FAQ113,in_scope_paraphrase,tuning,
+W5-085,How much is the application fee if I'm applying from abroad?,FAQ125,in_scope_paraphrase,tuning,
+W5-086,Can I use my family's SEEU tuition discount if my brother studies here too?,FAQ024|FAQ091,in_scope_paraphrase,tuning,fixed 9 Dec: two correct entries
+W5-087,Where do I submit the application for the sibling tuition discount?,FAQ092,in_scope_paraphrase,tuning,
+W5-088,What percentage is needed for each grade at SEEU?,FAQ061,in_scope_paraphrase,final,
+W5-089,Is 58 percent enough to pass a course?,FAQ062,in_scope_paraphrase,tuning,
+W5-090,Are IN and NR grades included when calculating GPA?,FAQ063,in_scope_paraphrase,tuning,
+W5-091,Can I drop a course during the first month without a penalty?,FAQ065,in_scope_paraphrase,final,
+W5-092,"If I withdraw in week 7, does the course affect my GPA?",FAQ066,in_scope_paraphrase,tuning,
+W5-093,What are the rules for withdrawing from a course after week 11?,FAQ067,in_scope_paraphrase,tuning,
+W5-094,What happens to my grade if I just stop going to class and don't withdraw?,FAQ068,in_scope_paraphrase,final,
+W5-095,In what situations can I ask the university to change a grade?,FAQ069,in_scope_paraphrase,final,
+W5-096,How is the final course grade calculated during the semester?,FAQ071,in_scope_paraphrase,tuning,
+W5-097,Who should I contact for academic counselling?,FAQ030,in_scope_paraphrase,tuning,
+W5-098,What does the Registrar's Office handle?,FAQ029,in_scope_paraphrase,final,
+W5-099,Where do I go if I need help transferring between programmes or faculties?,FAQ051,in_scope_paraphrase,tuning,
+W5-100,Which office handles the preparation of diplomas?,FAQ052,in_scope_paraphrase,final,
+W5-101,Where can I read the official student conduct rules?,FAQ122,in_scope_paraphrase,final,
+W5-102,What tuition coverage does the Merit-based Scholarship provide?,FAQ085,in_scope_paraphrase,final,
+W5-103,Which documents do I need for the Merit-based Scholarship application?,FAQ086,in_scope_paraphrase,final,
+W5-104,How do students register for make-up exams?,FAQ014,in_scope_direct,final,
+W5-105,Where will I get official news from the university?,FAQ018,in_scope_direct,final,fixed 9 Dec: was an exact copy of the FAQ question
+W5-106,How do I reset my MySEEU password?,FAQ019,in_scope_direct,tuning,fixed 9 Dec: was an exact copy of the FAQ question
+W5-107,What is the Work and Study programme at SEEU?,FAQ023,in_scope_direct,tuning,
+W5-108,Is there a grant for an Erasmus internship?,FAQ044,in_scope_direct,final,fixed 9 Dec: was an exact copy of the FAQ question
+W5-109,Where can students get a certificate confirming graduation?,FAQ049,in_scope_direct,final,
+W5-110,Where is the Registry Office and what are its opening hours?,FAQ050,in_scope_direct,tuning,
+W5-111,How long is an exam session at SEEU?,FAQ073,in_scope_direct,tuning,
+W5-112,When are make-up exam dates announced?,FAQ074,in_scope_direct,final,
+W5-113,How many exams can a graduating student take per session?,FAQ076,in_scope_direct,tuning,fixed 9 Dec: was an exact copy of the FAQ question
+W5-114,What information is included in a student transcript?,FAQ078,in_scope_direct,tuning,
+W5-115,How does a master's student get the graduation certificate?,FAQ082,in_scope_direct,tuning,fixed 9 Dec: was an exact copy of the FAQ question
+W5-116,Can students rent a bicycle on campus?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No parking information in FAQ; fixed 9 Dec: duplicate of W5-041 (parking)
+W5-117,Can students reserve a library study room for a group project?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Library facilities are covered, but no room-reservation procedure"
+W5-118,Are there lockers on campus that students can rent?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No student locker service entry
+W5-119,Is there a shuttle bus between the Tetovo and Skopje campuses?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Travel directions are covered, but no university shuttle service"
+W5-120,Can student clubs book university classrooms for their meetings?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Club information is available, but no classroom-booking procedure"
+W5-121,Does SEEU provide childcare for students who have young children?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No childcare service entry
+W5-122,Can students get free software licences for their personal laptops?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Computer centres are covered, but no personal software-licence offer"
+W5-123,Is there a university service that helps students find off-campus apartments?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Dormitories are covered, but no off-campus housing service"
+W5-124,How do I convert a PDF file into a Word document?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-125,What is the difference between RAM and storage?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-126,Can you suggest a simple vegetarian dinner recipe?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-127,Who wrote the novel Pride and Prejudice?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-128,How do I calculate the area of a circle?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-129,What documents are needed to renew a driving licence?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-130,Why does the Moon have phases?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-131,How can I learn the basics of the Italian language?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-132,Can I look at my marked exam paper to see where I lost points?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No exam re-check or appeal procedure in FAQ; fixed 9 Dec: FAQ069 partly answered the old wording; now asks about seeing the marked paper
+W5-133,How many days do professors have to publish exam results after an exam?,OUT_OF_SCOPE,out_of_scope_near_miss,final,FAQ covers exam schedules and grades but not a result-publication deadline
+W5-134,Where can I see whether a lecture has been cancelled at the last minute?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No class-cancellation announcement procedure described
+W5-135,Does SEEU organise a graduation ceremony for students who finish their degree?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"FAQ covers graduation certificates and diplomas, not a ceremony"
+W5-136,Do SEEU students get a discount on public transport tickets?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No student public-transport discount information
+W5-137,Is there a doctor or nurse available on campus if a student feels unwell?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No campus health service listed
+W5-138,Can international students request an official visa support letter from SEEU?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,FAQ mentions residence-permit advice but no visa-letter procedure
+W5-139,Are there scholarships available from organisations outside SEEU that students can apply for?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"FAQ lists SEEU financial aid, not external scholarship opportunities"
+W5-140,Does the university offer free language courses for students outside their study programme?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Language skills verification is covered, but no language-course offer is described"
+W5-141,Can I appeal a scholarship decision if my application is rejected?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Scholarship eligibility and selection are covered, but no appeal process"
+W5-142,Is there a student health insurance plan arranged by the university?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No university student health-insurance plan described
+W5-143,Can I get an official letter confirming my student status for a bank loan application?,FAQ079,in_scope_paraphrase,tuning,"Enrollment certificates are covered, but no bank-loan letter procedure; fixed 9 Dec: enrollment certificate (FAQ079) answers it, same as W5-016"
+W5-144,Does the university provide free psychological therapy sessions?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Student counselling is mentioned, but no therapy service or free-session details"
+W5-145,Can I postpone my exam because I have a medical appointment?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No procedure for postponing an exam for a medical appointment
+W5-146,Is there a formal procedure for appealing a disciplinary decision?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Student conduct rules are listed, but no disciplinary appeal procedure"
+W5-147,Is there a late fee if I pay my tuition after the deadline?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Tuition refunds are mentioned, but no course-withdrawal refund policy; fixed 9 Dec: FAQ048 partly answered the old wording; now asks about a late fee"
+W5-148,Is there a bookshop on campus where I can buy my textbooks?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No commuting or travel-cost discount described; fixed 9 Dec: cluster: transport discounts
+W5-149,Can students borrow laboratory equipment to use at home?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No equipment-loan service described
+W5-150,Does SEEU offer tutoring for students who are struggling in a course?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Student counselling is mentioned, but no psychologist booking service described; fixed 9 Dec: cluster: psychology; partly covered by FAQ030"
+W5-151,Can I get an official invitation letter for a family member who wants to visit me during my studies?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No invitation-letter procedure for family visits
+W5-152,Does SEEU provide financial support for students attending academic conferences?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Scholarships and grants are covered, but no conference funding scheme"
+W5-153,Can I borrow a calculator or headphones from the library?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No summer language-course information; fixed 9 Dec: cluster: language classes
+W5-154,Can I take a gap year and come back to my studies later?,OUT_OF_SCOPE,out_of_scope_near_miss,final,No graduation ceremony procedure or date-change process; fixed 9 Dec: cluster: graduation ceremony
+W5-155,Is there a prayer or quiet room on campus?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No taxi discount or transport partnership described; fixed 9 Dec: cluster: transport discounts
+W5-156,Can I get a replacement diploma if the original is lost?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Diploma issuance is covered, but replacement of a lost diploma is not"
+W5-157,Are students allowed to bring their own food and eat in university classrooms?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No classroom food policy described
+W5-158,Can I request financial assistance for buying a laptop for my studies?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,"Financial aid schemes are covered, but no laptop-purchase assistance"
+W5-159,Does SEEU provide a service for translating official student documents?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No translation service described
+W5-160,Can international students get help finding a part-time job outside the university?,OUT_OF_SCOPE,out_of_scope_near_miss,final,"Career postings and Work and Study are covered, but no external job-placement service"
+W5-161,Is there a university policy for extending assignment deadlines when a student is sick?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,No assignment-extension or illness policy described
+W5-162,How do I remove a background from a photo?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-163,What is the capital city of Portugal?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-164,Can you explain the difference between HTML and CSS?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-165,How long should I boil an egg?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-166,What causes earthquakes?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-167,How can I connect a Bluetooth keyboard to my laptop?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-168,Who painted the Mona Lisa?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-169,What is the formula for calculating compound interest?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-170,Can you recommend some mystery books?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-171,How do I take a screenshot on Windows 11?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-172,Why do some metals rust?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-173,What is the difference between a virus and a bacterium?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-174,How can I make a simple budget in Excel?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-175,Which countries use the euro as their currency?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-176,How do I change the language settings on an iPhone?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-177,At what point in the semester can I still add or register for a course?,FAQ011,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-178,How do I check the timetable for the classes I registered for?,FAQ012,in_scope_paraphrase,final,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-179,Do I need to sign up before taking an exam in the regular session?,FAQ013,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-180,"When I enrol, how do I receive my university username and password?",FAQ015,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-181,Which login details should I use for MySEEU and the other student platforms?,FAQ016,in_scope_paraphrase,final,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-182,Are my SEEU email and network login actually the same account?,FAQ017,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-183,What financial aid programmes can students apply for at SEEU?,FAQ020,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-184,What do I need to do each year to continue receiving my merit scholarship?,FAQ021,in_scope_paraphrase,final,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-185,Where should I hand in the documents for a scholarship application?,FAQ022,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-186,What is the shortest and longest period for an Erasmus internship?,FAQ041,in_scope_paraphrase,final,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-187,What information can I find on the Bursary Office page?,FAQ045|FAQ047,in_scope_paraphrase,final,"fixed 9 Dec: Bursary page info: role or bank details; fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-188,Which office should I visit to collect my transcript?,FAQ078|FAQ049,in_scope_paraphrase,tuning,"fixed 9 Dec: both say where transcripts come from; fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-189,How can I request proof that I have completed the IT Skills courses?,FAQ080,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-190,Where can I ask about the requirements for the Work and Study programme?,FAQ090|FAQ023,in_scope_paraphrase,tuning,"fixed 9 Dec: requirements: how to apply or who can; fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-191,What should I do if I need help with a problem in my dormitory?,FAQ098,in_scope_paraphrase,tuning,"fixed 9 Dec: reworded question, not close to FAQ wording: paraphrase"
+W5-192,I'm confused about which office handles different student problems. Where can I get an overview of the support available?,FAQ006,in_scope_paraphrase,final,Student Services overview
+W5-193,I have an invoice from SEEU. Can I settle it online using my bank card?,FAQ009,in_scope_paraphrase,tuning,Online invoice payment
+W5-194,Is there a specific registration period assigned to each student?,FAQ011|FAQ003,in_scope_paraphrase,final,Course registration period; fixed 9 Dec: registration period appears in both
+W5-195,Do I create my own class timetable by choosing the courses I register for?,FAQ012,in_scope_paraphrase,final,Student-created class schedule
+W5-196,"For ordinary exam sessions, do I have to register somewhere in MySEEU first?",FAQ013,in_scope_paraphrase,tuning,Regular exam registration requirement
+W5-197,Does every newly enrolled student automatically get a university account?,FAQ015,in_scope_paraphrase,final,SEEU network account
+W5-198,I can't remember whether I should use my university email password or another login for MySEEU. Which one is correct?,FAQ016,in_scope_paraphrase,tuning,Login credentials for online platforms
+W5-199,Can I use one account for university email and another for the library and MySEEU?,FAQ017,in_scope_paraphrase,tuning,Difference between network and email accounts
+W5-200,"If my grades are good, can I keep my merit scholarship for the following academic year?",FAQ021,in_scope_paraphrase,final,Merit scholarship renewal
+W5-201,I want to apply for financial aid. Which SEEU office accepts the application papers?,FAQ022,in_scope_paraphrase,final,Scholarship application submission
+W5-202,Is there a website with internship offers abroad for Erasmus?,FAQ040,in_scope_paraphrase,tuning,
+W5-203,where do I find traineeship vacancies for Erasmus,FAQ040,in_scope_paraphrase,tuning,
+W5-204,I passed several English levels at the Language Centre. How do I get a paper proving it?,FAQ081,in_scope_paraphrase,final,
+W5-205,language level certificate request,FAQ081,in_scope_paraphrase,final,
+W5-206,How does SEEU decide who gets the merit and need scholarship?,FAQ088,in_scope_paraphrase,final,
+W5-207,Is there an interview for the need-based scholarship?,FAQ088,in_scope_paraphrase,tuning,
+W5-208,Can I cook in my dorm room?,FAQ097,in_scope_paraphrase,tuning,
+W5-209,Are there separate buildings for boys and girls in the dorms and how many students live there?,FAQ097,in_scope_paraphrase,final,
+W5-210,do the dorms have wifi,FAQ097,in_scope_paraphrase,final,
+W5-211,Who do I talk to if I want to join a sports activity?,FAQ100,in_scope_paraphrase,final,
+W5-212,Who runs the sports department and how do I reach them?,FAQ100,in_scope_paraphrase,tuning,
+W5-213,Does the university have a futsal team?,FAQ101,in_scope_paraphrase,tuning,
+W5-214,Can I play in a university football league?,FAQ101,in_scope_paraphrase,tuning,
+W5-215,How do I contact the debate club or other student groups?,FAQ103,in_scope_paraphrase,final,
+W5-216,email address for student clubs,FAQ103,in_scope_paraphrase,final,
+W5-217,Is there a student council at SEEU?,FAQ104,in_scope_paraphrase,tuning,
+W5-218,Who represents students at the university?,FAQ104,in_scope_paraphrase,final,
+W5-219,Where can I grab a meal between classes?,FAQ105,in_scope_paraphrase,final,
+W5-220,What is the bus fare from Skopje to Tetovo?,FAQ107,in_scope_paraphrase,tuning,
+W5-221,Is it easy to commute to the Tetovo campus by car from the capital?,FAQ107,in_scope_paraphrase,tuning,
+W5-222,How far is the campus from the middle of Tetovo on foot?,FAQ108,in_scope_paraphrase,final,
+W5-223,What is the monthly rent for a dorm room?,FAQ114,in_scope_paraphrase,final,
+W5-224,Can I see my schedule on my phone?,FAQ117,in_scope_paraphrase,final,
+W5-225,Does SEEU have an app?,FAQ117,in_scope_paraphrase,final,
+W5-226,What days can I visit the ombudsperson in Skopje?,FAQ120,in_scope_paraphrase,final,
+W5-227,ombudsperson office hours,FAQ120,in_scope_paraphrase,final,
+W5-228,Which office helps new students with orientation and foreign students with residence permits?,FAQ123,in_scope_paraphrase,final,
+W5-229,I finished high school. How do I get into SEEU?,FAQ127,in_scope_paraphrase,tuning,
+W5-230,"Where do I send my papers when I apply, and do I pay anything?",FAQ127,in_scope_paraphrase,tuning,
+W5-231,What papers do I need to bring when I apply to study at SEEU?,FAQ128,in_scope_paraphrase,tuning,
+W5-232,What grades or qualifications do I need to be accepted into a SEEU programme?,FAQ129,in_scope_paraphrase,final,
+W5-233,How will I find out if I got into SEEU?,FAQ131,in_scope_paraphrase,final,
+W5-234,Where is the list of accepted students published?,FAQ131,in_scope_paraphrase,final,
+W5-235,I was rejected in the first round. Do I have to pay the application fee again if I try the next round?,FAQ132,in_scope_paraphrase,tuning,
+W5-236,I have been admitted. When do I pay for the first semester?,FAQ133,in_scope_paraphrase,tuning,
+W5-237,do admitted students pay tuition at registration,FAQ133,in_scope_paraphrase,tuning,
+W5-238,Where is the SEEU campus in Skopje located?,FAQ109,in_scope_direct,final,
+W5-239,What are SEEU's general contact details?,FAQ110,in_scope_direct,tuning,
+W5-240,How long does an Erasmus+ study exchange take?,FAQ031,in_scope_direct,final,
+W5-241,What documents do I need for an Erasmus+ internship?,FAQ043,in_scope_direct,final,
+W5-242,Which sports can I play at SEEU?,FAQ099,in_scope_direct,tuning,
+W5-243,Who can get the Merit-based Scholarship?,FAQ084,in_scope_direct,tuning,
+W5-244,How can I get a certificate of enrollment?,FAQ079,in_scope_direct,final,
+W5-245,Where is the Bursary Office located and when is it open?,FAQ046,in_scope_direct,tuning,
+W5-246,What is the minimum score to pass a course at SEEU?,FAQ062,in_scope_direct,tuning,
+W5-247,How do I log in to MySEEU?,FAQ016,in_scope_direct,tuning,
+W5-248,What does the Registrar's Office do at SEEU?,FAQ029,in_scope_direct,tuning,
+W5-249,Where can I find the library catalogue?,FAQ056,in_scope_direct,final,
+W5-250,How do I get an IT Skills verification?,FAQ080,in_scope_direct,tuning,
+W5-251,Can Erasmus+ students work abroad in the host country?,FAQ036,in_scope_direct,final,
+W5-252,Who can I ask to be my thesis supervisor?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: supervisor: FAQ121 only points to thesis guidelines and forms
+W5-253,How do I check whether my thesis has been checked for plagiarism?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: no plagiarism entry
+W5-254,What is the dress code at SEEU?,OUT_OF_SCOPE,out_of_scope_near_miss,final,checked: no dress-code entry
+W5-255,Can I get a student discount card for museums and theatres?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: no discount-card entry
+W5-256,Does SEEU run summer school programmes for outside students?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,checked: no summer school entry
+W5-257,Where do I find the academic calendar?,FAQ001,in_scope_direct,final,
+W5-258,How many ECTS credits do I need to graduate?,FAQ007,in_scope_direct,final,
+W5-259,Which ways of paying tuition fees does SEEU offer?,FAQ008,in_scope_direct,tuning,
+W5-260,What do I do when my MySEEU account gets locked?,FAQ010,in_scope_direct,tuning,
+W5-261,Is exam registration required for students?,FAQ013,in_scope_direct,tuning,
+W5-262,What is the difference between the network account and the student email?,FAQ017,in_scope_direct,tuning,
+W5-263,What must I do to keep my merit scholarship?,FAQ021,in_scope_direct,final,
+W5-264,Do I pay tuition at the host university on an Erasmus+ exchange?,FAQ026,in_scope_direct,final,
+W5-265,What is the deadline to apply for the Erasmus+ exchange?,FAQ032,in_scope_direct,tuning,
+W5-266,Which universities can I choose for an Erasmus+ exchange?,FAQ033,in_scope_direct,final,
+W5-267,What is the maximum length of an Erasmus+ internship?,FAQ041,in_scope_direct,tuning,
+W5-268,Where is the SEEU library?,FAQ053,in_scope_direct,final,
+W5-269,What time does the library open and close?,FAQ054,in_scope_direct,tuning,
+W5-270,Is there a career fair at SEEU?,FAQ059,in_scope_direct,final,
+W5-271,What grading scale does SEEU use?,FAQ061,in_scope_direct,final,
+W5-272,"How is my GPA calculated, and what range does it have?",FAQ063,in_scope_direct,final,
+W5-273,Where can I check my grades online?,FAQ070,in_scope_direct,final,
+W5-274,How many regular exam sessions follow each semester?,FAQ072,in_scope_direct,tuning,
+W5-275,What is the maximum grade in a make-up exam?,FAQ075,in_scope_direct,tuning,
+W5-276,"When will my diploma be issued, and how?",FAQ083,in_scope_direct,tuning,
+W5-277,How much of the tuition does the merit scholarship pay?,FAQ085,in_scope_direct,final,
+W5-278,How do I apply for the sibling discount?,FAQ092,in_scope_direct,tuning,
+W5-279,Can I ask to pay my tuition in installments?,FAQ094,in_scope_direct,final,
+W5-280,How do I apply for a room in the dormitory?,FAQ095,in_scope_direct,final,
+W5-281,Which student clubs exist at SEEU?,FAQ102,in_scope_direct,final,
+W5-282,How much is the yearly tuition at SEEU?,FAQ113,in_scope_direct,final,
+W5-283,Which Wi-Fi network should I connect to on campus?,FAQ116,in_scope_direct,tuning,
+W5-284,What is the fee for applying as a new applicant?,FAQ125,in_scope_direct,tuning,
+W5-285,What is the enrolment deadline at SEEU?,FAQ126,in_scope_direct,final,
+W5-286,Do I need to prove my English proficiency for programmes taught in English?,FAQ134,in_scope_direct,tuning,
+W5-287,Do I get a discount if I pay the full year of tuition in advance?,FAQ111,in_scope_direct,tuning,
+W5-288,How do I file a complaint with the Student Ombudsperson?,FAQ119,in_scope_direct,final,
+W5-289,What is the best pizza place in Skopje?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-290,How do I renew my passport?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-291,How do I train for a marathon?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-292,Can you recommend a good laptop for gaming?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-293,Who won the last World Cup?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-294,How do I learn to play the guitar quickly?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-295,What is the weather forecast for next week?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-296,Where can I buy cheap flights to Vienna?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-297,How do I get a driving licence in North Macedonia?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-298,What is the capital of Australia?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-299,Which gym in Tetovo has the best prices?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-300,How do I cook sarma?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+W5-301,What are the opening hours of the post office?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+W5-302,How do I install Python on Windows?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,

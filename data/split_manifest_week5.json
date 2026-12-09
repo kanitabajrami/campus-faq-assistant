@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "rule": "stratified by query_type, about 50/50",
+  "totals": {
+    "final": 150,
+    "tuning": 152
+  },
+  "counts": {
+    "tuning": {
+      "in_scope_direct": 31,
+      "in_scope_paraphrase": 74,
+      "out_of_scope_near_miss": 25,
+      "out_of_scope_unrelated": 22
+    },
+    "final": {
+      "in_scope_paraphrase": 73,
+      "in_scope_direct": 30,
+      "out_of_scope_near_miss": 25,
+      "out_of_scope_unrelated": 22
+    }
+  },
+  "questions_sha256": "922ddd43b96f9d6a7355b0433e82c00adf1e8cf90944206870306366a9cfe9c9",
+  "faq_sha256": "1b7594be81fe8cb178d6aedf3a7eff3600af423a370323a08918b96982b62565"
+}
