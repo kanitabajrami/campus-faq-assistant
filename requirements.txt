@@ -5,3 +5,5 @@ matplotlib
 streamlit
 openpyxl
 # semantic preview only (Colab): sentence-transformers
+rank_bm25
+# sentence-transformers  (only for the Week 5 real-model run, e.g. in Colab)
