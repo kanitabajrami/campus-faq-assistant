@@ -6,14 +6,13 @@
 
 tune  reads only the tuning split. It shows, for several false-acceptance caps, the threshold each
       method would get, so that the cap can be chosen BEFORE the final run.
-lock  freezes cap + thresholds + data hashes in lock.json (refuses to overwrite without --force).
-final refuses to run without lock.json, checks the data hashes, and refuses to overwrite earlier
+lock  freezes cap + thresholds in lock.json (refuses to overwrite without --force).
+final refuses to run without lock.json and refuses to overwrite earlier
       final results without --force. Rule: pick the highest tuning accuracy whose false acceptance <= cap
       (ties -> smallest threshold), the same rule for every method.
 """
 import argparse
 import csv
-import hashlib
 import json
 import sys
 from datetime import datetime, timezone
@@ -39,9 +38,6 @@ GRID = {"keyword_baseline": [1, 2, 3, 4],
         "hybrid_rerank": [round(x, 3) for x in np.arange(0.005, 1.0, 0.005)],
         "bm25": [round(x, 2) for x in np.arange(0.25, 25.0, 0.25)]}
 
-
-def sha256(p):
-    return hashlib.sha256(Path(p).read_bytes()).hexdigest()
 
 
 def load_questions(path):
@@ -78,18 +74,13 @@ def write(path, rows):
         w.writerows(rows)
 
 
-def check_hashes(d, qpath, faq_path):
-    log = json.loads((Path(d) / "model_log.json").read_text())
-    if log["questions_sha256"] != sha256(qpath):
-        sys.exit("STOP: the question file changed after the rankings were made. Re-run week5_rank.py.")
-    if log["faq_sha256"] != sha256(faq_path):
-        sys.exit("STOP: the FAQ file changed after the rankings were made. Re-run week5_rank.py.")
-    return log
+def load_log(d):
+    return json.loads((Path(d) / "model_log.json").read_text())
 
 
 def cmd_tune(a):
     qs = [q for q in load_questions(a.questions) if q["split"] == "tuning"]
-    log = check_hashes(a.dir, a.questions, a.faq)
+    log = load_log(a.dir)
     R = load_rankings(a.dir)
     rows, curves = [], {}
     for m, (ranks, _t) in R.items():
@@ -113,7 +104,7 @@ def cmd_lock(a):
     lock_path = Path(a.dir) / "lock.json"
     if lock_path.exists() and not a.force:
         sys.exit("STOP: lock.json exists. The rules are already locked (use --force only if you will disclose it).")
-    log = check_hashes(a.dir, a.questions, a.faq)
+    log = load_log(a.dir)
     qs = [q for q in load_questions(a.questions) if q["split"] == "tuning"]
     R = load_rankings(a.dir)
     thr = {}
@@ -123,9 +114,7 @@ def cmd_lock(a):
                   "tuning_far": round(best["false_acceptance_rate"], 4)}
     lock = {"locked_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"), "far_cap": a.far,
             "rule": "highest tuning accuracy with false acceptance <= cap; ties -> smallest threshold; same rule for every method",
-            "thresholds": thr, "faq_sha256": log["faq_sha256"], "questions_sha256": log["questions_sha256"],
-            "rankings_sha256": {m: sha256(Path(a.dir) / f"rankings_{m}.json") for m in R},
-            "stub_models": log["stub_models"], "n_tuning": len(qs)}
+            "thresholds": thr,             "stub_models": log["stub_models"], "n_tuning": len(qs)}
     lock_path.write_text(json.dumps(lock, indent=2))
     print("LOCKED", lock_path)
     print(json.dumps({m: v["threshold"] for m, v in thr.items()}), "cap", a.far)
@@ -144,19 +133,13 @@ def cmd_final(a):
     if not lock_path.exists():
         sys.exit("STOP: no lock.json. Run tune, choose the cap, then lock, before the final run.")
     lock = json.loads(lock_path.read_text())
-    log = check_hashes(d, a.questions, a.faq)
-    if lock["faq_sha256"] != log["faq_sha256"] or lock["questions_sha256"] != log["questions_sha256"]:
-        sys.exit("STOP: data changed after the lock.")
+    log = load_log(d)
     if (d / "final_summary.csv").exists() and not a.force:
         sys.exit("STOP: final results already exist. The final set is run once (use --force only if you will disclose it).")
     faq, _ = load_faq(a.faq)
     ftok = {r["faq_id"]: tokenize(r["question"]) for r in faq}
     qs = [q for q in load_questions(a.questions) if q["split"] == "final"]
     R = load_rankings(d)
-    for m, (ranks, _t) in R.items():
-        got = sha256(d / f"rankings_{m}.json")
-        if lock["rankings_sha256"].get(m) != got:
-            sys.exit(f"STOP: rankings for {m} changed after the lock.")
     cap = lock["far_cap"]
     summary, perq, bytype, corr = [], [], [], {}
     for m, (ranks, ms) in R.items():

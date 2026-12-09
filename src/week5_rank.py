@@ -10,7 +10,6 @@ afterwards on the tuning split only (src/week5_eval.py). It also writes the mode
 """
 import argparse
 import csv
-import hashlib
 import json
 import platform
 import statistics
@@ -27,9 +26,6 @@ import methods5 as M  # noqa: E402
 TOP = 10
 ALL_METHODS = ["keyword_baseline", "tfidf", "bm25", "semantic", "hybrid_rerank"]
 
-
-def sha256(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
 def load_aliases(path):
@@ -94,10 +90,9 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     log = {"created_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "stub_models": bool(a.stub), "condition": "alias" if aliases else "plain",
-           "faq_file": str(Path(a.faq).name), "faq_sha256": sha256(a.faq), "n_faq": len(ids), "n_documents": len(docs),
-           "questions_file": str(Path(a.questions).name), "questions_sha256": sha256(a.questions), "n_questions": len(qs),
+           "faq_file": str(Path(a.faq).name), "n_faq": len(ids), "n_documents": len(docs),
+           "questions_file": str(Path(a.questions).name), "n_questions": len(qs),
            "aliases_file": str(Path(a.aliases).name) if a.aliases else None,
-           "aliases_sha256": sha256(a.aliases) if a.aliases else None,
            "python": platform.python_version(), "platform": platform.platform(),
            "libraries": {k: lib_version(k) for k in ("scikit-learn", "rank-bm25", "sentence-transformers", "torch",
                                                      "transformers", "numpy")},

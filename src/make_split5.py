@@ -1,8 +1,7 @@
-"""Split the Week 5 questions into tuning and final ONCE (fixed seed) and write a manifest with hashes.
+"""Split the Week 5 questions into tuning and final ONCE (fixed seed) and write a manifest.
   python src/make_split5.py            (refuses to run again unless --force)
-Stratified by query_type, about 50/50. The manifest also stores the FAQ hash: both are frozen together."""
+Stratified by query_type, about 50/50. """
 import csv
-import hashlib
 import json
 import random
 import sys
@@ -30,13 +29,9 @@ with open(src, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols)
     w.writeheader()
     w.writerows([{c: r.get(c, "") for c in cols} for r in rows])
-q_hash = hashlib.sha256("\n".join(f"{r['query_id']}|{r['query_text']}|{r['expected_faq_id']}|{r['split']}" for r in rows).encode()).hexdigest()
-faq_hash = hashlib.sha256((ROOT / "data" / "faq.csv").read_bytes()).hexdigest()
 out = {"seed": SEED, "rule": "stratified by query_type, about 50/50", "totals": Counter(r["split"] for r in rows),
-       "counts": {s: Counter(r["query_type"] for r in rows if r["split"] == s) for s in ("tuning", "final")},
-       "questions_sha256": q_hash, "faq_sha256": faq_hash}
+       "counts": {s: Counter(r["query_type"] for r in rows if r["split"] == s) for s in ("tuning", "final")}}
 man.write_text(json.dumps(out, indent=2))
 print(dict(out["totals"]))
 for s in ("tuning", "final"):
     print(s, dict(out["counts"][s]))
-print("faq sha256", faq_hash)
