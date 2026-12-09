@@ -132,7 +132,7 @@ def error_category(q, ranked, o, faq_tokens):
 
 
 def main():
-    faq, _ = load_faq(ROOT / "data" / "faq.csv")
+    faq, _ = load_faq(ROOT / "data" / "archive" / "faq_week4_60.csv")  # Week 4 experiment is reproduced on the frozen 60-entry FAQ
     faq_tokens = {r["faq_id"]: tokenize(r["question"]) for r in faq}
     qs = load_questions()
     tun = [q for q in qs if q["split"] == "tuning"]
