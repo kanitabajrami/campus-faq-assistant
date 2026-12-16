@@ -134,7 +134,8 @@ data/
     test_questions_week5.csv  302 labelled test questions with the tuning/final split
     split_manifest_week5.json seed and counts of the split
     demo_questions.csv      10 demonstration questions with the correct answer (not part of any KPI)
-    fresh_questions_template.csv  template for the 20-30 questions from other students (not collected yet)
+    fresh_questions.csv           27 anonymous questions from friends, with labels (see section 7)
+    fresh_questions_template.csv  empty template for further questions
     faq_extra.csv           empty template for FAQ entries added after the evaluation (never measured)
     synthetic_*.csv         small synthetic sets used by the early baseline tests
     archive/                frozen inputs of earlier weeks (Week 4: 60-entry FAQ and 168 test questions)
@@ -208,7 +209,7 @@ and `logs/Final_Test_Summary.csv` (before and after corrections); defects are in
 | Older test suites on the final data | fixed (DEF-W6-01) | `logs/Final_Test_Summary.csv`; 14 known limitations, 0 unclassified defects |
 | Value decision of the experiment | **mixed** | V2 gains 41.8 in-scope points over keyword (McNemar p < 0.001) but its false acceptance (19.1%) is above the 10% cap; V3 (10.6%) is also slightly above it. V3 vs V2 is not significantly different (p = 0.52) |
 | Near-miss reduction (rule 'agree') | tentative, **unconfirmed** | tuning half: 3 vs 4 near-miss acceptances of 25; final half (info only): 2 vs 4 |
-| Test questions written by other people | **not done yet** | `data/fresh_questions.csv` does not exist; instructions in `docs/fresh_questions_instructions.md`, scoring in `scripts/score_fresh_questions.py` |
+| Test questions written by other people | **done, small and not independent** | 27 anonymous questions from friends (`data/fresh_questions.csv`), all in scope. Labels were assigned by the author's assistant from the FAQ text **after** the author had tried the system by hand; F-005 and F-006 are flagged `[CHECK LABEL]`. With the real V3 (`scripts/diagnose_fresh.py`, author's PC, 2026-12-16): V3's top choice is the right entry for 14 of 27; 6 are answered automatically under the tentative rule 'agree'; the right entry is shown as the answer or in the 'Did you mean' list for **22 of 27**; 3 are not in V3's top 10. Because all 27 are in scope, false acceptance cannot be measured on them. Fixes made after seeing them need a new test on other questions |
 | FAQ content against the live SEEU website | **partly verified** | entries FAQ003, FAQ011 and FAQ012 (registration process) have not been checked against SEEU's actual procedure |
 | Extra FAQ entries (`data/faq_extra.csv`) | empty template | any entry added there is not part of the evaluated FAQ and counts in no KPI |
 | SQLite database in the runtime path | not used | `db/schema.sql` and `scripts/build_db.py` are a data-model deliverable only; the prototype reads `data/faq.csv` |
