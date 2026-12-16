@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Campus FAQ Assistant: generated or runtime files (rebuilt by the scripts, see README) ----
+db/campus_faq.db
+logs/*.xlsx
+logs/query_log.csv
+logs/feedback.csv
+logs/last_run/
+*.ipynb_checkpoints

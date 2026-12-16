@@ -1,0 +1,39 @@
+{
+  "locked_utc": "2026-12-09T20:56:19+00:00",
+  "far_cap": 0.1,
+  "rule": "highest tuning accuracy with false acceptance <= cap; ties -> smallest threshold; same rule for every method",
+  "thresholds": {
+    "keyword_baseline": {
+      "threshold": 3,
+      "cap_met_on_tuning": true,
+      "tuning_accuracy": 0.5197,
+      "tuning_far": 0.0426
+    },
+    "tfidf": {
+      "threshold": 0.66,
+      "cap_met_on_tuning": true,
+      "tuning_accuracy": 0.5329,
+      "tuning_far": 0.0851
+    },
+    "bm25": {
+      "threshold": 7.5,
+      "cap_met_on_tuning": true,
+      "tuning_accuracy": 0.5855,
+      "tuning_far": 0.0638
+    },
+    "semantic": {
+      "threshold": 0.63,
+      "cap_met_on_tuning": true,
+      "tuning_accuracy": 0.75,
+      "tuning_far": 0.0851
+    },
+    "hybrid_rerank": {
+      "threshold": 0.54,
+      "cap_met_on_tuning": true,
+      "tuning_accuracy": 0.8026,
+      "tuning_far": 0.0851
+    }
+  },
+  "stub_models": false,
+  "n_tuning": 152
+}

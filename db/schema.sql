@@ -1,5 +1,5 @@
 -- Campus FAQ Assistant: Week 2 schema (SQLite)
--- Create the database with:  python src/build_db.py   (or: sqlite3 db/campus_faq.db < db/schema.sql)
+-- Create the database with:  python scripts/build_db.py   (or: sqlite3 db/campus_faq.db < db/schema.sql)
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE category (

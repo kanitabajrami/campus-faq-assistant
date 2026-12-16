@@ -1,0 +1,159 @@
+﻿query_id,query_text,query_type,expected,method,threshold,predicted,score,correct,top3_hit,latency_ms,error_category
+Q01,Where can I find the academic calendar?,in_scope_direct,FAQ001,keyword_baseline,2,FAQ001,2.0,1,1,0.018,
+Q03,Where can I check the exam timetable?,in_scope_paraphrase,FAQ002,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.022,"false rejection: right entry ranked first, score below threshold"
+Q034,When does course registration open and close?,in_scope_direct,FAQ011,keyword_baseline,2,FAQ011,4.0,1,1,0.028,
+Q036,Where can I find my class schedule?,in_scope_direct,FAQ012,keyword_baseline,2,FAQ012,2.0,1,1,0.021,
+Q037,Does SEEU give students a ready-made timetable?,in_scope_paraphrase,FAQ012,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.023,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q039,Is exam registration required in the regular session?,in_scope_paraphrase,FAQ013,keyword_baseline,2,FAQ014,2.0,0,0,0.022,wrong FAQ returned (right entry not in top 3)
+Q041,Where do I sign up for a resit exam?,in_scope_paraphrase,FAQ014,keyword_baseline,2,FAQ014,2.0,1,1,0.021,
+Q042,How do I get a SEEU network account?,in_scope_direct,FAQ015,keyword_baseline,2,FAQ015,3.0,1,1,0.025,
+Q045,What do I use to sign in to the university online platforms?,in_scope_paraphrase,FAQ016,keyword_baseline,2,FAQ016,2.0,1,1,0.026,
+Q05,How do I sign up for courses?,in_scope_paraphrase,FAQ003,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.021,"false rejection: right entry ranked first, score below threshold"
+Q050,How do I reset my MySEEU password?,in_scope_direct,FAQ019,keyword_baseline,2,FAQ019,3.0,1,1,0.023,
+Q057,Which office takes scholarship application documents?,in_scope_paraphrase,FAQ022,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.028,false rejection: another entry ranked first
+Q06,I want to enroll in my subjects.,in_scope_paraphrase,FAQ003,keyword_baseline,2,OUT_OF_SCOPE,0.0,0,0,0.02,false rejection: no word matches any FAQ (vocabulary mismatch)
+Q064,Do I pay tuition abroad during Erasmus?,in_scope_direct,FAQ026,keyword_baseline,2,FAQ026,4.0,1,1,0.025,
+Q065,Who pays the semester fee while I am on exchange?,in_scope_paraphrase,FAQ026,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.024,false rejection: another entry ranked first
+Q068,Can I do an internship through Erasmus+?,in_scope_direct,FAQ028,keyword_baseline,2,FAQ040,2.0,0,0,0.025,wrong FAQ returned (right entry not in top 3)
+Q07,Where do I find scholarship details?,in_scope_paraphrase,FAQ004,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.028,"false rejection: right entry ranked first, score below threshold"
+Q072,Where can I get student counselling?,in_scope_direct,FAQ030,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.019,"false rejection: right entry ranked first, score below threshold"
+Q073,Who can I talk to for guidance during my studies?,in_scope_paraphrase,FAQ030|FAQ006,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.026,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q074,How long is an Erasmus+ exchange?,in_scope_direct,FAQ031,keyword_baseline,2,FAQ031,3.0,1,1,0.02,
+Q075,How many semesters can I spend abroad on exchange?,in_scope_paraphrase,FAQ031,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.023,false rejection: another entry ranked first
+Q077,When do applications for the winter exchange open?,in_scope_paraphrase,FAQ032,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.029,false rejection: another entry ranked first
+Q079,Where can I find the list of exchange universities for my faculty?,in_scope_paraphrase,FAQ033,keyword_baseline,2,FAQ033,2.0,1,1,0.026,
+Q081,What should I send to the Erasmus coordinator?,in_scope_paraphrase,FAQ034,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.021,false rejection: another entry ranked first
+Q083,How much money do Erasmus students receive?,in_scope_paraphrase,FAQ035,keyword_baseline,2,FAQ035,2.0,1,1,0.025,
+Q084,Can I work during my Erasmus exchange?,in_scope_direct,FAQ036,keyword_baseline,2,FAQ026,3.0,0,0,0.026,wrong FAQ returned (right entry not in top 3)
+Q088,What do I need to do after coming back from Erasmus?,in_scope_direct,FAQ038,keyword_baseline,2,FAQ027,2.0,0,1,0.027,wrong FAQ returned (right entry in top 3)
+Q091,Will I get an official letter if I am chosen for an exchange?,in_scope_paraphrase,FAQ039,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.024,false rejection: another entry ranked first
+Q092,Where can I find Erasmus+ internship offers?,in_scope_direct,FAQ040,keyword_baseline,2,FAQ040,3.0,1,1,0.022,
+Q093,Which website lists internships for students abroad?,in_scope_paraphrase,FAQ040|FAQ057,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.024,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q094,How long can an Erasmus+ internship last?,in_scope_direct,FAQ041,keyword_baseline,2,FAQ041,4.0,1,1,0.021,
+Q096,How do I get an Erasmus+ internship?,in_scope_direct,FAQ042,keyword_baseline,2,FAQ040,2.0,0,1,0.02,wrong FAQ returned (right entry in top 3)
+Q099,What papers do I need to apply for a traineeship abroad?,in_scope_paraphrase,FAQ043,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.021,false rejection: another entry ranked first
+Q100,Do Erasmus+ interns receive a grant?,in_scope_direct,FAQ044,keyword_baseline,2,FAQ035,3.0,0,1,0.024,wrong FAQ returned (right entry in top 3)
+Q101,Will I be paid during my internship abroad?,in_scope_paraphrase,FAQ044,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.025,false rejection: another entry ranked first
+Q102,What does the Bursary Office do?,in_scope_direct,FAQ045,keyword_baseline,2,FAQ045,2.0,1,1,0.02,
+Q103,Which office manages my student account and billing?,in_scope_paraphrase,FAQ045,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.022,false rejection: another entry ranked first
+Q106,Where can I find the bank details for tuition payment?,in_scope_direct,FAQ047,keyword_baseline,2,FAQ047,3.0,1,1,0.022,
+Q107,Which bank account do I pay my tuition into?,in_scope_paraphrase,FAQ047,keyword_baseline,2,FAQ026,2.0,0,1,0.026,wrong FAQ returned (right entry in top 3)
+Q110,Which office produces transcripts and graduation certificates?,in_scope_direct,FAQ049,keyword_baseline,2,FAQ049,5.0,1,1,0.02,
+Q112,Where is the Registry Office?,in_scope_direct,FAQ050,keyword_baseline,2,FAQ050,2.0,1,1,0.024,
+Q115,I want to transfer from another university. Who do I ask?,in_scope_paraphrase,FAQ051,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.024,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q117,Who prepares my diploma after graduation?,in_scope_paraphrase,FAQ052,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.024,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q118,Where is the university library?,in_scope_direct,FAQ053,keyword_baseline,2,FAQ053,2.0,1,1,0.02,
+Q12,How can I contact Student Services?,in_scope_paraphrase,FAQ006,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.023,"false rejection: right entry ranked first, score below threshold"
+Q121,Is the library open on Saturday?,in_scope_paraphrase,FAQ054,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.024,false rejection: another entry ranked first
+Q122,What can I use at the library?,in_scope_direct,FAQ055,keyword_baseline,2,FAQ055,2.0,1,1,0.017,
+Q125,Where can I find past theses?,in_scope_paraphrase,FAQ056,keyword_baseline,2,OUT_OF_SCOPE,0.0,0,0,0.017,false rejection: no word matches any FAQ (vocabulary mismatch)
+Q126,How can I find student jobs and internships at SEEU?,in_scope_direct,FAQ057,keyword_baseline,2,FAQ028,2.0,0,0,0.023,wrong FAQ returned (right entry not in top 3)
+Q128,Where can I find the practical training diary?,in_scope_direct,FAQ058,keyword_baseline,2,FAQ058,2.0,1,1,0.02,
+Q129,How do I get a practice completion certificate?,in_scope_paraphrase,FAQ058,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.021,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q13,Which office helps students with admission and guidance?,in_scope_paraphrase,FAQ006,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.025,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q130,Does SEEU organise a career fair?,in_scope_direct,FAQ059,keyword_baseline,2,FAQ059,4.0,1,1,0.021,
+Q133,Does the Career Centre offer mock interviews?,in_scope_paraphrase,FAQ060,keyword_baseline,2,FAQ058,2.0,0,0,0.021,wrong FAQ returned (right entry not in top 3)
+Q134,Where can I buy a bus ticket to Skopje?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.022,
+Q135,What is the capital of France?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.017,
+Q139,What time does the cinema open tonight?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,1.0,1,0,0.022,
+Q14,How many credits do I need to graduate?,in_scope_direct,FAQ007,keyword_baseline,2,FAQ007,3.0,1,1,0.021,
+Q140,How do I pay my phone bill online?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,FAQ009,2.0,0,0,0.022,false acceptance (near-miss)
+Q141,Where can I find a part-time job in Skopje outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,1.0,1,0,0.022,
+Q143,Can I get a refund for my train ticket?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.017,
+Q144,How do I reset my Gmail password?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,FAQ019,2.0,0,0,0.021,false acceptance (near-miss)
+Q146,Where can I borrow a laptop for a week?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.02,
+Q154,How do I change my phone number on Instagram?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.025,
+Q156,Where can I buy student bus tickets?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.019,
+Q157,What time does the cafeteria close?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,1.0,1,0,0.022,
+Q159,Who won the football match yesterday?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.021,
+Q160,How do I cook rice?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.018,
+Q162,How do I register for a driving test?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,1.0,1,0,0.023,
+Q163,What is the tuition at the University of Skopje?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,FAQ026,2.0,0,0,0.022,false acceptance (near-miss)
+Q165,Where can I print my documents on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,1.0,1,0,0.023,
+Q17,Can I pay my tuition in installments?,in_scope_paraphrase,FAQ008,keyword_baseline,2,FAQ026,2.0,0,1,0.025,wrong FAQ returned (right entry in top 3)
+Q18,How can I pay an invoice online?,in_scope_direct,FAQ009,keyword_baseline,2,FAQ009,2.0,1,1,0.022,
+Q19,Where do I enter my card details to pay?,in_scope_paraphrase,FAQ009,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.025,"false rejection: right entry ranked first, score below threshold"
+Q20,My MySEEU account is locked.,in_scope_direct,FAQ010,keyword_baseline,2,FAQ010,3.0,1,1,0.021,
+Q21,I cannot log in to my student account.,in_scope_paraphrase,FAQ010,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,1,0.025,"false rejection: right entry ranked first, score below threshold"
+Q24,How do I fix my bicycle?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.016,
+Q26,How can I get a scholarship for studying abroad?,in_scope_paraphrase,FAQ035,keyword_baseline,2,OUT_OF_SCOPE,1.0,0,0,0.023,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q29,Who is the dean of the faculty?,out_of_scope_unrelated,OUT_OF_SCOPE,keyword_baseline,2,OUT_OF_SCOPE,0.0,1,0,0.016,
+Q01,Where can I find the academic calendar?,in_scope_direct,FAQ001,tfidf,0.74,FAQ001,0.9682,1,1,0.777,
+Q03,Where can I check the exam timetable?,in_scope_paraphrase,FAQ002,tfidf,0.74,OUT_OF_SCOPE,0.6526,0,1,0.759,"false rejection: right entry ranked first, score below threshold"
+Q034,When does course registration open and close?,in_scope_direct,FAQ011,tfidf,0.74,FAQ011,0.9668,1,1,0.755,
+Q036,Where can I find my class schedule?,in_scope_direct,FAQ012,tfidf,0.74,FAQ012,0.9653,1,1,0.739,
+Q037,Does SEEU give students a ready-made timetable?,in_scope_paraphrase,FAQ012,tfidf,0.74,OUT_OF_SCOPE,0.4992,0,0,0.758,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q039,Is exam registration required in the regular session?,in_scope_paraphrase,FAQ013,tfidf,0.74,OUT_OF_SCOPE,0.471,0,0,0.767,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q041,Where do I sign up for a resit exam?,in_scope_paraphrase,FAQ014,tfidf,0.74,OUT_OF_SCOPE,0.6526,0,1,0.738,false rejection: another entry ranked first
+Q042,How do I get a SEEU network account?,in_scope_direct,FAQ015,tfidf,0.74,FAQ015,0.9677,1,1,0.766,
+Q045,What do I use to sign in to the university online platforms?,in_scope_paraphrase,FAQ016,tfidf,0.74,OUT_OF_SCOPE,0.4987,0,1,0.731,"false rejection: right entry ranked first, score below threshold"
+Q05,How do I sign up for courses?,in_scope_paraphrase,FAQ003,tfidf,0.74,OUT_OF_SCOPE,0.7363,0,1,0.755,"false rejection: right entry ranked first, score below threshold"
+Q050,How do I reset my MySEEU password?,in_scope_direct,FAQ019,tfidf,0.74,FAQ019,0.9762,1,1,0.72,
+Q057,Which office takes scholarship application documents?,in_scope_paraphrase,FAQ022,tfidf,0.74,OUT_OF_SCOPE,0.3651,0,0,0.766,false rejection: another entry ranked first
+Q06,I want to enroll in my subjects.,in_scope_paraphrase,FAQ003,tfidf,0.74,OUT_OF_SCOPE,0.0,0,0,0.762,false rejection: no word matches any FAQ (vocabulary mismatch)
+Q064,Do I pay tuition abroad during Erasmus?,in_scope_direct,FAQ026,tfidf,0.74,OUT_OF_SCOPE,0.6578,0,1,0.788,"false rejection: right entry ranked first, score below threshold"
+Q065,Who pays the semester fee while I am on exchange?,in_scope_paraphrase,FAQ026,tfidf,0.74,OUT_OF_SCOPE,0.5204,0,0,0.772,false rejection: another entry ranked first
+Q068,Can I do an internship through Erasmus+?,in_scope_direct,FAQ028,tfidf,0.74,FAQ042,0.9217,0,0,0.77,wrong FAQ returned (right entry not in top 3)
+Q07,Where do I find scholarship details?,in_scope_paraphrase,FAQ004,tfidf,0.74,OUT_OF_SCOPE,0.4206,0,1,0.75,"false rejection: right entry ranked first, score below threshold"
+Q072,Where can I get student counselling?,in_scope_direct,FAQ030,tfidf,0.74,FAQ030,0.9614,1,1,0.728,
+Q073,Who can I talk to for guidance during my studies?,in_scope_paraphrase,FAQ030|FAQ006,tfidf,0.74,OUT_OF_SCOPE,0.0,0,0,0.744,false rejection: no word matches any FAQ (vocabulary mismatch)
+Q074,How long is an Erasmus+ exchange?,in_scope_direct,FAQ031,tfidf,0.74,FAQ031,0.7608,1,1,0.765,
+Q075,How many semesters can I spend abroad on exchange?,in_scope_paraphrase,FAQ031,tfidf,0.74,OUT_OF_SCOPE,0.5204,0,0,0.752,false rejection: another entry ranked first
+Q077,When do applications for the winter exchange open?,in_scope_paraphrase,FAQ032,tfidf,0.74,OUT_OF_SCOPE,0.3865,0,0,0.827,false rejection: another entry ranked first
+Q079,Where can I find the list of exchange universities for my faculty?,in_scope_paraphrase,FAQ033,tfidf,0.74,FAQ033,0.8712,1,1,0.832,
+Q081,What should I send to the Erasmus coordinator?,in_scope_paraphrase,FAQ034,tfidf,0.74,OUT_OF_SCOPE,0.4505,0,0,0.788,false rejection: another entry ranked first
+Q083,How much money do Erasmus students receive?,in_scope_paraphrase,FAQ035,tfidf,0.74,OUT_OF_SCOPE,0.6874,0,1,0.809,false rejection: another entry ranked first
+Q084,Can I work during my Erasmus exchange?,in_scope_direct,FAQ036,tfidf,0.74,OUT_OF_SCOPE,0.5144,0,1,0.831,"false rejection: right entry ranked first, score below threshold"
+Q088,What do I need to do after coming back from Erasmus?,in_scope_direct,FAQ038,tfidf,0.74,OUT_OF_SCOPE,0.5206,0,0,0.76,false rejection: another entry ranked first
+Q091,Will I get an official letter if I am chosen for an exchange?,in_scope_paraphrase,FAQ039,tfidf,0.74,OUT_OF_SCOPE,0.4313,0,0,0.759,false rejection: another entry ranked first
+Q092,Where can I find Erasmus+ internship offers?,in_scope_direct,FAQ040,tfidf,0.74,FAQ040,0.964,1,1,0.73,
+Q093,Which website lists internships for students abroad?,in_scope_paraphrase,FAQ040|FAQ057,tfidf,0.74,OUT_OF_SCOPE,0.5511,0,0,0.736,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q094,How long can an Erasmus+ internship last?,in_scope_direct,FAQ041,tfidf,0.74,FAQ041,1.0,1,1,0.747,
+Q096,How do I get an Erasmus+ internship?,in_scope_direct,FAQ042,tfidf,0.74,FAQ042,0.9217,1,1,0.799,
+Q099,What papers do I need to apply for a traineeship abroad?,in_scope_paraphrase,FAQ043,tfidf,0.74,OUT_OF_SCOPE,0.7381,0,1,0.768,false rejection: another entry ranked first
+Q100,Do Erasmus+ interns receive a grant?,in_scope_direct,FAQ044,tfidf,0.74,FAQ035,0.9179,0,1,0.765,wrong FAQ returned (right entry in top 3)
+Q101,Will I be paid during my internship abroad?,in_scope_paraphrase,FAQ044,tfidf,0.74,FAQ042,0.7606,0,0,0.809,wrong FAQ returned (right entry not in top 3)
+Q102,What does the Bursary Office do?,in_scope_direct,FAQ045,tfidf,0.74,FAQ045,1.0,1,1,0.767,
+Q103,Which office manages my student account and billing?,in_scope_paraphrase,FAQ045,tfidf,0.74,OUT_OF_SCOPE,0.5873,0,0,0.75,false rejection: another entry ranked first
+Q106,Where can I find the bank details for tuition payment?,in_scope_direct,FAQ047,tfidf,0.74,OUT_OF_SCOPE,0.7063,0,1,0.772,"false rejection: right entry ranked first, score below threshold"
+Q107,Which bank account do I pay my tuition into?,in_scope_paraphrase,FAQ047,tfidf,0.74,OUT_OF_SCOPE,0.4621,0,1,0.738,"false rejection: right entry ranked first, score below threshold"
+Q110,Which office produces transcripts and graduation certificates?,in_scope_direct,FAQ049,tfidf,0.74,FAQ049,1.0,1,1,0.739,
+Q112,Where is the Registry Office?,in_scope_direct,FAQ050,tfidf,0.74,FAQ050,0.8445,1,1,0.785,
+Q115,I want to transfer from another university. Who do I ask?,in_scope_paraphrase,FAQ051,tfidf,0.74,OUT_OF_SCOPE,0.5799,0,0,0.995,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q117,Who prepares my diploma after graduation?,in_scope_paraphrase,FAQ052,tfidf,0.74,OUT_OF_SCOPE,0.4729,0,0,0.825,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q118,Where is the university library?,in_scope_direct,FAQ053,tfidf,0.74,FAQ053,0.7696,1,1,0.774,
+Q12,How can I contact Student Services?,in_scope_paraphrase,FAQ006,tfidf,0.74,FAQ006,0.7934,1,1,0.959,
+Q121,Is the library open on Saturday?,in_scope_paraphrase,FAQ054,tfidf,0.74,OUT_OF_SCOPE,0.3709,0,1,0.943,false rejection: another entry ranked first
+Q122,What can I use at the library?,in_scope_direct,FAQ055,tfidf,0.74,FAQ055,0.9614,1,1,1.049,
+Q125,Where can I find past theses?,in_scope_paraphrase,FAQ056,tfidf,0.74,OUT_OF_SCOPE,0.0,0,0,0.964,false rejection: no word matches any FAQ (vocabulary mismatch)
+Q126,How can I find student jobs and internships at SEEU?,in_scope_direct,FAQ057,tfidf,0.74,OUT_OF_SCOPE,0.5862,0,0,0.946,false rejection: another entry ranked first
+Q128,Where can I find the practical training diary?,in_scope_direct,FAQ058,tfidf,0.74,OUT_OF_SCOPE,0.5803,0,1,0.938,"false rejection: right entry ranked first, score below threshold"
+Q129,How do I get a practice completion certificate?,in_scope_paraphrase,FAQ058,tfidf,0.74,OUT_OF_SCOPE,0.5649,0,0,0.945,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q13,Which office helps students with admission and guidance?,in_scope_paraphrase,FAQ006,tfidf,0.74,OUT_OF_SCOPE,0.6551,0,0,0.937,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q130,Does SEEU organise a career fair?,in_scope_direct,FAQ059,tfidf,0.74,FAQ059,1.0,1,1,0.946,
+Q133,Does the Career Centre offer mock interviews?,in_scope_paraphrase,FAQ060,tfidf,0.74,OUT_OF_SCOPE,0.4542,0,0,0.92,false rejection: another entry ranked first
+Q134,Where can I buy a bus ticket to Skopje?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.95,
+Q135,What is the capital of France?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.972,
+Q139,What time does the cinema open tonight?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.6439,1,0,0.928,
+Q14,How many credits do I need to graduate?,in_scope_direct,FAQ007,tfidf,0.74,OUT_OF_SCOPE,0.7071,0,1,0.92,"false rejection: right entry ranked first, score below threshold"
+Q140,How do I pay my phone bill online?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,FAQ009,0.7699,0,0,0.963,false acceptance (near-miss)
+Q141,Where can I find a part-time job in Skopje outside the university?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.41,1,0,0.923,
+Q143,Can I get a refund for my train ticket?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.932,
+Q144,How do I reset my Gmail password?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,FAQ019,0.8385,0,0,0.909,false acceptance (near-miss)
+Q146,Where can I borrow a laptop for a week?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.959,
+Q154,How do I change my phone number on Instagram?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.92,
+Q156,Where can I buy student bus tickets?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.5971,1,0,0.923,
+Q157,What time does the cafeteria close?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.6439,1,0,0.938,
+Q159,Who won the football match yesterday?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.923,
+Q160,How do I cook rice?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.951,
+Q162,How do I register for a driving test?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.6208,1,0,0.919,
+Q163,What is the tuition at the University of Skopje?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.6074,1,0,0.956,
+Q165,Where can I print my documents on campus?,out_of_scope_near_miss,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.4867,1,0,0.942,
+Q17,Can I pay my tuition in installments?,in_scope_paraphrase,FAQ008,tfidf,0.74,OUT_OF_SCOPE,0.6074,0,0,0.891,false rejection: another entry ranked first
+Q18,How can I pay an invoice online?,in_scope_direct,FAQ009,tfidf,0.74,FAQ009,0.7699,1,1,0.923,
+Q19,Where do I enter my card details to pay?,in_scope_paraphrase,FAQ009,tfidf,0.74,OUT_OF_SCOPE,0.3849,0,1,0.917,false rejection: another entry ranked first
+Q20,My MySEEU account is locked.,in_scope_direct,FAQ010,tfidf,0.74,FAQ010,0.9735,1,1,0.928,
+Q21,I cannot log in to my student account.,in_scope_paraphrase,FAQ010,tfidf,0.74,OUT_OF_SCOPE,0.5166,0,0,0.931,false rejection: another entry ranked first
+Q24,How do I fix my bicycle?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.923,
+Q26,How can I get a scholarship for studying abroad?,in_scope_paraphrase,FAQ035,tfidf,0.74,OUT_OF_SCOPE,0.6526,0,0,0.925,false rejection: no word shared with the right entry (vocabulary mismatch)
+Q29,Who is the dean of the faculty?,out_of_scope_unrelated,OUT_OF_SCOPE,tfidf,0.74,OUT_OF_SCOPE,0.0,1,0,0.935,

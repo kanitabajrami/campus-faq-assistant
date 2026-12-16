@@ -1,0 +1,4 @@
+# Only for the two neural methods (V2 embeddings, V3 cross-encoder). Large download (PyTorch).
+# Needed to re-run the real-model ranking (Colab recommended). Not needed for the tests or the app.
+-r requirements.txt
+sentence-transformers

@@ -1,0 +1,169 @@
+query_id,query_text,expected_faq_id,query_type,split,notes
+Q01,Where can I find the academic calendar?,FAQ001,in_scope_direct,final,
+Q02,What are the important dates this semester?,FAQ001,in_scope_paraphrase,tuning,
+Q03,Where can I check the exam timetable?,FAQ002,in_scope_paraphrase,final,
+Q034,When does course registration open and close?,FAQ011,in_scope_direct,final,
+Q035,What is the last day I can register for my courses?,FAQ011,in_scope_paraphrase,tuning,
+Q036,Where can I find my class schedule?,FAQ012,in_scope_direct,final,
+Q037,Does SEEU give students a ready-made timetable?,FAQ012,in_scope_paraphrase,final,
+Q038,Do I need to register for exams?,FAQ013,in_scope_direct,tuning,
+Q039,Is exam registration required in the regular session?,FAQ013,in_scope_paraphrase,final,
+Q04,When are the exams held?,FAQ002,in_scope_paraphrase,tuning,
+Q040,How do I register for the make-up exam session?,FAQ014,in_scope_direct,tuning,
+Q041,Where do I sign up for a resit exam?,FAQ014,in_scope_paraphrase,final,
+Q042,How do I get a SEEU network account?,FAQ015,in_scope_direct,final,
+Q043,Who gives me a username and password for the university computers?,FAQ015,in_scope_paraphrase,tuning,
+Q044,How do I log in to MySEEU?,FAQ016,in_scope_direct,tuning,
+Q045,What do I use to sign in to the university online platforms?,FAQ016,in_scope_paraphrase,final,
+Q046,What is the difference between my network account and my student email?,FAQ017,in_scope_direct,tuning,
+Q047,Are the university email and the MySEEU login the same account?,FAQ017,in_scope_paraphrase,tuning,
+Q048,Where does SEEU send official announcements?,FAQ018,in_scope_direct,tuning,
+Q049,Which email address do I need to check for university messages?,FAQ018,in_scope_paraphrase,tuning,
+Q05,How do I sign up for courses?,FAQ003,in_scope_paraphrase,final,
+Q050,How do I reset my MySEEU password?,FAQ019,in_scope_direct,final,
+Q051,I forgot my password for MySEEU.,FAQ019,in_scope_paraphrase,tuning,
+Q052,What scholarships does SEEU offer?,FAQ020,in_scope_direct,tuning,
+Q053,What kinds of financial aid can students get?,FAQ020,in_scope_paraphrase,tuning,
+Q054,How can I keep my merit-based scholarship?,FAQ021,in_scope_direct,tuning,
+Q055,What are the conditions for keeping a scholarship?,FAQ021,in_scope_paraphrase,tuning,
+Q056,Where do I submit my scholarship application?,FAQ022,in_scope_direct,tuning,
+Q057,Which office takes scholarship application documents?,FAQ022,in_scope_paraphrase,final,
+Q058,What is the Work and Study programme?,FAQ023,in_scope_direct,tuning,
+Q059,Can students work at the university to cover their tuition?,FAQ023,in_scope_paraphrase,tuning,
+Q06,I want to enroll in my subjects.,FAQ003,in_scope_paraphrase,final,
+Q060,Is there a tuition discount for siblings?,FAQ024,in_scope_direct,tuning,
+Q061,Do two students from the same family get a reduced fee?,FAQ024,in_scope_paraphrase,tuning,
+Q062,Who can apply for Erasmus+?,FAQ025,in_scope_direct,tuning,
+Q063,Can first-year students go on an Erasmus exchange?,FAQ025,in_scope_paraphrase,tuning,
+Q064,Do I pay tuition abroad during Erasmus?,FAQ026,in_scope_direct,final,
+Q065,Who pays the semester fee while I am on exchange?,FAQ026,in_scope_paraphrase,final,
+Q066,What happens to my exam results after Erasmus?,FAQ027,in_scope_direct,tuning,
+Q067,Will the credits from my exchange appear on my transcript?,FAQ027,in_scope_paraphrase,tuning,
+Q068,Can I do an internship through Erasmus+?,FAQ028,in_scope_direct,final,
+Q069,Can recent graduates do an Erasmus+ internship?,FAQ028,in_scope_paraphrase,tuning,
+Q07,Where do I find scholarship details?,FAQ004,in_scope_paraphrase,final,
+Q070,What does the Registrar's Office do?,FAQ029,in_scope_direct,tuning,
+Q071,What services does the Registrar provide for students?,FAQ029,in_scope_paraphrase,tuning,
+Q072,Where can I get student counselling?,FAQ030,in_scope_direct,final,
+Q073,Who can I talk to for guidance during my studies?,FAQ030|FAQ006,in_scope_paraphrase,final,label reviewed: two entries answer it
+Q074,How long is an Erasmus+ exchange?,FAQ031,in_scope_direct,final,
+Q075,How many semesters can I spend abroad on exchange?,FAQ031,in_scope_paraphrase,final,
+Q076,When is the Erasmus+ application deadline?,FAQ032,in_scope_direct,tuning,
+Q077,When do applications for the winter exchange open?,FAQ032,in_scope_paraphrase,final,
+Q078,Which universities can I go to on Erasmus+?,FAQ033,in_scope_direct,tuning,
+Q079,Where can I find the list of exchange universities for my faculty?,FAQ033,in_scope_paraphrase,final,
+Q08,Are there any financial aid opportunities?,FAQ004|FAQ020,in_scope_paraphrase,tuning,label reviewed: two entries answer it
+Q080,Which documents do I need to apply for Erasmus+?,FAQ034,in_scope_direct,tuning,
+Q081,What should I send to the Erasmus coordinator?,FAQ034,in_scope_paraphrase,final,
+Q082,Do I get a grant for Erasmus+?,FAQ035,in_scope_direct,tuning,
+Q083,How much money do Erasmus students receive?,FAQ035,in_scope_paraphrase,final,
+Q084,Can I work during my Erasmus exchange?,FAQ036,in_scope_direct,final,
+Q085,How many hours can an exchange student work per week?,FAQ036,in_scope_paraphrase,tuning,
+Q086,What do I need to do before going on exchange?,FAQ037,in_scope_direct,tuning,
+Q087,What is a learning agreement and who prepares it?,FAQ037,in_scope_paraphrase,tuning,
+Q088,What do I need to do after coming back from Erasmus?,FAQ038,in_scope_direct,final,
+Q089,Do I have to write a report after my exchange?,FAQ038,in_scope_paraphrase,tuning,
+Q09,How can I get my transcript?,FAQ005|FAQ049,in_scope_paraphrase,tuning,label reviewed: FAQ049 also answers
+Q090,What happens after I am selected for Erasmus?,FAQ039,in_scope_direct,tuning,
+Q091,Will I get an official letter if I am chosen for an exchange?,FAQ039,in_scope_paraphrase,final,
+Q092,Where can I find Erasmus+ internship offers?,FAQ040,in_scope_direct,final,
+Q093,Which website lists internships for students abroad?,FAQ040|FAQ057,in_scope_paraphrase,final,label reviewed: two entries answer it
+Q094,How long can an Erasmus+ internship last?,FAQ041,in_scope_direct,final,
+Q095,What is the minimum length of an Erasmus internship?,FAQ041,in_scope_paraphrase,tuning,
+Q096,How do I get an Erasmus+ internship?,FAQ042,in_scope_direct,final,
+Q097,Do I need an invitation from a company for an Erasmus internship?,FAQ042,in_scope_paraphrase,tuning,
+Q098,Which documents are required for an Erasmus+ internship application?,FAQ043,in_scope_direct,tuning,
+Q099,What papers do I need to apply for a traineeship abroad?,FAQ043,in_scope_paraphrase,final,
+Q10,I need an official document showing my grades.,FAQ005|FAQ049,in_scope_paraphrase,tuning,label reviewed: FAQ049 also answers
+Q100,Do Erasmus+ interns receive a grant?,FAQ044,in_scope_direct,final,
+Q101,Will I be paid during my internship abroad?,FAQ044,in_scope_paraphrase,final,
+Q102,What does the Bursary Office do?,FAQ045,in_scope_direct,final,
+Q103,Which office manages my student account and billing?,FAQ045,in_scope_paraphrase,final,
+Q104,Where is the Bursary Office?,FAQ046,in_scope_direct,tuning,
+Q105,What are the opening hours of the Bursary Office?,FAQ046,in_scope_paraphrase,tuning,
+Q106,Where can I find the bank details for tuition payment?,FAQ047,in_scope_direct,final,
+Q107,Which bank account do I pay my tuition into?,FAQ047,in_scope_paraphrase,final,
+Q108,Who handles tuition refunds?,FAQ048,in_scope_direct,tuning,
+Q109,How do I ask for a refund of my fees?,FAQ048,in_scope_paraphrase,tuning,
+Q11,Where can I get a certificate from the registry?,FAQ005|FAQ049,in_scope_paraphrase,tuning,label reviewed: FAQ049 also answers
+Q110,Which office produces transcripts and graduation certificates?,FAQ049,in_scope_direct,final,
+Q111,Who issues my official grade transcript?,FAQ049|FAQ005,in_scope_paraphrase,tuning,label reviewed: two entries answer it
+Q112,Where is the Registry Office?,FAQ050,in_scope_direct,final,
+Q113,What are the Registry Office hours?,FAQ050,in_scope_paraphrase,tuning,
+Q114,Which office handles transfers to another study programme?,FAQ051,in_scope_direct,tuning,
+Q115,I want to transfer from another university. Who do I ask?,FAQ051,in_scope_paraphrase,final,
+Q116,Which office issues diplomas?,FAQ052,in_scope_direct,tuning,
+Q117,Who prepares my diploma after graduation?,FAQ052,in_scope_paraphrase,final,
+Q118,Where is the university library?,FAQ053,in_scope_direct,final,
+Q119,In which building is the central library?,FAQ053,in_scope_paraphrase,tuning,
+Q12,How can I contact Student Services?,FAQ006,in_scope_paraphrase,final,
+Q120,What are the library opening hours?,FAQ054,in_scope_direct,tuning,
+Q121,Is the library open on Saturday?,FAQ054,in_scope_paraphrase,final,
+Q122,What can I use at the library?,FAQ055,in_scope_direct,final,
+Q123,Does the library have online databases and reading rooms?,FAQ055,in_scope_paraphrase,tuning,
+Q124,Where can I search the library catalogue?,FAQ056,in_scope_direct,tuning,
+Q125,Where can I find past theses?,FAQ056,in_scope_paraphrase,final,
+Q126,How can I find student jobs and internships at SEEU?,FAQ057,in_scope_direct,final,
+Q127,Does the Career Centre post job offers?,FAQ057,in_scope_paraphrase,tuning,
+Q128,Where can I find the practical training diary?,FAQ058,in_scope_direct,final,
+Q129,How do I get a practice completion certificate?,FAQ058,in_scope_paraphrase,final,
+Q13,Which office helps students with admission and guidance?,FAQ006,in_scope_paraphrase,final,
+Q130,Does SEEU organise a career fair?,FAQ059,in_scope_direct,final,
+Q131,When can students meet employers at the university?,FAQ059,in_scope_paraphrase,tuning,
+Q132,Can I practise job interviews at the university?,FAQ060,in_scope_direct,tuning,
+Q133,Does the Career Centre offer mock interviews?,FAQ060,in_scope_paraphrase,final,
+Q134,Where can I buy a bus ticket to Skopje?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+Q135,What is the capital of France?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+Q136,Can you help me write my thesis?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q137,What are the best restaurants in Tetovo?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q138,How do I apply for a driving licence?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q139,What time does the cinema open tonight?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+Q14,How many credits do I need to graduate?,FAQ007,in_scope_direct,final,
+Q140,How do I pay my phone bill online?,OUT_OF_SCOPE,out_of_scope_near_miss,final,
+Q141,Where can I find a part-time job in Skopje outside the university?,OUT_OF_SCOPE,out_of_scope_near_miss,final,
+Q142,How do I apply for a scholarship at another university?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,
+Q143,Can I get a refund for my train ticket?,OUT_OF_SCOPE,out_of_scope_near_miss,final,
+Q144,How do I reset my Gmail password?,OUT_OF_SCOPE,out_of_scope_near_miss,final,
+Q145,What are the opening hours of the post office?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,
+Q146,Where can I borrow a laptop for a week?,OUT_OF_SCOPE,out_of_scope_near_miss,final,
+Q147,Ku mund ta gjej kalendarin akademik?,FAQ001,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q148,Si regjistrohem për lëndët?,FAQ003,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q149,Ku mund të gjej orarin e provimeve?,FAQ002,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q15,What are the graduation requirements?,FAQ007,in_scope_paraphrase,tuning,
+Q150,Si mund të kërkoj një transkript?,FAQ005|FAQ049,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q151,Si mund ta paguaj faturën online?,FAQ009,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q152,Çfarë të bëj nëse llogaria ime MySEEU është e bllokuar?,FAQ010,in_scope_albanian,albanian_stress,Albanian wording: please check
+Q153,What is the best programming language for beginners?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,added before any evaluation to enlarge the out-of-scope set
+Q154,How do I change my phone number on Instagram?,OUT_OF_SCOPE,out_of_scope_unrelated,final,added before any evaluation to enlarge the out-of-scope set
+Q155,Is there a gym on campus?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,added before any evaluation to enlarge the out-of-scope set
+Q156,Where can I buy student bus tickets?,OUT_OF_SCOPE,out_of_scope_unrelated,final,added before any evaluation to enlarge the out-of-scope set
+Q157,What time does the cafeteria close?,OUT_OF_SCOPE,out_of_scope_unrelated,final,added before any evaluation to enlarge the out-of-scope set
+Q158,How tall is Mount Everest?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,added before any evaluation to enlarge the out-of-scope set
+Q159,Who won the football match yesterday?,OUT_OF_SCOPE,out_of_scope_unrelated,final,added before any evaluation to enlarge the out-of-scope set
+Q16,What payment options exist for tuition?,FAQ008,in_scope_direct,tuning,
+Q160,How do I cook rice?,OUT_OF_SCOPE,out_of_scope_unrelated,final,added before any evaluation to enlarge the out-of-scope set
+Q161,How do I pay for a taxi to campus?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,added before any evaluation to enlarge the out-of-scope set
+Q162,How do I register for a driving test?,OUT_OF_SCOPE,out_of_scope_near_miss,final,added before any evaluation to enlarge the out-of-scope set
+Q163,What is the tuition at the University of Skopje?,OUT_OF_SCOPE,out_of_scope_near_miss,final,added before any evaluation to enlarge the out-of-scope set
+Q164,Where can I buy books for my courses?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,added before any evaluation to enlarge the out-of-scope set
+Q165,Where can I print my documents on campus?,OUT_OF_SCOPE,out_of_scope_near_miss,final,added before any evaluation to enlarge the out-of-scope set
+Q166,How do I pay for the dormitory?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,added before any evaluation to enlarge the out-of-scope set
+Q167,How do I log in to my bank account?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,added before any evaluation to enlarge the out-of-scope set
+Q168,When does the semester start at another university?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,added before any evaluation to enlarge the out-of-scope set
+Q17,Can I pay my tuition in installments?,FAQ008,in_scope_paraphrase,final,
+Q18,How can I pay an invoice online?,FAQ009,in_scope_direct,final,
+Q19,Where do I enter my card details to pay?,FAQ009,in_scope_paraphrase,final,
+Q20,My MySEEU account is locked.,FAQ010,in_scope_direct,final,
+Q21,I cannot log in to my student account.,FAQ010,in_scope_paraphrase,final,
+Q22,My password expired. What now?,FAQ010|FAQ019,in_scope_paraphrase,tuning,label reviewed: FAQ019 also answers
+Q23,What is the best pizza in town?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q24,How do I fix my bicycle?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+Q25,What food is available at the university?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,
+Q26,How can I get a scholarship for studying abroad?,FAQ035,in_scope_paraphrase,final,relabelled: Erasmus+ grant (FAQ035) now covers studying abroad
+Q27,Where is the university library located?,FAQ053,in_scope_paraphrase,tuning,relabelled: library entry FAQ053 added
+Q28,What is the weather like today?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q29,Who is the dean of the faculty?,OUT_OF_SCOPE,out_of_scope_unrelated,final,
+Q30,Can you recommend a good laptop for programming?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q31,How do I apply for a visa?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q32,Is there a student parking area?,OUT_OF_SCOPE,out_of_scope_unrelated,tuning,
+Q33,How do I pay for parking?,OUT_OF_SCOPE,out_of_scope_near_miss,tuning,
