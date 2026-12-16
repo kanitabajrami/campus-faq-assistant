@@ -201,6 +201,4 @@ student data is used.
 
 ### AI-use disclosure (summary; the full statement is in the final report)
 An AI assistant (Claude, Anthropic) helped with code, documentation and report drafting, and drafted 87 of the 302 test
-questions (ids in `docs/ai_written_question_ids.txt`), 74 of the 134 FAQ entries and the alias phrasings; the author
-checked and edited them. The retrieval methods themselves use pretrained models (MiniLM embeddings, MS MARCO cross-encoder)
-and no generative model.
+questions (ids in `docs/ai_written_question_ids.txt`).
