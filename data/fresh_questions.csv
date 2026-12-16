@@ -1,0 +1,28 @@
+query_id,query_text,expected_faq_id,query_type,collected_from,notes
+F-001,Where do I check when the next semester starts?,FAQ001,in_scope_paraphrase,"friends, anonymous",calendar
+F-002,I failed an exam. Is there another chance to take it?,FAQ074|FAQ014,in_scope_paraphrase,"friends, anonymous",make-up exam
+F-003,Do I need to sign up somewhere before taking my regular exams?,FAQ013,in_scope_paraphrase,"friends, anonymous",exam registration
+F-004,I can't access MySEEU. Who should I contact?,FAQ010|FAQ115,in_scope_paraphrase,"friends, anonymous",IT/account
+F-005,How do I know which courses I need to select for next semester?,FAQ003,in_scope_paraphrase,"friends, anonymous",[CHECK LABEL] ambiguous: registration vs course plan
+F-006,Can I change a course after I have already registered for it?,FAQ065,in_scope_paraphrase,"friends, anonymous",[CHECK LABEL] ambiguous: withdrawing/changing a course
+F-007,Where do I go if I want to ask about my scholarship?,FAQ004|FAQ020,in_scope_paraphrase,"friends, anonymous",scholarship
+F-008,My family has two students studying at SEEU. Can we get a discount?,FAQ024|FAQ091,in_scope_paraphrase,"friends, anonymous",sibling discount
+F-009,I am having difficulties paying my tuition. Is there any financial assistance available?,FAQ094|FAQ093|FAQ020,in_scope_paraphrase,"friends, anonymous",financial assistance
+F-010,Where can I get an official document showing all my grades?,FAQ005|FAQ077|FAQ049,in_scope_paraphrase,"friends, anonymous",transcript
+F-011,I need proof that I am currently studying at SEEU. Where can I get it?,FAQ079|FAQ005,in_scope_paraphrase,"friends, anonymous",certificate of enrollment
+F-012,Can I get my diploma directly after finishing all my exams?,FAQ083,in_scope_paraphrase,"friends, anonymous",diploma
+F-013,Where can I find information about studying abroad through Erasmus?,FAQ025,in_scope_paraphrase,"friends, anonymous",Erasmus
+F-014,Can I do an internship abroad instead of a study exchange?,FAQ028|FAQ040,in_scope_paraphrase,"friends, anonymous",Erasmus internship
+F-015,Does Erasmus cover travel and accommodation expenses?,FAQ035,in_scope_paraphrase,"friends, anonymous",Erasmus grant
+F-016,How do I find out which universities have an agreement with SEEU?,FAQ033,in_scope_paraphrase,"friends, anonymous",Erasmus partners
+F-017,Is there somewhere on campus where I can study quietly?,FAQ055|FAQ053,in_scope_paraphrase,"friends, anonymous",library
+F-018,Can I borrow books from the university library?,FAQ055,in_scope_paraphrase,"friends, anonymous",library
+F-019,Where can I find internship opportunities related to my studies?,FAQ057|FAQ040,in_scope_paraphrase,"friends, anonymous",career centre
+F-020,Does the university help students prepare for job interviews?,FAQ060,in_scope_paraphrase,"friends, anonymous",career centre
+F-021,Where can I apply for student accommodation?,FAQ095,in_scope_paraphrase,"friends, anonymous",dormitory
+F-022,Is there a gym or any fitness activities available for students?,FAQ099|FAQ100,in_scope_paraphrase,"friends, anonymous",sports
+F-023,Where can I find information about student clubs and how to join them?,FAQ102|FAQ103,in_scope_paraphrase,"friends, anonymous",clubs
+F-024,Is there a place to eat on campus between lectures?,FAQ105,in_scope_paraphrase,"friends, anonymous",canteen
+F-025,What should I do if I have a complaint about how something was handled by my faculty?,FAQ119|FAQ118,in_scope_paraphrase,"friends, anonymous",ombudsperson
+F-026,Where can I get help if my university email is not working?,FAQ115|FAQ017,in_scope_paraphrase,"friends, anonymous",IT/email
+F-027,I want to transfer to another study programme. Who do I need to talk to?,FAQ051,in_scope_paraphrase,"friends, anonymous",transfer

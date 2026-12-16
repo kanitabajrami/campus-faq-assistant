@@ -1,0 +1,11 @@
+﻿demo_id,question,expected,got,status,score,verdict,method
+D-01,Where do I find the academic calendar for this year?,FAQ001,FAQ001,ok,1.0,as expected,hybrid_rerank
+D-02,"My MySEEU account got blocked, what should I do?",FAQ010,FAQ010,ok,0.999,as expected,hybrid_rerank
+D-03,In which ways can I pay my tuition?,FAQ008,OUT_OF_SCOPE,no_match,0.881,NOT as expected,hybrid_rerank
+D-04,How do I ask for an official transcript?,FAQ005,OUT_OF_SCOPE,no_match,0.468,NOT as expected,hybrid_rerank
+D-05,What is the maximum duration of an Erasmus+ traineeship?,FAQ041,FAQ041,ok,1.0,as expected,hybrid_rerank
+D-06,What is the best pizza near campus?,OUT_OF_SCOPE,OUT_OF_SCOPE,no_match,0.001,as expected,hybrid_rerank
+D-07,How do I pay my phone bill online?,OUT_OF_SCOPE,OUT_OF_SCOPE,no_match,0.192,as expected,hybrid_rerank
+D-08,Ku mund ta gjej kalendarin akademik?,OUT_OF_SCOPE,OUT_OF_SCOPE,no_match,0.0,as expected,hybrid_rerank
+D-09,,INVALID,INVALID,invalid,,as expected,hybrid_rerank
+D-10,"My email is test.user@example.com, when does registration close?",FAQ011,OUT_OF_SCOPE,no_match,0.329,NOT as expected,hybrid_rerank

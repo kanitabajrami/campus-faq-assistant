@@ -1,0 +1,189 @@
+﻿suite,test_id,category,description,input,expected,actual,status,notes,date,result
+baseline,N01,Normal,Paraphrase with one shared word,Where can I check the exam timetable?,FAQ002 (overlap 1),FAQ002 (overlap 1),PASS,,2026-12-16,PASS
+baseline,N02,Normal,Paraphrase 'sign up' for 'register',How do I sign up for courses?,FAQ003 (overlap 1),FAQ003 (overlap 1),PASS,,2026-12-16,PASS
+baseline,N03,Normal,Exact copy of FAQ008 question (5 shared words),What payment options are available for tuition fees?,FAQ008 (overlap 5),FAQ008 (overlap 5),PASS,,2026-12-16,PASS
+baseline,N04,Normal,"Several shared words (many, credits, graduate)",How many credits do I need to graduate?,FAQ007 (overlap 3),FAQ007 (overlap 3),PASS,,2026-12-16,PASS
+baseline,N05,Normal,Tie FAQ008 vs FAQ009: smallest id wins,How much does tuition cost per semester and how can I pay?,FAQ008 (overlap 1),FAQ008 (overlap 1),PASS,,2026-12-16,PASS
+baseline,M01,Missing/zero data,Empty question,,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,M02,Missing/zero data,Only spaces,     ,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,M03,Missing/zero data,None instead of text,(None),OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,M04,Missing/zero data,Zero overlap (unrelated question),What is the best pizza in town?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,M05,Missing/zero data,"Only stop-words, no content word",How do I do this?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,M06,Missing/zero data,FAQ row with empty answer is dropped,"synthetic_faq_dirty.csv, row S004",S004 dropped,S004 dropped,PASS,,2026-12-16,PASS
+baseline,M07,Missing/zero data,FAQ row with empty question is dropped,"synthetic_faq_dirty.csv, row S005",S005 dropped,S005 dropped,PASS,,2026-12-16,PASS
+baseline,M08,Missing/zero data,"Only template words (find, information, students)",Where can students find information?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,D01,Duplicate data,Second row with same faq_id is dropped,"synthetic_faq_dirty.csv, 2nd S001",duplicate faq_id removed,duplicate faq_id removed,PASS,,2026-12-16,PASS
+baseline,D02,Duplicate data,Same question with other case/spacing is dropped,"synthetic_faq_dirty.csv, S003",duplicate question removed,duplicate question removed,PASS,,2026-12-16,PASS
+baseline,D03,Duplicate data,Repeated words are counted once,exam exam exam schedule schedule,FAQ002 (overlap 2),FAQ002 (overlap 2),PASS,,2026-12-16,PASS
+baseline,D04,Duplicate data,Repeated query (case/spacing) evaluated once,"3 queries, 1 repeated",2 unique queries,2 unique queries,PASS,,2026-12-16,PASS
+baseline,D05,Duplicate data,Clean rows kept after cleaning the dirty file,synthetic_faq_dirty.csv (6 rows),"2 rows kept (S001, S002)","2 rows kept (S001, S002)",PASS,,2026-12-16,PASS
+baseline,E01,Edge case,Upper case and punctuation,WHERE CAN I SEE THE EXAM SCHEDULE???,FAQ002 (overlap 2),FAQ002 (overlap 2),PASS,,2026-12-16,PASS
+baseline,E02,Edge case,Punctuation only,"?!?! ... ,,,",OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,E03,Edge case,"Typo in one word, other word still matches",Where is the exm schedule?,FAQ002 (overlap 1),FAQ002 (overlap 1),PASS,,2026-12-16,PASS
+baseline,E04,Edge case,Typo in the only content word,How do I get my transcrpit?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,E05,Edge case,Albanian question (system is English only),Ku mund ta gjej orarin e provimeve?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,E06,Edge case,Plural 'exams' does not match 'exam' (no stemming),When are the exams held?,OUT_OF_SCOPE (overlap 0),OUT_OF_SCOPE (overlap 0),PASS,,2026-12-16,PASS
+baseline,E07,Edge case,Very long input (400 words),exam schedule exam schedule exam schedul ... [400 words],FAQ002 (overlap 2),FAQ002 (overlap 2),PASS,,2026-12-16,PASS
+baseline,V01,Evaluation (in_scope_direct),Synthetic query Q01,Where can I find the academic calendar?,FAQ001,FAQ001 (overlap 2),PASS,correct,2026-12-16,PASS
+baseline,V02,Evaluation (in_scope_paraphrase),Synthetic query Q02,What are the important dates this semester?,FAQ001,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V03,Evaluation (in_scope_paraphrase),Synthetic query Q03,Where can I check the exam timetable?,FAQ002,FAQ002 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V04,Evaluation (in_scope_paraphrase),Synthetic query Q04,When are the exams held?,FAQ002,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V05,Evaluation (in_scope_paraphrase),Synthetic query Q05,How do I sign up for courses?,FAQ003,FAQ003 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V06,Evaluation (in_scope_paraphrase),Synthetic query Q06,I want to enroll in my subjects.,FAQ003,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V07,Evaluation (in_scope_paraphrase),Synthetic query Q07,Where do I find scholarship details?,FAQ004,FAQ004 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V08,Evaluation (in_scope_paraphrase),Synthetic query Q08,Are there any financial aid opportunities?,FAQ004,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V09,Evaluation (in_scope_paraphrase),Synthetic query Q09,How can I get my transcript?,FAQ005,FAQ005 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V10,Evaluation (in_scope_paraphrase),Synthetic query Q10,I need an official document showing my grades.,FAQ005,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V11,Evaluation (in_scope_paraphrase),Synthetic query Q11,Where can I get a certificate from the registry?,FAQ005,FAQ005 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V12,Evaluation (in_scope_paraphrase),Synthetic query Q12,How can I contact Student Services?,FAQ006,FAQ006 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V13,Evaluation (in_scope_paraphrase),Synthetic query Q13,Which office helps students with admission and guidance?,FAQ006,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V14,Evaluation (in_scope_direct),Synthetic query Q14,How many credits do I need to graduate?,FAQ007,FAQ007 (overlap 3),PASS,correct,2026-12-16,PASS
+baseline,V15,Evaluation (in_scope_paraphrase),Synthetic query Q15,What are the graduation requirements?,FAQ007,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V16,Evaluation (in_scope_direct),Synthetic query Q16,What payment options exist for tuition?,FAQ008,FAQ008 (overlap 3),PASS,correct,2026-12-16,PASS
+baseline,V17,Evaluation (in_scope_paraphrase),Synthetic query Q17,Can I pay my tuition in installments?,FAQ008,FAQ008 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V18,Evaluation (in_scope_direct),Synthetic query Q18,How can I pay an invoice online?,FAQ009,FAQ009 (overlap 2),PASS,correct,2026-12-16,PASS
+baseline,V19,Evaluation (in_scope_paraphrase),Synthetic query Q19,Where do I enter my card details to pay?,FAQ009,FAQ009 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V20,Evaluation (in_scope_direct),Synthetic query Q20,My MySEEU account is locked.,FAQ010,FAQ010 (overlap 3),PASS,correct,2026-12-16,PASS
+baseline,V21,Evaluation (in_scope_paraphrase),Synthetic query Q21,I cannot log in to my student account.,FAQ010,FAQ010 (overlap 1),PASS,correct,2026-12-16,PASS
+baseline,V22,Evaluation (in_scope_paraphrase),Synthetic query Q22,My password expired. What now?,FAQ010,OUT_OF_SCOPE (overlap 0),FAIL,false rejection (in-scope question rejected),2026-12-16,KNOWN_LIMITATION
+baseline,V23,Evaluation (out_of_scope_unrelated),Synthetic query Q23,What is the best pizza in town?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V24,Evaluation (out_of_scope_unrelated),Synthetic query Q24,How do I fix my bicycle?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V25,Evaluation (out_of_scope_near_miss),Synthetic query Q25,What food is available at the university?,OUT_OF_SCOPE,FAQ008 (overlap 1),FAIL,false acceptance (out-of-scope question matched an FAQ),2026-12-16,KNOWN_LIMITATION
+baseline,V26,Evaluation (out_of_scope_near_miss),Synthetic query Q26,How can I get a scholarship for studying abroad?,OUT_OF_SCOPE,FAQ004 (overlap 1),FAIL,false acceptance (out-of-scope question matched an FAQ),2026-12-16,KNOWN_LIMITATION
+baseline,V27,Evaluation (out_of_scope_unrelated),Synthetic query Q27,Where is the university library located?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V28,Evaluation (out_of_scope_unrelated),Synthetic query Q28,What is the weather like today?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V29,Evaluation (out_of_scope_unrelated),Synthetic query Q29,Who is the dean of the faculty?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V30,Evaluation (out_of_scope_unrelated),Synthetic query Q30,Can you recommend a good laptop for programming?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V31,Evaluation (out_of_scope_unrelated),Synthetic query Q31,How do I apply for a visa?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V32,Evaluation (out_of_scope_unrelated),Synthetic query Q32,Is there a student parking area?,OUT_OF_SCOPE,OUT_OF_SCOPE (overlap 0),PASS,correct,2026-12-16,PASS
+baseline,V33,Evaluation (out_of_scope_near_miss),Synthetic query Q33,How do I pay for parking?,OUT_OF_SCOPE,FAQ009 (overlap 1),FAIL,false acceptance (out-of-scope question matched an FAQ),2026-12-16,KNOWN_LIMITATION
+assistant,N01,Normal case,In-scope question answered correctly,Where can I see the exam timetable?,FAQ002,FAQ002,PASS,,2026-12-16,PASS
+assistant,N02,Normal case,In-scope question answered correctly,How do I sign up for courses?,FAQ003,FAQ003,PASS,,2026-12-16,PASS
+assistant,N03,Normal case,In-scope question answered correctly,Where do I find scholarship details?,FAQ004,FAQ004,PASS,,2026-12-16,PASS
+assistant,N04,Normal case,In-scope question answered correctly,How can I get my transcript?,FAQ005,FAQ005,PASS,,2026-12-16,PASS
+assistant,N05,Normal case,In-scope question answered correctly,How many credits do I need to graduate?,FAQ007,FAQ007,PASS,,2026-12-16,PASS
+assistant,N06,Normal case,In-scope question answered correctly,How can I pay an invoice online?,FAQ009,FAQ009,PASS,,2026-12-16,PASS
+assistant,N07,Normal case,In-scope question answered correctly,My MySEEU account is locked.,FAQ010,FAQ010,PASS,,2026-12-16,PASS
+assistant,N08,Normal case,In-scope question answered correctly,What payment options exist for tuition?,FAQ008,FAQ008,PASS,,2026-12-16,PASS
+assistant,N09,Normal case,In-scope question answered correctly,How can I contact Student Services?,FAQ006,FAQ006,PASS,,2026-12-16,PASS
+assistant,N10,Normal case,In-scope question answered correctly,Where can I find the academic calendar?,FAQ001,FAQ001,PASS,,2026-12-16,PASS
+assistant,N11,Normal case,Out-of-scope question gets the fallback,What is the best pizza in town?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,,2026-12-16,PASS
+assistant,N12,Normal case,Full workflow: answer + source URL + one log row written,How do I sign up for courses?,"answer, source and log row present","answer, source and log row present",PASS,,2026-12-16,PASS
+assistant,I01,Invalid input,Empty text,,INVALID:EMPTY,INVALID:EMPTY,PASS,,2026-12-16,PASS
+assistant,I02,Invalid input,Only spaces and a tab,   \t  ,INVALID:EMPTY,INVALID:EMPTY,PASS,,2026-12-16,PASS
+assistant,I03,Invalid input,None instead of text,None,INVALID:NOT_TEXT,INVALID:NOT_TEXT,PASS,,2026-12-16,PASS
+assistant,I04,Invalid input,A number instead of text,12345,INVALID:NOT_TEXT,INVALID:NOT_TEXT,PASS,,2026-12-16,PASS
+assistant,I05,Invalid input,Only punctuation,"?!?! ... ,,,",INVALID:NO_LETTERS,INVALID:NO_LETTERS,PASS,,2026-12-16,PASS
+assistant,I06,Invalid input,Only digits,12345 67890,INVALID:NO_LETTERS,INVALID:NO_LETTERS,PASS,,2026-12-16,PASS
+assistant,I07,Invalid input,301 characters (over the limit),aaaaaaaaaaaaaaaaaaaaaaaaaaaaaa ... [301 chars],INVALID:TOO_LONG,INVALID:TOO_LONG,PASS,,2026-12-16,PASS
+assistant,I08,Invalid input,Control characters are removed,How do I register\x00\x07 for\ncourses?\x1b,FAQ003,FAQ003,PASS,,2026-12-16,PASS
+assistant,I09,Invalid input,HTML/script text treated as plain text,<script>alert(1)</script> exam schedule,FAQ002,FAQ002,PASS,,2026-12-16,PASS
+assistant,I10,Invalid input,Exactly 300 characters is accepted (boundary),x * 300,NO_MATCH (fallback),NO_MATCH (fallback),PASS,,2026-12-16,PASS
+assistant,E01,Exceptional case,Albanian question (assistant is English only),Ku mund ta gjej orarin e provimeve?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,System is English only (out of scope).,2026-12-16,PASS
+assistant,E02,Exceptional case,Only stop-words,How do I do this?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,,2026-12-16,PASS
+assistant,E03,Exceptional case,Typo in one word,Where can I see the exm schedule?,FAQ002,FAQ002,PASS,,2026-12-16,PASS
+assistant,E04,Exceptional case,Upper case and punctuation,WHERE IS THE EXAM SCHEDULE???,FAQ002,FAQ002,PASS,,2026-12-16,PASS
+assistant,E05,Exceptional case,Near miss: shares one word (pay) with FAQ009,How do I pay for parking?,NO_MATCH (fallback),FAQ009,FAIL,Known limitation: a single shared word (pay) is enough to pass the 0.20 threshold. Threshold tuning planned for Week 4.,2026-12-16,KNOWN_LIMITATION
+assistant,E06,Exceptional case,Near miss: shares 'scholarship' with FAQ004,How can I get a scholarship for studying abroad?,NO_MATCH (fallback),FAQ004,FAIL,Known limitation: matches on 'scholarship' although the FAQ does not cover studying abroad.,2026-12-16,KNOWN_LIMITATION
+assistant,E07,Exceptional case,Paraphrase with no shared words,I need an official document showing my grades.,FAQ005,NO_MATCH (fallback),FAIL,"Known limitation: no shared words, so TF-IDF scores 0. Needs stemming, synonyms or embeddings (Week 5 experiments).",2026-12-16,KNOWN_LIMITATION
+assistant,E08,Exceptional case,Same question twice gives the same result,How do I sign up for courses? (x2),same FAQ and score,same FAQ and score,PASS,,2026-12-16,PASS
+assistant,E09,Exceptional case,Very long noisy question (290 chars) does not crash,exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please exam schedule please ,FAQ002,FAQ002,PASS,,2026-12-16,PASS
+assistant,H01,Error handling,FAQ file does not exist,faq_missing.csv,KnowledgeBaseError: FAQ file not found,KnowledgeBaseError: FAQ file not found,PASS,,2026-12-16,PASS
+assistant,H02,Error handling,FAQ file without the answer column,no_answer_col.csv,KnowledgeBaseError: FAQ file is missing required columns,KnowledgeBaseError: FAQ file is missing required columns,PASS,,2026-12-16,PASS
+assistant,H03,Error handling,FAQ file with a header but no rows,header_only.csv,KnowledgeBaseError: FAQ file has no valid FAQ entries,KnowledgeBaseError: FAQ file has no valid FAQ entries,PASS,,2026-12-16,PASS
+assistant,H04,Error handling,Threshold outside 0 to 1,threshold=1.5,ValueError: threshold must be a number between 0 and 1,ValueError: threshold must be a number between 0 and 1,PASS,,2026-12-16,PASS
+assistant,H05,Error handling,"Log file cannot be written: answer still returned, warning shown",unwritable log path,FAQ003 + log warning,FAQ003 + log warning,PASS,Logging failure must never block the answer.,2026-12-16,PASS
+assistant,H06,Error handling,"Dirty FAQ (duplicates, missing values): 2 clean rows kept and usable",synthetic_faq_dirty.csv,2 entries; FAQ S002,2 entries; FAQ S002,PASS,,2026-12-16,PASS
+protocol,N01,Normal case,Exact FAQ question (exams),Where can students find the exam schedule?,FAQ002,FAQ002,PASS,threshold 0.20,2026-12-16,PASS
+protocol,N02,Normal case,Exact FAQ question (online payment),How can students pay their invoices online?,FAQ009,FAQ009,PASS,threshold 0.20,2026-12-16,PASS
+protocol,N03,Normal case,Exact FAQ question (credits),How many ECTS credits are required to graduate?,FAQ007,FAQ007,PASS,threshold 0.20,2026-12-16,PASS
+protocol,N04,Normal case,Exact FAQ question (library hours),What are the library opening hours?,FAQ054,FAQ054,PASS,threshold 0.20,2026-12-16,PASS
+protocol,N05,Normal case,Exact FAQ question (Erasmus+ duration),How long does an Erasmus+ study exchange last?,FAQ031,FAQ031,PASS,threshold 0.20,2026-12-16,PASS
+protocol,N06,Normal case,Unrelated question gets the fallback,What is the best pizza in town?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,threshold 0.20,2026-12-16,PASS
+protocol,N07,Normal case,Exact question answered in strict mode (tuned threshold from config.json),Where can students find the exam schedule?,FAQ002,FAQ002,PASS,threshold 0.74,2026-12-16,PASS
+protocol,N08,Normal case,Answer carries source URL and verification date,library catalogue question,"FAQ056, https source, ISO date","FAQ056, https source, ISO date",PASS,,2026-12-16,PASS
+protocol,B01,Boundary case,Score exactly equal to the threshold is accepted,"score 0.5, threshold 0.5",accepted,accepted,PASS,,2026-12-16,PASS
+protocol,B02,Boundary case,Score just below the threshold is rejected,"score 0.5, threshold 0.5000001",rejected,rejected,PASS,,2026-12-16,PASS
+protocol,B03,Boundary case,"Score 0 is never accepted, even with threshold 0","score 0, threshold 0",rejected,rejected,PASS,,2026-12-16,PASS
+protocol,B04,Boundary case,300 characters accepted,300 x 'a',valid,valid,PASS,,2026-12-16,PASS
+protocol,B05,Boundary case,301 characters rejected,301 x 'a',TOO_LONG,TOO_LONG,PASS,,2026-12-16,PASS
+protocol,B06,Boundary case,Exactly 3 letters accepted,abc,valid,valid,PASS,,2026-12-16,PASS
+protocol,B07,Boundary case,2 letters plus digits rejected,ab 12,NO_LETTERS,NO_LETTERS,PASS,,2026-12-16,PASS
+protocol,B08,Boundary case,Tie: the smaller faq_id ranks first,two identical FAQ questions,F1,F1,PASS,,2026-12-16,PASS
+protocol,B09,Boundary case,Question with two acceptable answers: either one is correct,"expected FAQ004|FAQ020, predicted FAQ020",correct,correct,PASS,,2026-12-16,PASS
+protocol,B10,Boundary case,Out-of-scope question is correct only if rejected,"OUT_OF_SCOPE, score 0.4, threshold 0.5",correct,correct,PASS,,2026-12-16,PASS
+protocol,E01,Exceptional case,Albanian question in strict mode (English-only system),Ku mund ta gjej orarin e provimeve?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,strict mode,2026-12-16,PASS
+protocol,E02,Exceptional case,Empty question,,INVALID:EMPTY,INVALID:EMPTY,PASS,threshold 0.20,2026-12-16,PASS
+protocol,E03,Exceptional case,Not text,,INVALID:NOT_TEXT,INVALID:NOT_TEXT,PASS,threshold 0.20,2026-12-16,PASS
+protocol,E04,Exceptional case,HTML/script text is handled as plain text,<script>alert(1)</script> library opening hours,FAQ054,FAQ054,PASS,threshold 0.20,2026-12-16,PASS
+protocol,E05,Exceptional case,Control characters are removed,"What are the library  opening
+hours?",FAQ054,FAQ054,PASS,threshold 0.20,2026-12-16,PASS
+protocol,E06,Exceptional case,Near-miss question must not get a confident wrong answer in strict mode,How do I pay for parking?,NO_MATCH (fallback),NO_MATCH (fallback),PASS,strict mode,2026-12-16,PASS
+protocol,P01,Privacy and oversight,"E-mail, phone and ID digits are masked in the query log","question with id, e-mail and phone",no digits and no @ in logged text,no digits and no @ in logged text,PASS,,2026-12-16,PASS
+protocol,P02,Privacy and oversight,Masked text still contains the question words,same question,contains 'library opening hours',contains 'library opening hours',PASS,,2026-12-16,PASS
+protocol,P03,Privacy and oversight,Feedback is stored with masked text and the helpful flag,thumbs down with a card number,[number] and helpful=0,[number] and helpful=0,PASS,,2026-12-16,PASS
+protocol,P04,Privacy and oversight,Unwritable feedback file returns a warning and does not crash,bad path,warning text,warning text,PASS,,2026-12-16,PASS
+protocol,P05,Privacy and oversight,No-match question is flagged for staff review,pizza question,needs_review with 'no reliable match',needs_review with 'no reliable match',PASS,,2026-12-16,PASS
+protocol,P06,Privacy and oversight,Confident answer is not flagged,exact exam question,not flagged,not flagged,PASS,,2026-12-16,PASS
+protocol,P07,Privacy and oversight,Answer within 0.10 above the threshold is flagged as low confidence,score = threshold + 0.05,low-confidence answer,low-confidence answer,PASS,,2026-12-16,PASS
+protocol,P08,Privacy and oversight,Clearly confident answer is not flagged,score = threshold + 0.30,,,PASS,,2026-12-16,PASS
+protocol,P09,Privacy and oversight,Rejected question shows the closest FAQ questions as suggestions,exam timetable question (strict mode),FAQ002 suggested first,FAQ002 suggested first,PASS,,2026-12-16,PASS
+protocol,P10,Privacy and oversight,archived Week 4 config holds valid thresholds,data/archive/config_week4.json,0<tfidf<=1 and baseline in 1..4,0<tfidf<=1 and baseline in 1..4,PASS,,2026-12-16,PASS
+protocol,D01,Data integrity,FAQ file loads with no dropped rows,data/faq.csv,60 rows kept,60 rows kept,PASS,,2026-12-16,PASS
+protocol,D02,Data integrity,FAQ ids and questions are unique,data/faq.csv,0 duplicates,0 duplicates,PASS,,2026-12-16,PASS
+protocol,D03,Data integrity,Every FAQ entry has a https source and an ISO verification date,data/faq.csv,0 entries without,0 entries without,PASS,,2026-12-16,PASS
+protocol,D04,Data integrity,All expected FAQ ids in the test questions exist,data/test_questions_week4.csv,0 unknown ids,0 unknown ids,PASS,,2026-12-16,PASS
+protocol,D05,Data integrity,No duplicate test question texts,data/test_questions_week4.csv,0 duplicates,0 duplicates,PASS,,2026-12-16,PASS
+protocol,D06,Data integrity,Every FAQ entry has at least one English test question,all FAQ ids,0 entries without,0 entries without,PASS,,2026-12-16,PASS
+protocol,D07,Data integrity,Albanian questions are only in the stress split,split column,albanian only in albanian_stress,albanian only in albanian_stress,PASS,,2026-12-16,PASS
+protocol,D09,Data integrity,No question is in both the tuning and the final set,split column,0 shared,0 shared,PASS,,2026-12-16,PASS
+protocol,D10,Data integrity,Thresholds in config.json are reproduced from the tuning set alone,re-run tuning on tuning questions only,"tfidf 0.74, baseline 2","tfidf 0.74, baseline 2",PASS,,2026-12-16,PASS
+protocol,D11,Data integrity,Prototype and evaluation code give the same TF-IDF answer for every question,168 questions,168/168 agree,168/168 agree,PASS,,2026-12-16,PASS
+experiment,P01,Equivalence,"keyword retriever equals a direct shared-word count (same ids, same order)",,same,same,PASS,,2026-12-16,PASS
+experiment,P02,Equivalence,TF-IDF retriever equals a direct scikit-learn computation (ids and scores),,same,same,PASS,,2026-12-16,PASS
+experiment,P03,Aliases,alias raises its own entry's score and adds no new entry,,True/134,True/134,PASS,,2026-12-16,PASS
+experiment,P04,Aliases,number of documents = entries + aliases,,135,135,PASS,,2026-12-16,PASS
+experiment,P05,BM25,empty-word question gives all-zero scores (no crash),,0.0,0.0,PASS,,2026-12-16,PASS
+experiment,P06,Semantic,"ranking covers all entries once, best first",,134/True,134/True,PASS,,2026-12-16,PASS
+experiment,P07,Hybrid,"reranks exactly 5 entries (score > 0), rest of 10 candidates have score 0",,5/5,5/5,PASS,,2026-12-16,PASS
+experiment,P08,Hybrid,same question twice gives the same ranking (deterministic),,True,True,PASS,,2026-12-16,PASS
+experiment,P09,Hybrid,"cross-encoder receives (question, FAQ question + FAQ answer) pairs",,True,True,PASS,,2026-12-16,PASS
+experiment,P10,Pipeline,ranking step writes all 5 ranking files and the model log,,True,True,PASS,,2026-12-16,PASS
+experiment,P11,Model log,"model log records stub flag, 134 entries and 'no prompt'",,True/134/True,True/134/True,PASS,,2026-12-16,PASS
+experiment,P12,Guard,final run is refused before the rules are locked,,refused,refused,PASS,,2026-12-16,PASS
+experiment,P13,Guard,lock without --far is refused,,refused,refused,PASS,,2026-12-16,PASS
+experiment,P14,Tuning,tuning step runs and uses the tuning split only,,True/True,True/True,PASS,,2026-12-16,PASS
+experiment,P15,Guard,lock writes lock.json,,True,True,PASS,,2026-12-16,PASS
+experiment,P16,Guard,a second lock is refused,,refused,refused,PASS,,2026-12-16,PASS
+experiment,P17,Final run,"final run writes summary, per-question, by-type, McNemar and table",,True,True,PASS,,2026-12-16,PASS
+experiment,P18,Guard,second final run is refused,,refused,refused,PASS,,2026-12-16,PASS
+experiment,P19,Metrics,reported recall equals an independent recount from the per-question file,,0.8000,0.8000,PASS,"first version expected 1.0; wrong expectation (threshold tuned on 15 stand-in questions needs 2 shared words), not a code defect",2026-12-16,PASS
+experiment,P20,Metrics,unrelated questions are all rejected by TF-IDF (correct rejection),,1.0,1.0,PASS,,2026-12-16,PASS
+experiment,P21,Validator,"unknown id, wrong label for type and duplicate id are all reported as errors",,3,3,PASS,,2026-12-16,PASS
+final,T-F01,Final data,"FAQ loads with no dropped rows, unique ids",,"134 rows kept, 0 issues, 134 unique ids","134 rows kept, 0 issues, 134 unique ids",PASS,,2026-12-16,PASS
+final,T-F02,Final data,Every FAQ entry has an https source and an ISO date,,0 entries without,0 entries without,PASS,,2026-12-16,PASS
+final,T-F03,Final data,"Test questions: 302, split 152/150, ids unique, expected ids exist, counts match the manifest",,302; 152/150; 0 duplicate ids; 0 unknown ids; manifest ok,302; 152/150; 0 duplicate ids; 0 unknown ids; manifest ok,PASS,,2026-12-16,PASS
+final,T-F04,Final data,config.json thresholds equal the locked Week 5 thresholds (no re-tuning after the lock),,all 5 equal,all 5 equal,PASS,,2026-12-16,PASS
+final,T-F05,Final data,faq_extra.csv ids are disjoint from the evaluated FAQ (extras are never measured),,0 shared,0 shared,PASS,,2026-12-16,PASS
+final,T-F10,Prototype V3,V3 assistant answers an exact FAQ question (stand-in models),,ok FAQ001 hybrid_rerank,ok FAQ001 hybrid_rerank,PASS,,2026-12-16,PASS
+final,T-F11,Prototype V3,Empty input is rejected before retrieval,,"invalid, ai None","invalid, ai None",PASS,,2026-12-16,PASS
+final,T-F12,Prototype V3,Over-long input is rejected,,invalid,invalid,PASS,,2026-12-16,PASS
+final,T-F13,Prototype V3,"Accept rule 'threshold' with second model top-1 FAQ002 (V3 top-1 FAQ001, 0.9)",,ok,ok,PASS,,2026-12-16,PASS
+final,T-F14,Prototype V3,"Accept rule 'agree' with second model top-1 FAQ002 (V3 top-1 FAQ001, 0.9)",,no_match,no_match,PASS,,2026-12-16,PASS
+final,T-F15,Prototype V3,"Accept rule 'agree' with second model top-1 FAQ001 (V3 top-1 FAQ001, 0.9)",,ok,ok,PASS,,2026-12-16,PASS
+final,T-F16,Prototype V3,Rule 'agree': agreement alone is not enough when V3 score is below the floor,,no_match,no_match,PASS,,2026-12-16,PASS
+final,T-F17,Prototype V3,"Rejected question: 'did you mean' lists V2 top-1 first, then V3 top 5, no duplicates, max 6",,"FAQ050,FAQ001,FAQ002,FAQ003,FAQ004,FAQ005","FAQ050,FAQ001,FAQ002,FAQ003,FAQ004,FAQ005",PASS,,2026-12-16,PASS
+final,T-F18,Prototype V3,Each suggestion carries its answer and source URL,,6 with answer and https source,6 with answer and https source,PASS,,2026-12-16,PASS
+final,T-F19,Prototype V3,Duplicate between V2 top-1 and V3 top 5 is listed once,,"FAQ001,FAQ002","FAQ001,FAQ002",PASS,,2026-12-16,PASS
+final,T-F20,Contact message,Low score: message names the closest topic and its official source URL,,topic and url present,topic and url present,PASS,,2026-12-16,PASS
+final,T-F21,Contact message,Message invents no phone number or e-mail address,,none,none,PASS,,2026-12-16,PASS
+final,T-F22,Contact message,No usable candidate (score 0) gives the generic fallback,,"Sorry, I could not find a reliable answer. Please check the official SEEU website or contact the relevant university office.","Sorry, I could not find a reliable answer. Please check the official SEEU website or contact the relevant university office.",PASS,,2026-12-16,PASS
+final,T-F23,Contact message,Low-score answer is flagged for staff review,,no reliable match (possible missing FAQ entry),no reliable match (possible missing FAQ entry),PASS,,2026-12-16,PASS
+final,T-F30,Fallback,Models missing: assistant falls back to TF-IDF and states it,,"tfidf, note shown, answer still given","tfidf, note shown, answer still given",PASS,,2026-12-16,PASS
+final,T-F31,Fallback,"Fallback uses the locked TF-IDF threshold, not the V3 rule",,"threshold 0.68, rule threshold","threshold 0.68, rule threshold",PASS,,2026-12-16,PASS
+final,T-F32,Config,Unknown method name is rejected,,ValueError,ValueError,PASS,,2026-12-16,PASS
+final,T-F33,Config,Out-of-range threshold is rejected,,ValueError,ValueError,PASS,,2026-12-16,PASS
+final,T-F34,Config,'agree' rule on a non-V3 method is rejected,,ValueError,ValueError,PASS,,2026-12-16,PASS
+final,T-F40,Privacy,Log masks the e-mail address,,no raw e-mail in log,no raw e-mail in log,PASS,,2026-12-16,PASS
+final,T-F41,Privacy,Log records the method used,,method column present,method column present,PASS,,2026-12-16,PASS
+final,T-F50,Reproducibility,Week 5 final results re-computed from stored rankings are byte-identical,,exit 0,exit 0,PASS,RESULT: all committed results reproduced exactly,2026-12-16,PASS

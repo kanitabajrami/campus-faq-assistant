@@ -1,0 +1,5 @@
+﻿rule,params,tuning_accuracy,tuning_recall,tuning_far,tuning_near_miss_accepted,meets_adoption_criteria,final_accuracy_INFO_ONLY,final_recall_INFO_ONLY,final_far_INFO_ONLY,final_near_miss_accepted_INFO_ONLY
+A_baseline,"{""t"": 0.805}",0.7632,0.6952,0.0851,4/25,n/a (reference),0.7667,0.7087,0.1064,4/25
+B_agree,"{""t"": 0.5}",0.7763,0.7048,0.0638,3/25,True,0.7733,0.6893,0.0426,2/25
+C_v2floor,"{""t"": 0.5, ""s"": 0.58}",0.7895,0.7333,0.0851,4/25,False,0.7533,0.6893,0.1064,4/25
+D_margin,"{""t"": 0.805, ""m"": 0.0}",0.7632,0.6952,0.0851,4/25,False,0.7667,0.7087,0.1064,4/25

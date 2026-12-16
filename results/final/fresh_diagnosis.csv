@@ -1,0 +1,28 @@
+﻿id,question,expected,v3_top,v3_score,v2_top,rank_of_right_entry,right_score,in_did_you_mean,why
+F-001,Where do I check when the next semester starts?,FAQ001,FAQ133,0.005,FAQ001,2,0.003,True,right entry is only #2 in V3 ranking
+F-002,I failed an exam. Is there another chance to take it?,FAQ074|FAQ014,FAQ027,0.0,FAQ027,8,0.0,False,right entry ranked #8 (not reranked)
+F-003,Do I need to sign up somewhere before taking my regular exams?,FAQ013,FAQ013,0.899,FAQ013,1,0.899,True,SHOWN
+F-004,I can't access MySEEU. Who should I contact?,FAQ010|FAQ115,FAQ010,0.943,FAQ117,1,0.943,True,"right entry, but V2 disagrees"
+F-005,How do I know which courses I need to select for next semester?,FAQ003,FAQ003,0.015,FAQ003,1,0.015,True,score below 0.805
+F-006,Can I change a course after I have already registered for it?,FAQ065,FAQ011,0.717,FAQ130,2,0.044,True,right entry is only #2 in V3 ranking
+F-007,Where do I go if I want to ask about my scholarship?,FAQ004|FAQ020,FAQ022,0.346,FAQ004,2,0.004,True,right entry is only #2 in V3 ranking
+F-008,My family has two students studying at SEEU. Can we get a discount?,FAQ024|FAQ091,FAQ024,0.999,FAQ024,1,0.999,True,SHOWN
+F-009,I am having difficulties paying my tuition. Is there any financial ass,FAQ094|FAQ093|FAQ020,FAQ008,0.019,FAQ008,4,0.0,True,right entry is only #4 in V3 ranking
+F-010,Where can I get an official document showing all my grades?,FAQ005|FAQ077|FAQ049,FAQ070,0.661,FAQ070,5,0.0,True,right entry is only #5 in V3 ranking
+F-011,I need proof that I am currently studying at SEEU. Where can I get it?,FAQ079|FAQ005,FAQ127,0.211,FAQ127,none,,False,right entry not in the 10 candidates
+F-012,Can I get my diploma directly after finishing all my exams?,FAQ083,FAQ083,0.084,FAQ083,1,0.084,True,score below 0.805
+F-013,Where can I find information about studying abroad through Erasmus?,FAQ025,FAQ040,0.773,FAQ033,4,0.047,True,right entry is only #4 in V3 ranking
+F-014,Can I do an internship abroad instead of a study exchange?,FAQ028|FAQ040,FAQ042,0.89,FAQ042,4,0.001,True,right entry is only #4 in V3 ranking
+F-015,Does Erasmus cover travel and accommodation expenses?,FAQ035,FAQ036,0.195,FAQ036,9,0.0,False,right entry ranked #9 (not reranked)
+F-016,How do I find out which universities have an agreement with SEEU?,FAQ033,FAQ127,0.535,FAQ018,none,,False,right entry not in the 10 candidates
+F-017,Is there somewhere on campus where I can study quietly?,FAQ055|FAQ053,FAQ105,0.001,FAQ105,none,,False,right entry not in the 10 candidates
+F-018,Can I borrow books from the university library?,FAQ055,FAQ053,0.013,FAQ053,2,0.013,True,right entry is only #2 in V3 ranking
+F-019,Where can I find internship opportunities related to my studies?,FAQ057|FAQ040,FAQ040,0.866,FAQ040,1,0.866,True,SHOWN
+F-020,Does the university help students prepare for job interviews?,FAQ060,FAQ060,0.998,FAQ060,1,0.998,True,SHOWN
+F-021,Where can I apply for student accommodation?,FAQ095,FAQ095,0.965,FAQ040,1,0.965,True,"right entry, but V2 disagrees"
+F-022,Is there a gym or any fitness activities available for students?,FAQ099|FAQ100,FAQ100,0.008,FAQ100,1,0.008,True,score below 0.805
+F-023,Where can I find information about student clubs and how to join them?,FAQ102|FAQ103,FAQ103,0.974,FAQ103,1,0.974,True,SHOWN
+F-024,Is there a place to eat on campus between lectures?,FAQ105,FAQ105,0.367,FAQ105,1,0.367,True,score below 0.805
+F-025,What should I do if I have a complaint about how something was handled,FAQ119|FAQ118,FAQ119,0.389,FAQ119,1,0.389,True,score below 0.805
+F-026,Where can I get help if my university email is not working?,FAQ115|FAQ017,FAQ115,0.776,FAQ115,1,0.776,True,score below 0.805
+F-027,I want to transfer to another study programme. Who do I need to talk t,FAQ051,FAQ051,0.98,FAQ051,1,0.98,True,SHOWN

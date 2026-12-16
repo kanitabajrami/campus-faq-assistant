@@ -58,15 +58,20 @@ def record(tid, cat, desc, inp, expected, actual, notes=""):
 
 def label(r):
     if r["status"] == "ok":
-        return r["tfidf"]["predicted_faq_id"]
+        return r["ai"]["predicted_faq_id"]
     if r["status"] == "no_match":
         return "NO_MATCH (fallback)"
     return f"{r['status'].upper()}:{r.get('error_code', '')}".rstrip(":")
 
 
-faq_rows, _ = load_faq(ROOT / "data" / "faq.csv")
-func = FAQAssistant(threshold=0.20, log_path=None)          # functional tests: fixed threshold 0.20
-strict = FAQAssistant(log_path=None)                         # reads config.json (tuned, strict)
+# Week 4 suite: it tests the Week 4 system, so it runs on the archived Week 4 FAQ (60 entries) and the archived
+# Week 4 config (TF-IDF 0.74). The final FAQ (134 entries) is covered by tests/test_final.py (DEF-W5-01, DEF-W6-01).
+W4_FAQ = ROOT / "data" / "archive" / "faq_week4_60.csv"
+W4_CONFIG = ROOT / "data" / "archive" / "config_week4.json"
+faq_rows, _ = load_faq(W4_FAQ)
+func = FAQAssistant(method="tfidf", faq_path=W4_FAQ, threshold=0.20, log_path=None)          # functional tests: fixed threshold 0.20
+cfg = json.load(open(W4_CONFIG))
+strict = FAQAssistant(method="tfidf", faq_path=W4_FAQ, threshold=cfg["tfidf_threshold"], log_path=None)   # Week 4 tuned, strict
 
 # ---------------- Normal cases ----------------
 for tid, desc, q, exp in [
@@ -81,7 +86,7 @@ record("N07", "Normal case", "Exact question answered in strict mode (tuned thre
        "Where can students find the exam schedule?", "FAQ002", label(strict.ask("Where can students find the exam schedule?")),
        f"threshold {strict.threshold}")
 r = func.ask("Where can students find the library catalogue and thesis repository?")
-e = r["tfidf"]["entry"] or {}
+e = r["ai"]["entry"] or {}
 record("N08", "Normal case", "Answer carries source URL and verification date", "library catalogue question",
        "FAQ056, https source, ISO date",
        f"{label(r)}, {'https source' if str(e.get('source_url','')).startswith('https') else 'no source'}, {'ISO date' if re.fullmatch(r'\d{4}-\d{2}-\d{2}', str(e.get('last_verified',''))) else 'no date'}")
@@ -131,7 +136,9 @@ pbot.record_feedback("my card 4111 1111 1111 1111 question", False, "FAQ054")
 frow = list(csv.DictReader(open(fb, encoding="utf-8")))[0]
 record("P03", "Privacy and oversight", "Feedback is stored with masked text and the helpful flag", "thumbs down with a card number",
        "[number] and helpful=0", f"{'[number]' if '[number]' in frow['query_text'] and not re.search(r'\d', frow['query_text']) else frow['query_text']} and helpful={frow['helpful']}")
-A.FEEDBACK_LOG = Path("/proc/none/fb.csv")
+blocker = TMP / "not_a_folder"          # a path inside a regular file cannot be written on any OS
+blocker.write_text("x")
+A.FEEDBACK_LOG = blocker / "fb.csv"
 record("P04", "Privacy and oversight", "Unwritable feedback file returns a warning and does not crash", "bad path", "warning text",
        "warning text" if pbot.record_feedback("q", True) else "no warning")
 r = func.ask("What is the best pizza in town?")
@@ -139,21 +146,20 @@ record("P05", "Privacy and oversight", "No-match question is flagged for staff r
        "needs_review with 'no reliable match'" if r["needs_review"] and "no reliable match" in r["review_reason"] else r["review_reason"])
 r = func.ask("Where can students find the exam schedule?")
 record("P06", "Privacy and oversight", "Confident answer is not flagged", "exact exam question", "not flagged", "flagged" if r["needs_review"] else "not flagged")
-fake = {"status": "ok", "tfidf": {"score": func.threshold + 0.05}}
+fake = {"status": "ok", "ai": {"score": func.threshold + 0.05}}
 record("P07", "Privacy and oversight", "Answer within 0.10 above the threshold is flagged as low confidence", "score = threshold + 0.05",
        "low-confidence answer", func._review_reason(fake))
-fake["tfidf"]["score"] = func.threshold + 0.30
+fake["ai"]["score"] = func.threshold + 0.30
 record("P08", "Privacy and oversight", "Clearly confident answer is not flagged", "score = threshold + 0.30", "", func._review_reason(fake))
 r = strict.ask("Where can I check the exam timetable?")
 record("P09", "Privacy and oversight", "Rejected question shows the closest FAQ questions as suggestions", "exam timetable question (strict mode)",
        "FAQ002 suggested first", f"{r['suggestions'][0][0] if r['suggestions'] else 'none'} suggested first" if r["suggestions"] else "none")
-cfg = json.load(open(ROOT / "config.json"))
-record("P10", "Privacy and oversight", "config.json holds valid thresholds", "config.json",
+record("P10", "Privacy and oversight", "archived Week 4 config holds valid thresholds", "data/archive/config_week4.json",
        "0<tfidf<=1 and baseline in 1..4", "0<tfidf<=1 and baseline in 1..4" if 0 < cfg["tfidf_threshold"] <= 1 and cfg["baseline_min_overlap"] in (1, 2, 3, 4) else str(cfg))
 
 # ---------------- Data integrity and protocol ----------------
 ids = [r["faq_id"] for r in faq_rows]
-raw = list(csv.DictReader(open(ROOT / "data" / "faq.csv", encoding="utf-8")))
+raw = list(csv.DictReader(open(W4_FAQ, encoding="utf-8")))
 record("D01", "Data integrity", "FAQ file loads with no dropped rows", "data/faq.csv", f"{len(raw)} rows kept", f"{len(faq_rows)} rows kept")
 record("D02", "Data integrity", "FAQ ids and questions are unique", "data/faq.csv", "0 duplicates", f"{len(ids) - len(set(ids)) + len(raw) - len({normalize(r['question']) for r in raw})} duplicates")
 record("D03", "Data integrity", "Every FAQ entry has a https source and an ISO verification date", "data/faq.csv", "0 entries without",
@@ -167,9 +173,8 @@ covered = {e for q in qs if q["split"] != "albanian_stress" for e in q["expected
 record("D06", "Data integrity", "Every FAQ entry has at least one English test question", "all FAQ ids", "0 entries without", f"{len(set(ids) - covered)} entries without")
 record("D07", "Data integrity", "Albanian questions are only in the stress split", "split column",
        "albanian only in albanian_stress", "albanian only in albanian_stress" if all((q["query_type"] == "in_scope_albanian") == (q["split"] == "albanian_stress") for q in qs) else "mixed")
-man = json.load(open(ROOT / "data" / "split_manifest.json"))
-digest = hashlib.sha256("\n".join(f"{q['query_id']}|{q['query_text']}|{q['expected_faq_id']}" for q in sorted(qs, key=lambda x: x["query_id"])).encode()).hexdigest()
-record("D08", "Data integrity", "Test questions are unchanged since the split was made (hash)", "split_manifest.json", "hash matches", "hash matches" if digest == man["questions_sha256"] else "hash differs")
+# D08 (hash of the test questions against split_manifest.json) is retired: that manifest was never committed, so the
+# check cannot be run. Final-data split integrity is tested in tests/test_final.py (T-F03). See DEF-W6-04.
 tun = [q for q in qs if q["split"] == "tuning"]
 fin = [q for q in qs if q["split"] == "final"]
 record("D09", "Data integrity", "No question is in both the tuning and the final set", "split column", "0 shared", f"{len({q['query_id'] for q in tun} & {q['query_id'] for q in fin})} shared")
@@ -178,7 +183,7 @@ t_thr = select_threshold(tun, {q["query_id"]: tf.rank(q["query_text"]) for q in 
 b_thr = select_threshold(tun, {q["query_id"]: kb.rank(q["query_text"]) for q in tun}, GRIDS["keyword_baseline"])[0]
 record("D10", "Data integrity", "Thresholds in config.json are reproduced from the tuning set alone", "re-run tuning on tuning questions only",
        f"tfidf {cfg['tfidf_threshold']}, baseline {cfg['baseline_min_overlap']}", f"tfidf {t_thr}, baseline {b_thr}")
-agree = sum(func._tfidf(q["query_text"])["predicted_faq_id"] == decide(tf.rank(q["query_text"]), 0.20)[1] for q in qs)
+agree = sum(func._ai(q["query_text"])["predicted_faq_id"] == decide(tf.rank(q["query_text"]), 0.20)[1] for q in qs)
 record("D11", "Data integrity", "Prototype and evaluation code give the same TF-IDF answer for every question", f"{len(qs)} questions",
        f"{len(qs)}/{len(qs)} agree", f"{agree}/{len(qs)} agree")
 

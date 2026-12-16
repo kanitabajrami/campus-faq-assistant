@@ -36,7 +36,7 @@ def main():
         if not b.exists():
             print(f"  not committed: {name}")
             continue
-        same = a.exists() and a.read_bytes() == b.read_bytes()
+        same = a.exists() and a.read_bytes().replace(b"\r\n", b"\n") == b.read_bytes().replace(b"\r\n", b"\n")   # Windows checkouts may use CRLF
         ok &= same
         print(f"  {'identical' if same else 'DIFFERENT'}: {name}")
     print("RESULT:", "all committed results reproduced exactly" if ok else "differences found")

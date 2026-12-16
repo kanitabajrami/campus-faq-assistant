@@ -25,15 +25,23 @@ python -m venv .venv
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 
-python scripts/build_db.py    # optional: creates the SQLite data model (db/campus_faq.db); the app itself reads data/faq.csv
-streamlit run app.py                             # 2. start the web page (opens in the browser)
-python scripts/ask.py "How do I sign up for courses?"   # or ask from the command line
-python tests/run_all_tests.py                    # 3. run every test suite (see section 6)
+python tests/run_all_tests.py                    # run every test suite (section 6); needs no neural models
+python scripts/ask.py "How do I sign up for courses?"   # ask from the command line
+streamlit run app.py                             # start the web page (opens in the browser)
+python scripts/build_db.py                       # optional: creates the SQLite data model (db/campus_faq.db)
 ```
 
-The neural methods (V2 embeddings, V3 cross-encoder) need `pip install -r requirements-models.txt` (PyTorch, a large
-download). They are **not** needed for the app, the tests or for re-computing the experiment results
-(section 5). They were run once in Google Colab (`notebooks/run_models_colab.ipynb`).
+Without the neural models installed, the assistant **falls back to TF-IDF and says so** (a note in the app and in the
+command-line output). For the real final prototype (V3):
+
+```powershell
+pip install -r requirements-models.txt          # PyTorch + sentence-transformers; first run downloads about 100 MB
+python scripts/verify_models.py                 # checks that the prototype reproduces the stored Colab V3 results
+python scripts/run_demo.py                      # runs the 10 demonstration questions (data/demo_questions.csv)
+```
+
+The neural methods (V2 embeddings, V3 cross-encoder) are **not** needed for the tests or for re-computing the experiment
+results (section 5). They were run once in Google Colab (`notebooks/run_models_colab.ipynb`).
 
 ---
 
@@ -51,8 +59,14 @@ question ──> validate input ──> retrieve ──> accept rule ──> ans
   and above zero. Otherwise fall back. Thresholds are chosen on the *tuning* half of the test questions only.
 * **Human oversight:** low-confidence answers and "no match" questions are flagged for staff review; the student can
   rate an answer (thumbs up/down).
-* **Prototype today:** `app.py` / `assistant.py` run **TF-IDF (AI) next to the keyword baseline (no AI)**.
-  The neural methods are evaluated in the experiment but are **not yet wired into the app** (see known issues).
+* **Prototype (Week 6):** `app.py` / `assistant.py` run the method in `config.json` (**V3 hybrid** by default) next to the
+  keyword baseline (no AI), with the five locked thresholds from the Week 5 experiment. If the neural models cannot be
+  loaded, it runs TF-IDF and shows a visible note. A low score gives a **"contact this office" message** that names the
+  closest topic and its official source link; it never invents contact details. Below that it shows a **"Did you mean"** list of up to 6 FAQ entries (the second model's favourite plus the re-ranked top 5), each openable with its answer and source, so a student can reach the right entry even when the system is not confident enough to answer by itself.
+* **Accept rule:** `config.json` has `"acceptance_rule"`: `"threshold"` = the locked Week 5 rule (V3 score >= 0.805, confirmed
+  on the final half); `"agree"` = **tentative**: V2 and V3 must pick the same entry and V3 >= 0.5. It was chosen on the tuning
+  half only to reduce near-miss acceptances (`results/week6/`). Its evidence is 1 to 2 questions and it is **not confirmed**
+  on questions written by other people. Set it to `"threshold"` to use only the confirmed rule.
 
 ### The five methods (all share the interface `rank(question) -> [(faq_id, score), ...]`)
 
@@ -98,12 +112,12 @@ python scripts/reproduce_experiment.py          # main result;  "alias" as argum
 
 ```
 app.py                      Streamlit page (streamlit run app.py)
-config.json                 thresholds read by the prototype (see known issues)
+config.json                 method, accept rule and the five locked thresholds read by the prototype
 requirements.txt            core dependencies;  requirements-models.txt = + sentence-transformers
 src/campus_faq/
     baseline.py             non-AI keyword baseline, FAQ loading and cleaning, stop-words
-    assistant.py            prototype core: validation, retrieval, fallback, PII masking, logging, review flag
-    retrieval/              the five methods (one file each) + stand-in encoders for tests
+    assistant.py            prototype core: validation, method choice + fallback, accept rules, contact message, PII masking, logging, review flag
+    retrieval/              the five methods (one file each), factory.py (build one by name), stand-in encoders for tests
     evaluation/
         metrics.py          accept rule, outcome per question, KPIs, Wilson interval, error categories
         validate.py         checks the question file (ids, labels, duplicates, quotas)
@@ -111,17 +125,24 @@ src/campus_faq/
         rank.py             step A: rank every question with every method (needs the models)
         experiment.py       step B: tune -> lock -> final (refuses to skip the lock or to run the final twice)
 scripts/                    command-line entry points for the modules above, plus build_db.py,
-                            reproduce_experiment.py, make_charts.py, make_test_log_xlsx.py
+                            reproduce_experiment.py, make_charts.py, make_test_log_xlsx.py;
+                            Week 6: verify_models.py, run_demo.py, score_fresh_questions.py,
+                            explore_near_miss_rules.py, make_final_kpis.py
 data/
     faq.csv                 134 FAQ entries (question, answer, category, source URL, date verified)
     faq_aliases.csv         79 alternative phrasings of 30 entries (second experiment condition)
     test_questions_week5.csv  302 labelled test questions with the tuning/final split
     split_manifest_week5.json seed and counts of the split
+    demo_questions.csv      10 demonstration questions with the correct answer (not part of any KPI)
+    fresh_questions_template.csv  template for the 20-30 questions from other students (not collected yet)
+    faq_extra.csv           empty template for FAQ entries added after the evaluation (never measured)
     synthetic_*.csv         small synthetic sets used by the early baseline tests
     archive/                frozen inputs of earlier weeks (Week 4: 60-entry FAQ and 168 test questions)
 db/schema.sql               database schema (the .db file itself is generated)
 results/week4/              Week 4 results (frozen);  results/week5/plain|alias/  Week 5 results, rankings, model logs
-logs/                       submitted weekly test logs (Week 2-5) and the defect log; logs/last_run/ is generated
+results/week6/              near-miss rule exploration (tuning-half selection)
+results/final/              final KPI table with provenance (make_final_kpis.py); real-model checks appear here once run
+logs/                       submitted weekly test logs (Week 2-5), Final_Test_Log/Summary, Defect_Log; logs/last_run/ is generated
 docs/                       experiment protocol, question change record, list of AI-written question ids
 evidence/                   screenshots and charts used in the reports
 notebooks/run_models_colab.ipynb   the only notebook: runs the real models in Colab (stored without outputs)
@@ -165,10 +186,14 @@ git checkout main               # back to the current version
 python tests/run_all_tests.py
 ```
 
-Individual suites: `tests/test_baseline.py` (non-AI baseline, data cleaning), `tests/test_assistant.py` (prototype:
-validation, errors, logging), `tests/test_protocol.py` (boundary cases, privacy, data integrity),
-`tests/test_experiment.py` (experiment pipeline and its guards, using stand-in models: it tests the **code**, not the AI quality).
-Test logs are written to `logs/last_run/` so that re-running never overwrites the submitted weekly logs.
+Individual suites: `tests/test_baseline.py` (Week 2: non-AI baseline, data cleaning), `tests/test_assistant.py` (Week 3:
+validation, errors, logging), `tests/test_protocol.py` (Week 4: boundaries, privacy, data integrity),
+`tests/test_experiment.py` (Week 5: experiment pipeline and guards) and `tests/test_final.py` (Week 6: final data, V3 prototype
+wiring, contact message, fallback, logging, reproducibility). Several suites use stand-in models: they test the **code**, not
+the AI quality. The Week 2 to 4 suites run on the small FAQs they were written for (fixtures / archived data).
+`tests/known_limitations.csv` lists failures that are documented limitations of a method (14 in total), so the runner separates
+**pass / known limitation / defect**. Test logs go to `logs/last_run/`; the final run is saved as `logs/Final_Test_Log.csv`
+and `logs/Final_Test_Summary.csv` (before and after corrections); defects are in `logs/Defect_Log.csv`.
 
 ---
 
@@ -177,15 +202,18 @@ Test logs are written to `logs/last_run/` so that re-running never overwrites th
 | Item | Status | Evidence / note |
 |---|---|---|
 | Five methods implemented and compared | done, verified | `results/week5/plain/`, byte-identical re-computation by `scripts/reproduce_experiment.py` |
-| Real models actually run (not stand-ins) | done | `results/week5/plain/model_log.json` (`stub_models: false`, Colab GPU) |
-| Experiment pipeline code | done, tested | `tests/test_experiment.py` (21 of 21 pass) |
-| Prototype uses V2 or V3 | **not done** | `app.py` still runs TF-IDF next to the keyword baseline |
-| `config.json` thresholds | **stale** | still the Week 4 values (60-entry FAQ); the Week 5 locked values are in `results/week5/plain/lock.json` |
-| Older test suites (baseline, assistant, protocol) on the final 134-entry data | **partly failing** | they were written for the smaller FAQs of earlier weeks and rely on `config.json`; `test_protocol.py` stops at D08 because `data/split_manifest.json` (Week 4) is not in the repository. Being corrected and re-tested; see `logs/Defect_Log.csv` (DEF-W6-01) |
-| Test questions written by other people | **not done** | all 302 questions were written by the author and an AI assistant (87 of 302); a second set from other students is planned |
+| Real models actually run (not stand-ins) in the experiment | done | `results/week5/plain/model_log.json` (`stub_models: false`, Colab GPU) |
+| Prototype uses V3 (config, fallback, contact message, accept rules) | done, **verified with the real models** | wiring: `tests/test_final.py` (stand-in models). Real V3: `scripts/verify_models.py`, run 2026-12-16 on the author's Windows PC (CPU, Python 3.14.3, sentence-transformers 6.3.0): 150 of 150 accept decisions and top-1 entries identical to the stored Colab run, max score difference 0.0005 (`results/final/prototype_check.json`) |
+| `config.json` thresholds | fixed (DEF-W6-06) | all five equal the locked values in `results/week5/plain/lock.json` (test T-F04) |
+| Older test suites on the final data | fixed (DEF-W6-01) | `logs/Final_Test_Summary.csv`; 14 known limitations, 0 unclassified defects |
+| Value decision of the experiment | **mixed** | V2 gains 41.8 in-scope points over keyword (McNemar p < 0.001) but its false acceptance (19.1%) is above the 10% cap; V3 (10.6%) is also slightly above it. V3 vs V2 is not significantly different (p = 0.52) |
+| Near-miss reduction (rule 'agree') | tentative, **unconfirmed** | tuning half: 3 vs 4 near-miss acceptances of 25; final half (info only): 2 vs 4 |
+| Test questions written by other people | **not done yet** | `data/fresh_questions.csv` does not exist; instructions in `docs/fresh_questions_instructions.md`, scoring in `scripts/score_fresh_questions.py` |
 | FAQ content against the live SEEU website | **partly verified** | entries FAQ003, FAQ011 and FAQ012 (registration process) have not been checked against SEEU's actual procedure |
+| Extra FAQ entries (`data/faq_extra.csv`) | empty template | any entry added there is not part of the evaluated FAQ and counts in no KPI |
 | SQLite database in the runtime path | not used | `db/schema.sql` and `scripts/build_db.py` are a data-model deliverable only; the prototype reads `data/faq.csv` |
-| Live deployment, user study, Albanian-language support | not done / out of scope | the assistant is English only |
+| Live deployment, user study, Albanian-language support | not done / out of scope | the assistant is English only; the app has not been used by real students |
+| Defects | 0 open | 11 logged, all fixed and retested (`logs/Defect_Log.csv`) |
 
 ### Limitations of the experiment
 * Small samples: 47 out-of-scope questions per half, so one question moves a false-acceptance rate by 2.1 points.
@@ -202,5 +230,5 @@ student data is used.
 ### AI-use disclosure (summary; the full statement is in the final report)
 An AI assistant (Claude, Anthropic) helped with code, documentation and report drafting, and drafted 87 of the 302 test
 questions (ids in `docs/ai_written_question_ids.txt`), 74 of the 134 FAQ entries and the alias phrasings; the author
-checked and edited them. The retrieval methods themselves use pretrained models (MiniLM embeddings, MS MARCO cross-encoder)
-and no generative model.
+checked and edited them. The retrieval methods themselves use pretrained models (MiniLM embeddings, MS MARCO cross-encoder),
+used unchanged (no training or fine-tuning), and no generative model.

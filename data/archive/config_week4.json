@@ -1,0 +1,6 @@
+{
+  "tfidf_threshold": 0.74,
+  "baseline_min_overlap": 2,
+  "selection_rule": "max overall accuracy on the tuning set with false acceptance <= 10%",
+  "tuned_on": "tuning split only"
+}

@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-12-16T14:48:52+00:00",
+  "stub_models": false,
+  "python": "3.14.3",
+  "questions": 150,
+  "identical_accept_decisions": 150,
+  "identical_top1": 150,
+  "max_abs_score_difference_top1": 0.0005,
+  "overall_accuracy_threshold_rule": 0.767,
+  "overall_accuracy_agree_rule": 0.773,
+  "passed": true
+}

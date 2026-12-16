@@ -1,0 +1,11 @@
+﻿demo_id,question,expected_faq_id,kind,purpose
+D-01,Where do I find the academic calendar for this year?,FAQ001,direct question,Shows a normal correct answer with its source link
+D-02,"My MySEEU account got blocked, what should I do?",FAQ010,paraphrase,Shows that a paraphrase is understood
+D-03,In which ways can I pay my tuition?,FAQ008,paraphrase,Paraphrase of the payment-options entry
+D-04,How do I ask for an official transcript?,FAQ005,paraphrase,Documents entry
+D-05,What is the maximum duration of an Erasmus+ traineeship?,FAQ041,paraphrase with different word,"'traineeship' vs 'internship': needs meaning, not shared words"
+D-06,What is the best pizza near campus?,OUT_OF_SCOPE,"out of scope, unrelated",System must not invent an answer; shows the contact-this-office message
+D-07,How do I pay my phone bill online?,OUT_OF_SCOPE,"out of scope, near miss",Shares 'pay' and 'online' with the invoice entry: the hardest kind of question for the system
+D-08,Ku mund ta gjej kalendarin akademik?,OUT_OF_SCOPE,Albanian (unsupported language),"Known limitation: the FAQ is English only. Expected: no reliable answer, contact message"
+D-09,,INVALID,empty input,"Shows input validation: no retrieval, helpful message"
+D-10,"My email is test.user@example.com, when does registration close?",FAQ011,personal data in the question,Shows that the e-mail is masked in the log (logs/query_log.csv)

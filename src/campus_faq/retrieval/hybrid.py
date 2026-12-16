@@ -25,18 +25,27 @@ class HybridRerank:
         self.cross = cross
 
     def candidates(self, question):
+        return self._candidates(question)[0]
+
+    def _candidates(self, question):
+        """Candidates after reciprocal rank fusion, plus the embedding method's own top-1 (id, score)."""
         fused = {}
-        for ranked in (self.bm25.rank(question), self.semantic.rank(question)):
+        semantic = self.semantic.rank(question)
+        for ranked in (self.bm25.rank(question), semantic):
             for pos, (fid, _s) in enumerate(ranked, start=1):
                 fused[fid] = fused.get(fid, 0.0) + 1.0 / (self.rrf_k + pos)
         order = sorted(fused, key=lambda f: (-fused[f], f))
-        return order[: self.n_candidates]
+        return order[: self.n_candidates], semantic[0]
 
     def rank(self, question):
-        cand = self.candidates(question)
+        return self.rank_traced(question)[0]
+
+    def rank_traced(self, question):
+        """(ranking, semantic_top): the usual V3 ranking and the embedding method's top-1 (id, score)."""
+        cand, semantic_top = self._candidates(question)
         top = cand[: self.n_rerank]
         logits = np.asarray(self.cross([(question, self.entry_text[f]) for f in top]), dtype=float)
         sig = 1.0 / (1.0 + np.exp(-logits))
         reranked = sorted(zip(top, sig), key=lambda x: (-x[1], x[0]))
         rest = [(f, 0.0) for f in cand[self.n_rerank:]]
-        return [(f, float(s)) for f, s in reranked] + rest
+        return [(f, float(s)) for f, s in reranked] + rest, semantic_top

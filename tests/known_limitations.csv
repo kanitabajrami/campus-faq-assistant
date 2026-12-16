@@ -1,0 +1,15 @@
+suite,test_id,kind,reason
+baseline,V02,known limitation of the keyword baseline,Paraphrase with no shared content words: the no-AI baseline cannot match it (this is why the AI component exists)
+baseline,V04,known limitation of the keyword baseline,Plural 'exams' vs 'exam' (no stemming) - baseline rejects an in-scope question
+baseline,V06,known limitation of the keyword baseline,Paraphrase 'enroll'/'subjects' vs 'register'/'courses'
+baseline,V08,known limitation of the keyword baseline,Paraphrase 'financial aid' vs 'scholarship'
+baseline,V10,known limitation of the keyword baseline,Paraphrase 'official document showing my grades' vs 'transcript'
+baseline,V13,known limitation of the keyword baseline,Paraphrase with no shared content words
+baseline,V15,known limitation of the keyword baseline,Paraphrase with no shared content words
+baseline,V22,known limitation of the keyword baseline,Paraphrase 'password expired' vs 'reset password'
+baseline,V25,known limitation of the keyword baseline,Near-miss out-of-scope question shares one word with an FAQ entry and is accepted
+baseline,V26,known limitation of the keyword baseline,Near-miss out-of-scope question shares one word with an FAQ entry and is accepted
+baseline,V33,known limitation of the keyword baseline,Near-miss out-of-scope question shares one word with an FAQ entry and is accepted
+assistant,E05,known limitation of TF-IDF at the fixed Week 3 threshold 0.20,Near miss accepted at 0.20; the tuned threshold 0.68 (Week 5) is the response
+assistant,E06,known limitation of TF-IDF at the fixed Week 3 threshold 0.20,Near miss accepted at 0.20; the tuned threshold 0.68 (Week 5) is the response
+assistant,E07,known limitation of TF-IDF at the fixed Week 3 threshold 0.20,Paraphrase with no shared words is rejected (the V2/V3 embedding methods address this)

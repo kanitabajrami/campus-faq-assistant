@@ -1,0 +1,10 @@
+﻿section,method,false_acceptance_rate,in_scope_answer_accuracy,meets_far_cap,overall_accuracy,precision,source
+week5_final_half,keyword_baseline,0.0851,0.3301,True,0.5133,0.85,results/week5/plain/final_summary.csv
+week5_final_half,tfidf,0.1489,0.3204,False,0.4867,0.7174,results/week5/plain/final_summary.csv
+week5_final_half,bm25,0.0851,0.4466,True,0.5933,0.7931,results/week5/plain/final_summary.csv
+week5_final_half,semantic,0.1915,0.7476,False,0.7667,0.7857,results/week5/plain/final_summary.csv
+week5_final_half,hybrid_rerank,0.1064,0.7087,False,0.7667,0.8795,results/week5/plain/final_summary.csv
+week6_near_miss_rule,"A_baseline {""t"": 0.805}",0.1064,,,0.7667,,results/week6/near_miss_rules.csv (final half = info only)
+week6_near_miss_rule,"B_agree {""t"": 0.5}",0.0426,,,0.7733,,results/week6/near_miss_rules.csv (final half = info only)
+week6_near_miss_rule,"C_v2floor {""t"": 0.5, ""s"": 0.58}",0.1064,,,0.7533,,results/week6/near_miss_rules.csv (final half = info only)
+week6_near_miss_rule,"D_margin {""t"": 0.805, ""m"": 0.0}",0.1064,,,0.7667,,results/week6/near_miss_rules.csv (final half = info only)

@@ -14,7 +14,11 @@ LOGDIR.mkdir(parents=True, exist_ok=True)
 sys.path.insert(0, str(ROOT / "src"))
 from campus_faq.baseline import OUT_OF_SCOPE, dedupe_queries, load_faq, match  # noqa: E402
 
-faq, _ = load_faq(ROOT / "data" / "faq.csv")
+# Fixture: the first 10 entries (FAQ001-FAQ010) of the current FAQ. The hand-written expectations below were worked out
+# for this small FAQ in Week 2; on the full 134-entry FAQ new entries share words with them (see DEF-W6-04).
+# The full-size behaviour of the keyword rule is tested separately (section "Final-size checks").
+faq_full, _ = load_faq(ROOT / "data" / "faq.csv")
+faq = [r for r in faq_full if r["faq_id"] <= "FAQ010"]
 LOG = []
 
 

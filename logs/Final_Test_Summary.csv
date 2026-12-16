@@ -1,0 +1,6 @@
+﻿suite,"before_correction (final data, old tests)",after_correction,how_it_changed
+"baseline (Week 2, 58 tests)",41/58 pass,47 pass + 11 known limitations (58),Fixture = first 10 FAQ entries the tests were written for; result equals the submitted Week 2 log (47/58). Known failures listed in tests/known_limitations.csv
+"assistant (Week 3, 37 tests)",28/37 pass,34 pass + 3 known limitations (37),Tests state method=tfidf and threshold 0.20 explicitly; 10-entry fixture; equals the submitted Week 3 log (34/37)
+"protocol (Week 4, 45 tests)",aborted (missing data/split_manifest.json),44/44 pass (D08 retired),Runs on archived Week 4 FAQ and config; D08 retired because that manifest was never committed (DEF-W6-04)
+"experiment (Week 5, 21 tests)",21/21 pass,21/21 pass,unchanged
+"final (Week 6, 27 tests)",not existing,27/27 pass,"new: final data, V3 prototype plumbing (stand-in models), contact message, fallback, logging, reproducibility"

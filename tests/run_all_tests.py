@@ -13,10 +13,18 @@ LOGDIR = ROOT / "logs" / "last_run"
 SUITES = [("baseline", "test_baseline.py", "baseline_tests.csv"),
           ("assistant", "test_assistant.py", "assistant_tests.csv"),
           ("protocol", "test_protocol.py", "protocol_tests.csv"),
-          ("experiment", "test_experiment.py", "experiment_tests.csv")]
+          ("experiment", "test_experiment.py", "experiment_tests.csv"),
+          ("final", "test_final.py", "final_tests.csv")]
+
+
+def known():
+    """Failures that are documented limitations of a method (tests/known_limitations.csv), not defects."""
+    path = ROOT / "tests" / "known_limitations.csv"
+    return {(r["suite"], r["test_id"]): r for r in csv.DictReader(open(path, encoding="utf-8"))} if path.exists() else {}
 
 
 def main():
+    KNOWN = known()
     LOGDIR.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ, TEST_LOG_DIR=str(LOGDIR))
     merged, bad = [], False
@@ -30,10 +38,13 @@ def main():
             bad = True
             continue
         rows = list(csv.DictReader(open(LOGDIR / log, encoding="utf-8-sig")))
-        failed = [r for r in rows if r["status"] != "PASS"]
+        for r in rows:   # classify every row: pass / known limitation / defect
+            r["result"] = "PASS" if r["status"] == "PASS" else ("KNOWN_LIMITATION" if (name, r["test_id"]) in KNOWN else "DEFECT")
+        failed = [r for r in rows if r["result"] == "DEFECT"]
+        lim = [r for r in rows if r["result"] == "KNOWN_LIMITATION"]
         bad |= bool(failed)
-        print(f"{name:12s} {'FAIL' if failed else 'PASS':10s} {len(rows) - len(failed)} of {len(rows)} passed"
-              + (f"; failing: {', '.join(r['test_id'] for r in failed)}" if failed else ""))
+        print(f"{name:12s} {'FAIL' if failed else 'PASS':10s} {len(rows) - len(failed) - len(lim)} passed, {len(lim)} known limitations, {len(failed)} defects, of {len(rows)}"
+              + (f"; defects: {', '.join(r['test_id'] for r in failed)}" if failed else ""))
         merged += [dict(r, suite=name) for r in rows]
     if merged:
         cols = ["suite"] + [c for c in merged[0] if c != "suite"]

@@ -1,6 +1,16 @@
 {
-  "tfidf_threshold": 0.74,
-  "baseline_min_overlap": 2,
-  "selection_rule": "max overall accuracy on the tuning set with false acceptance <= 10%",
-  "tuned_on": "tuning split only"
+  "method": "hybrid_rerank",
+  "fallback_method": "tfidf",
+  "acceptance_rule": "agree",
+  "agree_v3_rule_note": "agree = V2 (embeddings) and V3 (cross-encoder) must pick the same entry AND the V3 score must be >= agree_min_v3_score. Chosen on the tuning half only (scripts/explore_near_miss_rules.py, results/week6/). NOT confirmed on fresh questions. Set acceptance_rule to 'threshold' to use the locked Week 5 rule (V3 score >= thresholds.hybrid_rerank).",
+  "agree_min_v3_score": 0.5,
+  "thresholds": {
+    "keyword_baseline": 3,
+    "tfidf": 0.68,
+    "bm25": 6.5,
+    "semantic": 0.59,
+    "hybrid_rerank": 0.805
+  },
+  "far_cap": 0.10,
+  "thresholds_source": "results/week5/plain/lock.json, locked 2026-12-09 on the tuning half (134-entry FAQ)"
 }
