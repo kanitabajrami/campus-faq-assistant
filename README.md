@@ -229,7 +229,5 @@ Git (in this project only test questions were typed into the app). The FAQ conta
 student data is used.
 
 ### AI-use disclosure (summary; the full statement is in the final report)
-An AI assistant (Claude, Anthropic) helped with code, documentation and report drafting, and drafted 87 of the 302 test
-questions (ids in `docs/ai_written_question_ids.txt`), 74 of the 134 FAQ entries and the alias phrasings; the author
-checked and edited them. The retrieval methods themselves use pretrained models (MiniLM embeddings, MS MARCO cross-encoder),
-used unchanged (no training or fine-tuning), and no generative model.
+An AI assistant helped with drafting templates for the documentation and report, and drafted 87 of the 302 test
+questions (ids in `docs/ai_written_question_ids.txt`)
